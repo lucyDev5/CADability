@@ -41193,6 +41193,40 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ConicalSurface.Axis
   nameWithType: ConicalSurface.Axis
+- uid: CADability.GeoObject.ConicalSurface.CADability#GeoObject#ISurfaceOfRevolution#Axis
+  name: ISurfaceOfRevolution.Axis
+  href: api/CADability.GeoObject.ConicalSurface.html#CADability_GeoObject_ConicalSurface_CADability_GeoObject_ISurfaceOfRevolution_Axis
+  commentId: P:CADability.GeoObject.ConicalSurface.CADability#GeoObject#ISurfaceOfRevolution#Axis
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Axis
+  fullName: CADability.GeoObject.ConicalSurface.CADability.GeoObject.ISurfaceOfRevolution.Axis
+  nameWithType: ConicalSurface.ISurfaceOfRevolution.Axis
+  nameWithType.vb: ConicalSurface.CADability.GeoObject.ISurfaceOfRevolution.Axis
+- uid: CADability.GeoObject.ConicalSurface.CADability#GeoObject#ISurfaceOfRevolution#Axis*
+  name: ISurfaceOfRevolution.Axis
+  href: api/CADability.GeoObject.ConicalSurface.html#CADability_GeoObject_ConicalSurface_CADability_GeoObject_ISurfaceOfRevolution_Axis_
+  commentId: Overload:CADability.GeoObject.ConicalSurface.CADability#GeoObject#ISurfaceOfRevolution#Axis
+  isSpec: "True"
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Axis
+  fullName: CADability.GeoObject.ConicalSurface.CADability.GeoObject.ISurfaceOfRevolution.Axis
+  nameWithType: ConicalSurface.ISurfaceOfRevolution.Axis
+  nameWithType.vb: ConicalSurface.CADability.GeoObject.ISurfaceOfRevolution.Axis
+- uid: CADability.GeoObject.ConicalSurface.CADability#GeoObject#ISurfaceOfRevolution#Curve
+  name: ISurfaceOfRevolution.Curve
+  href: api/CADability.GeoObject.ConicalSurface.html#CADability_GeoObject_ConicalSurface_CADability_GeoObject_ISurfaceOfRevolution_Curve
+  commentId: P:CADability.GeoObject.ConicalSurface.CADability#GeoObject#ISurfaceOfRevolution#Curve
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Curve
+  fullName: CADability.GeoObject.ConicalSurface.CADability.GeoObject.ISurfaceOfRevolution.Curve
+  nameWithType: ConicalSurface.ISurfaceOfRevolution.Curve
+  nameWithType.vb: ConicalSurface.CADability.GeoObject.ISurfaceOfRevolution.Curve
+- uid: CADability.GeoObject.ConicalSurface.CADability#GeoObject#ISurfaceOfRevolution#Curve*
+  name: ISurfaceOfRevolution.Curve
+  href: api/CADability.GeoObject.ConicalSurface.html#CADability_GeoObject_ConicalSurface_CADability_GeoObject_ISurfaceOfRevolution_Curve_
+  commentId: Overload:CADability.GeoObject.ConicalSurface.CADability#GeoObject#ISurfaceOfRevolution#Curve
+  isSpec: "True"
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Curve
+  fullName: CADability.GeoObject.ConicalSurface.CADability.GeoObject.ISurfaceOfRevolution.Curve
+  nameWithType: ConicalSurface.ISurfaceOfRevolution.Curve
+  nameWithType.vb: ConicalSurface.CADability.GeoObject.ISurfaceOfRevolution.Curve
 - uid: CADability.GeoObject.ConicalSurface.CADability#IExportStep#Export(CADability.ExportStep,System.Boolean)
   name: IExportStep.Export(ExportStep, Boolean)
   href: api/CADability.GeoObject.ConicalSurface.html#CADability_GeoObject_ConicalSurface_CADability_IExportStep_Export_CADability_ExportStep_System_Boolean_
@@ -42079,6 +42113,40 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.CylindricalSurface.Axis
   nameWithType: CylindricalSurface.Axis
+- uid: CADability.GeoObject.CylindricalSurface.CADability#GeoObject#ISurfaceOfRevolution#Axis
+  name: ISurfaceOfRevolution.Axis
+  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_CADability_GeoObject_ISurfaceOfRevolution_Axis
+  commentId: P:CADability.GeoObject.CylindricalSurface.CADability#GeoObject#ISurfaceOfRevolution#Axis
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Axis
+  fullName: CADability.GeoObject.CylindricalSurface.CADability.GeoObject.ISurfaceOfRevolution.Axis
+  nameWithType: CylindricalSurface.ISurfaceOfRevolution.Axis
+  nameWithType.vb: CylindricalSurface.CADability.GeoObject.ISurfaceOfRevolution.Axis
+- uid: CADability.GeoObject.CylindricalSurface.CADability#GeoObject#ISurfaceOfRevolution#Axis*
+  name: ISurfaceOfRevolution.Axis
+  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_CADability_GeoObject_ISurfaceOfRevolution_Axis_
+  commentId: Overload:CADability.GeoObject.CylindricalSurface.CADability#GeoObject#ISurfaceOfRevolution#Axis
+  isSpec: "True"
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Axis
+  fullName: CADability.GeoObject.CylindricalSurface.CADability.GeoObject.ISurfaceOfRevolution.Axis
+  nameWithType: CylindricalSurface.ISurfaceOfRevolution.Axis
+  nameWithType.vb: CylindricalSurface.CADability.GeoObject.ISurfaceOfRevolution.Axis
+- uid: CADability.GeoObject.CylindricalSurface.CADability#GeoObject#ISurfaceOfRevolution#Curve
+  name: ISurfaceOfRevolution.Curve
+  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_CADability_GeoObject_ISurfaceOfRevolution_Curve
+  commentId: P:CADability.GeoObject.CylindricalSurface.CADability#GeoObject#ISurfaceOfRevolution#Curve
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Curve
+  fullName: CADability.GeoObject.CylindricalSurface.CADability.GeoObject.ISurfaceOfRevolution.Curve
+  nameWithType: CylindricalSurface.ISurfaceOfRevolution.Curve
+  nameWithType.vb: CylindricalSurface.CADability.GeoObject.ISurfaceOfRevolution.Curve
+- uid: CADability.GeoObject.CylindricalSurface.CADability#GeoObject#ISurfaceOfRevolution#Curve*
+  name: ISurfaceOfRevolution.Curve
+  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_CADability_GeoObject_ISurfaceOfRevolution_Curve_
+  commentId: Overload:CADability.GeoObject.CylindricalSurface.CADability#GeoObject#ISurfaceOfRevolution#Curve
+  isSpec: "True"
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Curve
+  fullName: CADability.GeoObject.CylindricalSurface.CADability.GeoObject.ISurfaceOfRevolution.Curve
+  nameWithType: CylindricalSurface.ISurfaceOfRevolution.Curve
+  nameWithType.vb: CylindricalSurface.CADability.GeoObject.ISurfaceOfRevolution.Curve
 - uid: CADability.GeoObject.CylindricalSurface.CADability#IExportStep#Export(CADability.ExportStep,System.Boolean)
   name: IExportStep.Export(ExportStep, Boolean)
   href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_CADability_IExportStep_Export_CADability_ExportStep_System_Boolean_
@@ -42167,6 +42235,32 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.CylindricalSurface.EntryType
   nameWithType: CylindricalSurface.EntryType
+- uid: CADability.GeoObject.CylindricalSurface.ExtrudedCurve
+  name: ExtrudedCurve
+  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_ExtrudedCurve
+  commentId: P:CADability.GeoObject.CylindricalSurface.ExtrudedCurve
+  fullName: CADability.GeoObject.CylindricalSurface.ExtrudedCurve
+  nameWithType: CylindricalSurface.ExtrudedCurve
+- uid: CADability.GeoObject.CylindricalSurface.ExtrudedCurve*
+  name: ExtrudedCurve
+  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_ExtrudedCurve_
+  commentId: Overload:CADability.GeoObject.CylindricalSurface.ExtrudedCurve
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurface.ExtrudedCurve
+  nameWithType: CylindricalSurface.ExtrudedCurve
+- uid: CADability.GeoObject.CylindricalSurface.ExtrusionDirectionIsV
+  name: ExtrusionDirectionIsV
+  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_ExtrusionDirectionIsV
+  commentId: P:CADability.GeoObject.CylindricalSurface.ExtrusionDirectionIsV
+  fullName: CADability.GeoObject.CylindricalSurface.ExtrusionDirectionIsV
+  nameWithType: CylindricalSurface.ExtrusionDirectionIsV
+- uid: CADability.GeoObject.CylindricalSurface.ExtrusionDirectionIsV*
+  name: ExtrusionDirectionIsV
+  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_ExtrusionDirectionIsV_
+  commentId: Overload:CADability.GeoObject.CylindricalSurface.ExtrusionDirectionIsV
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurface.ExtrusionDirectionIsV
+  nameWithType: CylindricalSurface.ExtrusionDirectionIsV
 - uid: CADability.GeoObject.CylindricalSurface.FixedU(System.Double,System.Double,System.Double)
   name: FixedU(Double, Double, Double)
   href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_FixedU_System_Double_System_Double_System_Double_
@@ -45447,19 +45541,6 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.Face.Area
   nameWithType: Face.Area
-- uid: CADability.GeoObject.Face.AreaExtent
-  name: AreaExtent
-  href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_AreaExtent
-  commentId: P:CADability.GeoObject.Face.AreaExtent
-  fullName: CADability.GeoObject.Face.AreaExtent
-  nameWithType: Face.AreaExtent
-- uid: CADability.GeoObject.Face.AreaExtent*
-  name: AreaExtent
-  href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_AreaExtent_
-  commentId: Overload:CADability.GeoObject.Face.AreaExtent
-  isSpec: "True"
-  fullName: CADability.GeoObject.Face.AreaExtent
-  nameWithType: Face.AreaExtent
 - uid: CADability.GeoObject.Face.CADability#Attribute#IColorDef#SetTopLevel(CADability.Attribute.ColorDef)
   name: IColorDef.SetTopLevel(ColorDef)
   href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_CADability_Attribute_IColorDef_SetTopLevel_CADability_Attribute_ColorDef_
@@ -51186,6 +51267,25 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.Intersection.Intersect
   nameWithType: Intersection.Intersect
+- uid: CADability.GeoObject.IOrientation
+  name: IOrientation
+  href: api/CADability.GeoObject.IOrientation.html
+  commentId: T:CADability.GeoObject.IOrientation
+  fullName: CADability.GeoObject.IOrientation
+  nameWithType: IOrientation
+- uid: CADability.GeoObject.IOrientation.OrientationAt(System.Double)
+  name: OrientationAt(Double)
+  href: api/CADability.GeoObject.IOrientation.html#CADability_GeoObject_IOrientation_OrientationAt_System_Double_
+  commentId: M:CADability.GeoObject.IOrientation.OrientationAt(System.Double)
+  fullName: CADability.GeoObject.IOrientation.OrientationAt(System.Double)
+  nameWithType: IOrientation.OrientationAt(Double)
+- uid: CADability.GeoObject.IOrientation.OrientationAt*
+  name: OrientationAt
+  href: api/CADability.GeoObject.IOrientation.html#CADability_GeoObject_IOrientation_OrientationAt_
+  commentId: Overload:CADability.GeoObject.IOrientation.OrientationAt
+  isSpec: "True"
+  fullName: CADability.GeoObject.IOrientation.OrientationAt
+  nameWithType: IOrientation.OrientationAt
 - uid: CADability.GeoObject.IQuadTreeInsertableZ
   name: IQuadTreeInsertableZ
   href: api/CADability.GeoObject.IQuadTreeInsertableZ.html
@@ -52997,6 +53097,38 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ISurfaceImpl.VPeriod
   nameWithType: ISurfaceImpl.VPeriod
+- uid: CADability.GeoObject.ISurfaceOfRevolution
+  name: ISurfaceOfRevolution
+  href: api/CADability.GeoObject.ISurfaceOfRevolution.html
+  commentId: T:CADability.GeoObject.ISurfaceOfRevolution
+  fullName: CADability.GeoObject.ISurfaceOfRevolution
+  nameWithType: ISurfaceOfRevolution
+- uid: CADability.GeoObject.ISurfaceOfRevolution.Axis
+  name: Axis
+  href: api/CADability.GeoObject.ISurfaceOfRevolution.html#CADability_GeoObject_ISurfaceOfRevolution_Axis
+  commentId: P:CADability.GeoObject.ISurfaceOfRevolution.Axis
+  fullName: CADability.GeoObject.ISurfaceOfRevolution.Axis
+  nameWithType: ISurfaceOfRevolution.Axis
+- uid: CADability.GeoObject.ISurfaceOfRevolution.Axis*
+  name: Axis
+  href: api/CADability.GeoObject.ISurfaceOfRevolution.html#CADability_GeoObject_ISurfaceOfRevolution_Axis_
+  commentId: Overload:CADability.GeoObject.ISurfaceOfRevolution.Axis
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurfaceOfRevolution.Axis
+  nameWithType: ISurfaceOfRevolution.Axis
+- uid: CADability.GeoObject.ISurfaceOfRevolution.Curve
+  name: Curve
+  href: api/CADability.GeoObject.ISurfaceOfRevolution.html#CADability_GeoObject_ISurfaceOfRevolution_Curve
+  commentId: P:CADability.GeoObject.ISurfaceOfRevolution.Curve
+  fullName: CADability.GeoObject.ISurfaceOfRevolution.Curve
+  nameWithType: ISurfaceOfRevolution.Curve
+- uid: CADability.GeoObject.ISurfaceOfRevolution.Curve*
+  name: Curve
+  href: api/CADability.GeoObject.ISurfaceOfRevolution.html#CADability_GeoObject_ISurfaceOfRevolution_Curve_
+  commentId: Overload:CADability.GeoObject.ISurfaceOfRevolution.Curve
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurfaceOfRevolution.Curve
+  nameWithType: ISurfaceOfRevolution.Curve
 - uid: CADability.GeoObject.Line
   name: Line
   href: api/CADability.GeoObject.Line.html
@@ -64814,6 +64946,40 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.SurfaceOfRevolution.BasisCurve
   nameWithType: SurfaceOfRevolution.BasisCurve
+- uid: CADability.GeoObject.SurfaceOfRevolution.CADability#GeoObject#ISurfaceOfRevolution#Axis
+  name: ISurfaceOfRevolution.Axis
+  href: api/CADability.GeoObject.SurfaceOfRevolution.html#CADability_GeoObject_SurfaceOfRevolution_CADability_GeoObject_ISurfaceOfRevolution_Axis
+  commentId: P:CADability.GeoObject.SurfaceOfRevolution.CADability#GeoObject#ISurfaceOfRevolution#Axis
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Axis
+  fullName: CADability.GeoObject.SurfaceOfRevolution.CADability.GeoObject.ISurfaceOfRevolution.Axis
+  nameWithType: SurfaceOfRevolution.ISurfaceOfRevolution.Axis
+  nameWithType.vb: SurfaceOfRevolution.CADability.GeoObject.ISurfaceOfRevolution.Axis
+- uid: CADability.GeoObject.SurfaceOfRevolution.CADability#GeoObject#ISurfaceOfRevolution#Axis*
+  name: ISurfaceOfRevolution.Axis
+  href: api/CADability.GeoObject.SurfaceOfRevolution.html#CADability_GeoObject_SurfaceOfRevolution_CADability_GeoObject_ISurfaceOfRevolution_Axis_
+  commentId: Overload:CADability.GeoObject.SurfaceOfRevolution.CADability#GeoObject#ISurfaceOfRevolution#Axis
+  isSpec: "True"
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Axis
+  fullName: CADability.GeoObject.SurfaceOfRevolution.CADability.GeoObject.ISurfaceOfRevolution.Axis
+  nameWithType: SurfaceOfRevolution.ISurfaceOfRevolution.Axis
+  nameWithType.vb: SurfaceOfRevolution.CADability.GeoObject.ISurfaceOfRevolution.Axis
+- uid: CADability.GeoObject.SurfaceOfRevolution.CADability#GeoObject#ISurfaceOfRevolution#Curve
+  name: ISurfaceOfRevolution.Curve
+  href: api/CADability.GeoObject.SurfaceOfRevolution.html#CADability_GeoObject_SurfaceOfRevolution_CADability_GeoObject_ISurfaceOfRevolution_Curve
+  commentId: P:CADability.GeoObject.SurfaceOfRevolution.CADability#GeoObject#ISurfaceOfRevolution#Curve
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Curve
+  fullName: CADability.GeoObject.SurfaceOfRevolution.CADability.GeoObject.ISurfaceOfRevolution.Curve
+  nameWithType: SurfaceOfRevolution.ISurfaceOfRevolution.Curve
+  nameWithType.vb: SurfaceOfRevolution.CADability.GeoObject.ISurfaceOfRevolution.Curve
+- uid: CADability.GeoObject.SurfaceOfRevolution.CADability#GeoObject#ISurfaceOfRevolution#Curve*
+  name: ISurfaceOfRevolution.Curve
+  href: api/CADability.GeoObject.SurfaceOfRevolution.html#CADability_GeoObject_SurfaceOfRevolution_CADability_GeoObject_ISurfaceOfRevolution_Curve_
+  commentId: Overload:CADability.GeoObject.SurfaceOfRevolution.CADability#GeoObject#ISurfaceOfRevolution#Curve
+  isSpec: "True"
+  name.vb: CADability.GeoObject.ISurfaceOfRevolution.Curve
+  fullName: CADability.GeoObject.SurfaceOfRevolution.CADability.GeoObject.ISurfaceOfRevolution.Curve
+  nameWithType: SurfaceOfRevolution.ISurfaceOfRevolution.Curve
+  nameWithType.vb: SurfaceOfRevolution.CADability.GeoObject.ISurfaceOfRevolution.Curve
 - uid: CADability.GeoObject.SurfaceOfRevolution.CADability#IExportStep#Export(CADability.ExportStep,System.Boolean)
   name: IExportStep.Export(ExportStep, Boolean)
   href: api/CADability.GeoObject.SurfaceOfRevolution.html#CADability_GeoObject_SurfaceOfRevolution_CADability_IExportStep_Export_CADability_ExportStep_System_Boolean_
@@ -68804,6 +68970,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoVector2D.GetObjectData
   nameWithType: GeoVector2D.GetObjectData
+- uid: CADability.GeoVector2D.IsHorizontal
+  name: IsHorizontal
+  href: api/CADability.GeoVector2D.html#CADability_GeoVector2D_IsHorizontal
+  commentId: P:CADability.GeoVector2D.IsHorizontal
+  fullName: CADability.GeoVector2D.IsHorizontal
+  nameWithType: GeoVector2D.IsHorizontal
+- uid: CADability.GeoVector2D.IsHorizontal*
+  name: IsHorizontal
+  href: api/CADability.GeoVector2D.html#CADability_GeoVector2D_IsHorizontal_
+  commentId: Overload:CADability.GeoVector2D.IsHorizontal
+  isSpec: "True"
+  fullName: CADability.GeoVector2D.IsHorizontal
+  nameWithType: GeoVector2D.IsHorizontal
 - uid: CADability.GeoVector2D.IsNullVector
   name: IsNullVector()
   href: api/CADability.GeoVector2D.html#CADability_GeoVector2D_IsNullVector
