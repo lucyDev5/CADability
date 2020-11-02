@@ -10,11 +10,11 @@ using System.Windows.Forms;
 
 namespace CADability.Forms
 {
-    public partial class MainForm : Form
+    public partial class CadForm : Form, ICommandHandler
     {
-        protected CadFrame cadFrame; // the frame, which knows about the views, the ControlCenter (PropertiesExplorer), the menu
+        private CadFrame cadFrame; // the frame, which knows about the views, the ControlCenter (PropertiesExplorer), the menu
         private ProgressForm progressForm;
-        public MainForm(string[] args)
+        public CadForm(string[] args)
         {
             InitializeComponent(); // makes the cadCanvas and the propertiesExplorer
             KeyPreview = true; // used to filter the escape key (and maybe some more?)
@@ -35,31 +35,11 @@ namespace CADability.Forms
             #endregion DebuggerPlayground
             Menu = MenuManager.MakeMainMenu(mainMenu);
             // open an existing Project or create a new one
-            string fileName = "";
-            for (int i = 0; i < args.Length; i++)
-            {
-                if (!args[i].StartsWith("-"))
-                {
-                    fileName = args[i];
-                    break;
-                }
-            }
-            Project toOpen = null;
-            if (!String.IsNullOrWhiteSpace(fileName))
-            {
-                try
-                {
-                    toOpen = Project.ReadFromFile(fileName);
-                }
-                catch { }
-            }
-            if (toOpen == null) cadFrame.GenerateNewProject();
-            else cadFrame.Project = toOpen;
             ToolBars.CreateOrRestoreToolbars(topToolStripContainer, cadFrame);
             Application.Idle += new EventHandler(OnIdle); // update the toolbars (menues are updated when they popup)
         }
         // Access the components of the MainForm from the CadFrame. 
-        internal ProgressForm ProgressForm
+        public ProgressForm ProgressForm
         { 
             get
             {
@@ -75,8 +55,9 @@ namespace CADability.Forms
                 return progressForm;
             }
         }
-        internal PropertiesExplorer PropertiesExplorer => propertiesExplorer;
-        internal CadCanvas CadCanvas => cadCanvas;
+        public PropertiesExplorer PropertiesExplorer => propertiesExplorer;
+        public CadCanvas CadCanvas => cadCanvas;
+        public CadFrame CadFrame => cadFrame;
         private void OnIdle(object sender, EventArgs e)
         {
             ToolBars.UpdateCommandState(topToolStripContainer.TopToolStripPanel);
@@ -107,5 +88,19 @@ namespace CADability.Forms
             return base.ProcessCmdKey(ref msg, keyData);
         }
 
+        public virtual bool OnCommand(string MenuId)
+        {
+            return false;
+        }
+
+        public virtual bool OnUpdateCommand(string MenuId, CommandState CommandState)
+        {
+            return false;
+        }
+
+        public virtual void OnSelected(string MenuId, bool selected)
+        {
+            
+        }
     }
 }

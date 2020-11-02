@@ -4,7 +4,7 @@ using System.Linq;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
-namespace CADability.Forms
+namespace CADability.App
 {
     static class Program
     {

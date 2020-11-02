@@ -1,6 +1,6 @@
 ﻿namespace CADability.Forms
 {
-    partial class MainForm
+    partial class CadForm
     {
         /// <summary>
         /// Required designer variable.
