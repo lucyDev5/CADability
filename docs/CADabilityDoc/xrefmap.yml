@@ -1765,6 +1765,23 @@ references:
   fullName: CADability.Actions.ConstructAction.CADability.UserInterface.IPropertyEntry.Removed
   nameWithType: ConstructAction.IPropertyEntry.Removed
   nameWithType.vb: ConstructAction.CADability.UserInterface.IPropertyEntry.Removed
+- uid: CADability.Actions.ConstructAction.CADability#UserInterface#IPropertyEntry#ResourceId
+  name: IPropertyEntry.ResourceId
+  href: api/CADability.Actions.ConstructAction.html#CADability_Actions_ConstructAction_CADability_UserInterface_IPropertyEntry_ResourceId
+  commentId: P:CADability.Actions.ConstructAction.CADability#UserInterface#IPropertyEntry#ResourceId
+  name.vb: CADability.UserInterface.IPropertyEntry.ResourceId
+  fullName: CADability.Actions.ConstructAction.CADability.UserInterface.IPropertyEntry.ResourceId
+  nameWithType: ConstructAction.IPropertyEntry.ResourceId
+  nameWithType.vb: ConstructAction.CADability.UserInterface.IPropertyEntry.ResourceId
+- uid: CADability.Actions.ConstructAction.CADability#UserInterface#IPropertyEntry#ResourceId*
+  name: IPropertyEntry.ResourceId
+  href: api/CADability.Actions.ConstructAction.html#CADability_Actions_ConstructAction_CADability_UserInterface_IPropertyEntry_ResourceId_
+  commentId: Overload:CADability.Actions.ConstructAction.CADability#UserInterface#IPropertyEntry#ResourceId
+  isSpec: "True"
+  name.vb: CADability.UserInterface.IPropertyEntry.ResourceId
+  fullName: CADability.Actions.ConstructAction.CADability.UserInterface.IPropertyEntry.ResourceId
+  nameWithType: ConstructAction.IPropertyEntry.ResourceId
+  nameWithType.vb: ConstructAction.CADability.UserInterface.IPropertyEntry.ResourceId
 - uid: CADability.Actions.ConstructAction.CADability#UserInterface#IPropertyEntry#Select
   name: IPropertyEntry.Select()
   href: api/CADability.Actions.ConstructAction.html#CADability_Actions_ConstructAction_CADability_UserInterface_IPropertyEntry_Select
@@ -1833,23 +1850,6 @@ references:
   fullName: CADability.Actions.ConstructAction.CADability.UserInterface.IPropertyEntry.SubItems
   nameWithType: ConstructAction.IPropertyEntry.SubItems
   nameWithType.vb: ConstructAction.CADability.UserInterface.IPropertyEntry.SubItems
-- uid: CADability.Actions.ConstructAction.CADability#UserInterface#IPropertyEntry#ToolTip
-  name: IPropertyEntry.ToolTip
-  href: api/CADability.Actions.ConstructAction.html#CADability_Actions_ConstructAction_CADability_UserInterface_IPropertyEntry_ToolTip
-  commentId: P:CADability.Actions.ConstructAction.CADability#UserInterface#IPropertyEntry#ToolTip
-  name.vb: CADability.UserInterface.IPropertyEntry.ToolTip
-  fullName: CADability.Actions.ConstructAction.CADability.UserInterface.IPropertyEntry.ToolTip
-  nameWithType: ConstructAction.IPropertyEntry.ToolTip
-  nameWithType.vb: ConstructAction.CADability.UserInterface.IPropertyEntry.ToolTip
-- uid: CADability.Actions.ConstructAction.CADability#UserInterface#IPropertyEntry#ToolTip*
-  name: IPropertyEntry.ToolTip
-  href: api/CADability.Actions.ConstructAction.html#CADability_Actions_ConstructAction_CADability_UserInterface_IPropertyEntry_ToolTip_
-  commentId: Overload:CADability.Actions.ConstructAction.CADability#UserInterface#IPropertyEntry#ToolTip
-  isSpec: "True"
-  name.vb: CADability.UserInterface.IPropertyEntry.ToolTip
-  fullName: CADability.Actions.ConstructAction.CADability.UserInterface.IPropertyEntry.ToolTip
-  nameWithType: ConstructAction.IPropertyEntry.ToolTip
-  nameWithType.vb: ConstructAction.CADability.UserInterface.IPropertyEntry.ToolTip
 - uid: CADability.Actions.ConstructAction.CADability#UserInterface#IPropertyEntry#UnSelected(CADability.UserInterface.IPropertyEntry)
   name: IPropertyEntry.UnSelected(IPropertyEntry)
   href: api/CADability.Actions.ConstructAction.html#CADability_Actions_ConstructAction_CADability_UserInterface_IPropertyEntry_UnSelected_CADability_UserInterface_IPropertyEntry_
@@ -42300,19 +42300,6 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.CylindricalSurface.FixedV
   nameWithType: CylindricalSurface.FixedV
-- uid: CADability.GeoObject.CylindricalSurface.GetContextMenuForParametrics(CADability.IFrame,CADability.GeoObject.Face)
-  name: GetContextMenuForParametrics(IFrame, Face)
-  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_GetContextMenuForParametrics_CADability_IFrame_CADability_GeoObject_Face_
-  commentId: M:CADability.GeoObject.CylindricalSurface.GetContextMenuForParametrics(CADability.IFrame,CADability.GeoObject.Face)
-  fullName: CADability.GeoObject.CylindricalSurface.GetContextMenuForParametrics(CADability.IFrame, CADability.GeoObject.Face)
-  nameWithType: CylindricalSurface.GetContextMenuForParametrics(IFrame, Face)
-- uid: CADability.GeoObject.CylindricalSurface.GetContextMenuForParametrics*
-  name: GetContextMenuForParametrics
-  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_GetContextMenuForParametrics_
-  commentId: Overload:CADability.GeoObject.CylindricalSurface.GetContextMenuForParametrics
-  isSpec: "True"
-  fullName: CADability.GeoObject.CylindricalSurface.GetContextMenuForParametrics
-  nameWithType: CylindricalSurface.GetContextMenuForParametrics
 - uid: CADability.GeoObject.CylindricalSurface.GetDualSurfaceCurves(CADability.BoundingRect,CADability.GeoObject.ISurface,CADability.BoundingRect,System.Collections.Generic.List{CADability.GeoPoint},System.Collections.Generic.List{System.Tuple{System.Double,System.Double,System.Double,System.Double}})
   name: GetDualSurfaceCurves(BoundingRect, ISurface, BoundingRect, List<GeoPoint>, List<Tuple<Double, Double, Double, Double>>)
   href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_GetDualSurfaceCurves_CADability_BoundingRect_CADability_GeoObject_ISurface_CADability_BoundingRect_System_Collections_Generic_List_CADability_GeoPoint__System_Collections_Generic_List_System_Tuple_System_Double_System_Double_System_Double_System_Double___
@@ -42609,19 +42596,6 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.CylindricalSurface.IsUPeriodic
   nameWithType: CylindricalSurface.IsUPeriodic
-- uid: CADability.GeoObject.CylindricalSurface.ISurfaceOfExtrusionExtrudedCurve
-  name: ISurfaceOfExtrusionExtrudedCurve
-  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_ISurfaceOfExtrusionExtrudedCurve
-  commentId: P:CADability.GeoObject.CylindricalSurface.ISurfaceOfExtrusionExtrudedCurve
-  fullName: CADability.GeoObject.CylindricalSurface.ISurfaceOfExtrusionExtrudedCurve
-  nameWithType: CylindricalSurface.ISurfaceOfExtrusionExtrudedCurve
-- uid: CADability.GeoObject.CylindricalSurface.ISurfaceOfExtrusionExtrudedCurve*
-  name: ISurfaceOfExtrusionExtrudedCurve
-  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_ISurfaceOfExtrusionExtrudedCurve_
-  commentId: Overload:CADability.GeoObject.CylindricalSurface.ISurfaceOfExtrusionExtrudedCurve
-  isSpec: "True"
-  fullName: CADability.GeoObject.CylindricalSurface.ISurfaceOfExtrusionExtrudedCurve
-  nameWithType: CylindricalSurface.ISurfaceOfExtrusionExtrudedCurve
 - uid: CADability.GeoObject.CylindricalSurface.IsVanishingProjection(CADability.Projection,System.Double,System.Double,System.Double,System.Double)
   name: IsVanishingProjection(Projection, Double, Double, Double, Double)
   href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_IsVanishingProjection_CADability_Projection_System_Double_System_Double_System_Double_System_Double_
@@ -46144,6 +46118,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.Face.Intersect
   nameWithType: Face.Intersect
+- uid: CADability.GeoObject.Face.IsClosedSurface
+  name: IsClosedSurface()
+  href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_IsClosedSurface
+  commentId: M:CADability.GeoObject.Face.IsClosedSurface
+  fullName: CADability.GeoObject.Face.IsClosedSurface()
+  nameWithType: Face.IsClosedSurface()
+- uid: CADability.GeoObject.Face.IsClosedSurface*
+  name: IsClosedSurface
+  href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_IsClosedSurface_
+  commentId: Overload:CADability.GeoObject.Face.IsClosedSurface
+  isSpec: "True"
+  fullName: CADability.GeoObject.Face.IsClosedSurface
+  nameWithType: Face.IsClosedSurface
 - uid: CADability.GeoObject.Face.IsConnectedWith(CADability.GeoObject.Face)
   name: IsConnectedWith(Face)
   href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_IsConnectedWith_CADability_GeoObject_Face_
@@ -46157,6 +46144,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.Face.IsConnectedWith
   nameWithType: Face.IsConnectedWith
+- uid: CADability.GeoObject.Face.IsFillet
+  name: IsFillet()
+  href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_IsFillet
+  commentId: M:CADability.GeoObject.Face.IsFillet
+  fullName: CADability.GeoObject.Face.IsFillet()
+  nameWithType: Face.IsFillet()
+- uid: CADability.GeoObject.Face.IsFillet*
+  name: IsFillet
+  href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_IsFillet_
+  commentId: Overload:CADability.GeoObject.Face.IsFillet
+  isSpec: "True"
+  fullName: CADability.GeoObject.Face.IsFillet
+  nameWithType: Face.IsFillet
 - uid: CADability.GeoObject.Face.MakeFace(CADability.GeoObject.ISurface,CADability.BoundingRect)
   name: MakeFace(ISurface, BoundingRect)
   href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_MakeFace_CADability_GeoObject_ISurface_CADability_BoundingRect_
@@ -46430,6 +46430,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.Face.SameForm
   nameWithType: Face.SameForm
+- uid: CADability.GeoObject.Face.SameSurface(CADability.GeoObject.Face)
+  name: SameSurface(Face)
+  href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_SameSurface_CADability_GeoObject_Face_
+  commentId: M:CADability.GeoObject.Face.SameSurface(CADability.GeoObject.Face)
+  fullName: CADability.GeoObject.Face.SameSurface(CADability.GeoObject.Face)
+  nameWithType: Face.SameSurface(Face)
+- uid: CADability.GeoObject.Face.SameSurface*
+  name: SameSurface
+  href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_SameSurface_
+  commentId: Overload:CADability.GeoObject.Face.SameSurface
+  isSpec: "True"
+  fullName: CADability.GeoObject.Face.SameSurface
+  nameWithType: Face.SameSurface
 - uid: CADability.GeoObject.Face.SetArea(CADability.Shapes.SimpleShape)
   name: SetArea(SimpleShape)
   href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_SetArea_CADability_Shapes_SimpleShape_
@@ -129880,6 +129893,19 @@ references:
   isSpec: "True"
   fullName: CADability.UserInterface.IPropertyEntry.Removed
   nameWithType: IPropertyEntry.Removed
+- uid: CADability.UserInterface.IPropertyEntry.ResourceId
+  name: ResourceId
+  href: api/CADability.UserInterface.IPropertyEntry.html#CADability_UserInterface_IPropertyEntry_ResourceId
+  commentId: P:CADability.UserInterface.IPropertyEntry.ResourceId
+  fullName: CADability.UserInterface.IPropertyEntry.ResourceId
+  nameWithType: IPropertyEntry.ResourceId
+- uid: CADability.UserInterface.IPropertyEntry.ResourceId*
+  name: ResourceId
+  href: api/CADability.UserInterface.IPropertyEntry.html#CADability_UserInterface_IPropertyEntry_ResourceId_
+  commentId: Overload:CADability.UserInterface.IPropertyEntry.ResourceId
+  isSpec: "True"
+  fullName: CADability.UserInterface.IPropertyEntry.ResourceId
+  nameWithType: IPropertyEntry.ResourceId
 - uid: CADability.UserInterface.IPropertyEntry.Select
   name: Select()
   href: api/CADability.UserInterface.IPropertyEntry.html#CADability_UserInterface_IPropertyEntry_Select
@@ -129932,19 +129958,6 @@ references:
   isSpec: "True"
   fullName: CADability.UserInterface.IPropertyEntry.SubItems
   nameWithType: IPropertyEntry.SubItems
-- uid: CADability.UserInterface.IPropertyEntry.ToolTip
-  name: ToolTip
-  href: api/CADability.UserInterface.IPropertyEntry.html#CADability_UserInterface_IPropertyEntry_ToolTip
-  commentId: P:CADability.UserInterface.IPropertyEntry.ToolTip
-  fullName: CADability.UserInterface.IPropertyEntry.ToolTip
-  nameWithType: IPropertyEntry.ToolTip
-- uid: CADability.UserInterface.IPropertyEntry.ToolTip*
-  name: ToolTip
-  href: api/CADability.UserInterface.IPropertyEntry.html#CADability_UserInterface_IPropertyEntry_ToolTip_
-  commentId: Overload:CADability.UserInterface.IPropertyEntry.ToolTip
-  isSpec: "True"
-  fullName: CADability.UserInterface.IPropertyEntry.ToolTip
-  nameWithType: IPropertyEntry.ToolTip
 - uid: CADability.UserInterface.IPropertyEntry.UnSelected(CADability.UserInterface.IPropertyEntry)
   name: UnSelected(IPropertyEntry)
   href: api/CADability.UserInterface.IPropertyEntry.html#CADability_UserInterface_IPropertyEntry_UnSelected_CADability_UserInterface_IPropertyEntry_
@@ -131512,6 +131525,19 @@ references:
   commentId: F:CADability.UserInterface.IShowPropertyImpl.resourceId
   fullName: CADability.UserInterface.IShowPropertyImpl.resourceId
   nameWithType: IShowPropertyImpl.resourceId
+- uid: CADability.UserInterface.IShowPropertyImpl.ResourceId
+  name: ResourceId
+  href: api/CADability.UserInterface.IShowPropertyImpl.html#CADability_UserInterface_IShowPropertyImpl_ResourceId
+  commentId: P:CADability.UserInterface.IShowPropertyImpl.ResourceId
+  fullName: CADability.UserInterface.IShowPropertyImpl.ResourceId
+  nameWithType: IShowPropertyImpl.ResourceId
+- uid: CADability.UserInterface.IShowPropertyImpl.ResourceId*
+  name: ResourceId
+  href: api/CADability.UserInterface.IShowPropertyImpl.html#CADability_UserInterface_IShowPropertyImpl_ResourceId_
+  commentId: Overload:CADability.UserInterface.IShowPropertyImpl.ResourceId
+  isSpec: "True"
+  fullName: CADability.UserInterface.IShowPropertyImpl.ResourceId
+  nameWithType: IShowPropertyImpl.ResourceId
 - uid: CADability.UserInterface.IShowPropertyImpl.Select
   name: Select()
   href: api/CADability.UserInterface.IShowPropertyImpl.html#CADability_UserInterface_IShowPropertyImpl_Select
@@ -131667,19 +131693,6 @@ references:
   isSpec: "True"
   fullName: CADability.UserInterface.IShowPropertyImpl.SuppressFlags
   nameWithType: IShowPropertyImpl.SuppressFlags
-- uid: CADability.UserInterface.IShowPropertyImpl.ToolTip
-  name: ToolTip
-  href: api/CADability.UserInterface.IShowPropertyImpl.html#CADability_UserInterface_IShowPropertyImpl_ToolTip
-  commentId: P:CADability.UserInterface.IShowPropertyImpl.ToolTip
-  fullName: CADability.UserInterface.IShowPropertyImpl.ToolTip
-  nameWithType: IShowPropertyImpl.ToolTip
-- uid: CADability.UserInterface.IShowPropertyImpl.ToolTip*
-  name: ToolTip
-  href: api/CADability.UserInterface.IShowPropertyImpl.html#CADability_UserInterface_IShowPropertyImpl_ToolTip_
-  commentId: Overload:CADability.UserInterface.IShowPropertyImpl.ToolTip
-  isSpec: "True"
-  fullName: CADability.UserInterface.IShowPropertyImpl.ToolTip
-  nameWithType: IShowPropertyImpl.ToolTip
 - uid: CADability.UserInterface.IShowPropertyImpl.UnSelected
   name: UnSelected()
   href: api/CADability.UserInterface.IShowPropertyImpl.html#CADability_UserInterface_IShowPropertyImpl_UnSelected
@@ -133928,6 +133941,12 @@ references:
   commentId: M:CADability.UserInterface.PropertyEntryImpl.#ctor
   fullName: CADability.UserInterface.PropertyEntryImpl.PropertyEntryImpl()
   nameWithType: PropertyEntryImpl.PropertyEntryImpl()
+- uid: CADability.UserInterface.PropertyEntryImpl.#ctor(CADability.IFrame)
+  name: PropertyEntryImpl(IFrame)
+  href: api/CADability.UserInterface.PropertyEntryImpl.html#CADability_UserInterface_PropertyEntryImpl__ctor_CADability_IFrame_
+  commentId: M:CADability.UserInterface.PropertyEntryImpl.#ctor(CADability.IFrame)
+  fullName: CADability.UserInterface.PropertyEntryImpl.PropertyEntryImpl(CADability.IFrame)
+  nameWithType: PropertyEntryImpl.PropertyEntryImpl(IFrame)
 - uid: CADability.UserInterface.PropertyEntryImpl.#ctor(System.String)
   name: PropertyEntryImpl(String)
   href: api/CADability.UserInterface.PropertyEntryImpl.html#CADability_UserInterface_PropertyEntryImpl__ctor_System_String_
@@ -134614,6 +134633,19 @@ references:
   commentId: F:CADability.UserInterface.PropertyEntryImpl.resourceId
   fullName: CADability.UserInterface.PropertyEntryImpl.resourceId
   nameWithType: PropertyEntryImpl.resourceId
+- uid: CADability.UserInterface.PropertyEntryImpl.ResourceId
+  name: ResourceId
+  href: api/CADability.UserInterface.PropertyEntryImpl.html#CADability_UserInterface_PropertyEntryImpl_ResourceId
+  commentId: P:CADability.UserInterface.PropertyEntryImpl.ResourceId
+  fullName: CADability.UserInterface.PropertyEntryImpl.ResourceId
+  nameWithType: PropertyEntryImpl.ResourceId
+- uid: CADability.UserInterface.PropertyEntryImpl.ResourceId*
+  name: ResourceId
+  href: api/CADability.UserInterface.PropertyEntryImpl.html#CADability_UserInterface_PropertyEntryImpl_ResourceId_
+  commentId: Overload:CADability.UserInterface.PropertyEntryImpl.ResourceId
+  isSpec: "True"
+  fullName: CADability.UserInterface.PropertyEntryImpl.ResourceId
+  nameWithType: PropertyEntryImpl.ResourceId
 - uid: CADability.UserInterface.PropertyEntryImpl.Select
   name: Select()
   href: api/CADability.UserInterface.PropertyEntryImpl.html#CADability_UserInterface_PropertyEntryImpl_Select
@@ -134698,19 +134730,6 @@ references:
   isSpec: "True"
   fullName: CADability.UserInterface.PropertyEntryImpl.SubItems
   nameWithType: PropertyEntryImpl.SubItems
-- uid: CADability.UserInterface.PropertyEntryImpl.ToolTip
-  name: ToolTip
-  href: api/CADability.UserInterface.PropertyEntryImpl.html#CADability_UserInterface_PropertyEntryImpl_ToolTip
-  commentId: P:CADability.UserInterface.PropertyEntryImpl.ToolTip
-  fullName: CADability.UserInterface.PropertyEntryImpl.ToolTip
-  nameWithType: PropertyEntryImpl.ToolTip
-- uid: CADability.UserInterface.PropertyEntryImpl.ToolTip*
-  name: ToolTip
-  href: api/CADability.UserInterface.PropertyEntryImpl.html#CADability_UserInterface_PropertyEntryImpl_ToolTip_
-  commentId: Overload:CADability.UserInterface.PropertyEntryImpl.ToolTip
-  isSpec: "True"
-  fullName: CADability.UserInterface.PropertyEntryImpl.ToolTip
-  nameWithType: PropertyEntryImpl.ToolTip
 - uid: CADability.UserInterface.PropertyEntryImpl.UnSelected(CADability.UserInterface.IPropertyEntry)
   name: UnSelected(IPropertyEntry)
   href: api/CADability.UserInterface.PropertyEntryImpl.html#CADability_UserInterface_PropertyEntryImpl_UnSelected_CADability_UserInterface_IPropertyEntry_
