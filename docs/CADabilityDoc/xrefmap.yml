@@ -126315,6 +126315,19 @@ references:
   commentId: E:CADability.UserInterface.DoubleProperty.GetDoubleEvent
   fullName: CADability.UserInterface.DoubleProperty.GetDoubleEvent
   nameWithType: DoubleProperty.GetDoubleEvent
+- uid: CADability.UserInterface.DoubleProperty.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name: GetObjectData(SerializationInfo, StreamingContext)
+  href: api/CADability.UserInterface.DoubleProperty.html#CADability_UserInterface_DoubleProperty_GetObjectData_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_
+  commentId: M:CADability.UserInterface.DoubleProperty.GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  fullName: CADability.UserInterface.DoubleProperty.GetObjectData(System.Runtime.Serialization.SerializationInfo, System.Runtime.Serialization.StreamingContext)
+  nameWithType: DoubleProperty.GetObjectData(SerializationInfo, StreamingContext)
+- uid: CADability.UserInterface.DoubleProperty.GetObjectData*
+  name: GetObjectData
+  href: api/CADability.UserInterface.DoubleProperty.html#CADability_UserInterface_DoubleProperty_GetObjectData_
+  commentId: Overload:CADability.UserInterface.DoubleProperty.GetObjectData
+  isSpec: "True"
+  fullName: CADability.UserInterface.DoubleProperty.GetObjectData
+  nameWithType: DoubleProperty.GetObjectData
 - uid: CADability.UserInterface.DoubleProperty.LabelChangedDelegate
   name: DoubleProperty.LabelChangedDelegate
   href: api/CADability.UserInterface.DoubleProperty.LabelChangedDelegate.html
@@ -126364,23 +126377,6 @@ references:
   commentId: E:CADability.UserInterface.DoubleProperty.SetDoubleEvent
   fullName: CADability.UserInterface.DoubleProperty.SetDoubleEvent
   nameWithType: DoubleProperty.SetDoubleEvent
-- uid: CADability.UserInterface.DoubleProperty.System#Runtime#Serialization#ISerializable#GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
-  name: ISerializable.GetObjectData(SerializationInfo, StreamingContext)
-  href: api/CADability.UserInterface.DoubleProperty.html#CADability_UserInterface_DoubleProperty_System_Runtime_Serialization_ISerializable_GetObjectData_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_
-  commentId: M:CADability.UserInterface.DoubleProperty.System#Runtime#Serialization#ISerializable#GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
-  name.vb: System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
-  fullName: CADability.UserInterface.DoubleProperty.System.Runtime.Serialization.ISerializable.GetObjectData(System.Runtime.Serialization.SerializationInfo, System.Runtime.Serialization.StreamingContext)
-  nameWithType: DoubleProperty.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
-  nameWithType.vb: DoubleProperty.System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
-- uid: CADability.UserInterface.DoubleProperty.System#Runtime#Serialization#ISerializable#GetObjectData*
-  name: ISerializable.GetObjectData
-  href: api/CADability.UserInterface.DoubleProperty.html#CADability_UserInterface_DoubleProperty_System_Runtime_Serialization_ISerializable_GetObjectData_
-  commentId: Overload:CADability.UserInterface.DoubleProperty.System#Runtime#Serialization#ISerializable#GetObjectData
-  isSpec: "True"
-  name.vb: System.Runtime.Serialization.ISerializable.GetObjectData
-  fullName: CADability.UserInterface.DoubleProperty.System.Runtime.Serialization.ISerializable.GetObjectData
-  nameWithType: DoubleProperty.ISerializable.GetObjectData
-  nameWithType.vb: DoubleProperty.System.Runtime.Serialization.ISerializable.GetObjectData
 - uid: CADability.UserInterface.DoubleProperty.TextToValue(System.String,System.Double@)
   name: TextToValue(String, out Double)
   href: api/CADability.UserInterface.DoubleProperty.html#CADability_UserInterface_DoubleProperty_TextToValue_System_String_System_Double__
