@@ -26633,6 +26633,15 @@ references:
   fullName.vb: CADability.Curve2D.Ellipse2D.FromFivePoints(CADability.GeoPoint2D())
   nameWithType: Ellipse2D.FromFivePoints(GeoPoint2D[])
   nameWithType.vb: Ellipse2D.FromFivePoints(GeoPoint2D())
+- uid: CADability.Curve2D.Ellipse2D.FromFivePoints(CADability.GeoPoint2D[],System.Boolean)
+  name: FromFivePoints(GeoPoint2D[], Boolean)
+  href: api/CADability.Curve2D.Ellipse2D.html#CADability_Curve2D_Ellipse2D_FromFivePoints_CADability_GeoPoint2D___System_Boolean_
+  commentId: M:CADability.Curve2D.Ellipse2D.FromFivePoints(CADability.GeoPoint2D[],System.Boolean)
+  name.vb: FromFivePoints(GeoPoint2D(), Boolean)
+  fullName: CADability.Curve2D.Ellipse2D.FromFivePoints(CADability.GeoPoint2D[], System.Boolean)
+  fullName.vb: CADability.Curve2D.Ellipse2D.FromFivePoints(CADability.GeoPoint2D(), System.Boolean)
+  nameWithType: Ellipse2D.FromFivePoints(GeoPoint2D[], Boolean)
+  nameWithType.vb: Ellipse2D.FromFivePoints(GeoPoint2D(), Boolean)
 - uid: CADability.Curve2D.Ellipse2D.FromFivePoints*
   name: FromFivePoints
   href: api/CADability.Curve2D.Ellipse2D.html#CADability_Curve2D_Ellipse2D_FromFivePoints_
@@ -35342,6 +35351,19 @@ references:
   isSpec: "True"
   fullName: CADability.FrameImpl.DesignMode
   nameWithType: FrameImpl.DesignMode
+- uid: CADability.FrameImpl.Dispose
+  name: Dispose()
+  href: api/CADability.FrameImpl.html#CADability_FrameImpl_Dispose
+  commentId: M:CADability.FrameImpl.Dispose
+  fullName: CADability.FrameImpl.Dispose()
+  nameWithType: FrameImpl.Dispose()
+- uid: CADability.FrameImpl.Dispose*
+  name: Dispose
+  href: api/CADability.FrameImpl.html#CADability_FrameImpl_Dispose_
+  commentId: Overload:CADability.FrameImpl.Dispose
+  isSpec: "True"
+  fullName: CADability.FrameImpl.Dispose
+  nameWithType: FrameImpl.Dispose
 - uid: CADability.FrameImpl.DragDropDelegate
   name: FrameImpl.DragDropDelegate
   href: api/CADability.FrameImpl.DragDropDelegate.html
@@ -41846,6 +41868,22 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ConicalSurface.GetNaturalBounds
   nameWithType: ConicalSurface.GetNaturalBounds
+- uid: CADability.GeoObject.ConicalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name: GetNonPeriodicSurface(ICurve[])
+  href: api/CADability.GeoObject.ConicalSurface.html#CADability_GeoObject_ConicalSurface_GetNonPeriodicSurface_CADability_GeoObject_ICurve___
+  commentId: M:CADability.GeoObject.ConicalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name.vb: GetNonPeriodicSurface(ICurve())
+  fullName: CADability.GeoObject.ConicalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  fullName.vb: CADability.GeoObject.ConicalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve())
+  nameWithType: ConicalSurface.GetNonPeriodicSurface(ICurve[])
+  nameWithType.vb: ConicalSurface.GetNonPeriodicSurface(ICurve())
+- uid: CADability.GeoObject.ConicalSurface.GetNonPeriodicSurface*
+  name: GetNonPeriodicSurface
+  href: api/CADability.GeoObject.ConicalSurface.html#CADability_GeoObject_ConicalSurface_GetNonPeriodicSurface_
+  commentId: Overload:CADability.GeoObject.ConicalSurface.GetNonPeriodicSurface
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurface.GetNonPeriodicSurface
+  nameWithType: ConicalSurface.GetNonPeriodicSurface
 - uid: CADability.GeoObject.ConicalSurface.GetNormal(CADability.GeoPoint2D)
   name: GetNormal(GeoPoint2D)
   href: api/CADability.GeoObject.ConicalSurface.html#CADability_GeoObject_ConicalSurface_GetNormal_CADability_GeoPoint2D_
@@ -42350,6 +42388,402 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ConicalSurface.ZAxis
   nameWithType: ConicalSurface.ZAxis
+- uid: CADability.GeoObject.ConicalSurfaceNP
+  name: ConicalSurfaceNP
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html
+  commentId: T:CADability.GeoObject.ConicalSurfaceNP
+  fullName: CADability.GeoObject.ConicalSurfaceNP
+  nameWithType: ConicalSurfaceNP
+- uid: CADability.GeoObject.ConicalSurfaceNP.#ctor
+  name: ConicalSurfaceNP()
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP__ctor
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.#ctor
+  fullName: CADability.GeoObject.ConicalSurfaceNP.ConicalSurfaceNP()
+  nameWithType: ConicalSurfaceNP.ConicalSurfaceNP()
+- uid: CADability.GeoObject.ConicalSurfaceNP.#ctor(CADability.GeoPoint,CADability.GeoVector,CADability.GeoVector,CADability.GeoVector)
+  name: ConicalSurfaceNP(GeoPoint, GeoVector, GeoVector, GeoVector)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP__ctor_CADability_GeoPoint_CADability_GeoVector_CADability_GeoVector_CADability_GeoVector_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.#ctor(CADability.GeoPoint,CADability.GeoVector,CADability.GeoVector,CADability.GeoVector)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.ConicalSurfaceNP(CADability.GeoPoint, CADability.GeoVector, CADability.GeoVector, CADability.GeoVector)
+  nameWithType: ConicalSurfaceNP.ConicalSurfaceNP(GeoPoint, GeoVector, GeoVector, GeoVector)
+- uid: CADability.GeoObject.ConicalSurfaceNP.#ctor(CADability.GeoPoint,CADability.GeoVector,CADability.GeoVector,CADability.GeoVector,System.Double)
+  name: ConicalSurfaceNP(GeoPoint, GeoVector, GeoVector, GeoVector, Double)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP__ctor_CADability_GeoPoint_CADability_GeoVector_CADability_GeoVector_CADability_GeoVector_System_Double_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.#ctor(CADability.GeoPoint,CADability.GeoVector,CADability.GeoVector,CADability.GeoVector,System.Double)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.ConicalSurfaceNP(CADability.GeoPoint, CADability.GeoVector, CADability.GeoVector, CADability.GeoVector, System.Double)
+  nameWithType: ConicalSurfaceNP.ConicalSurfaceNP(GeoPoint, GeoVector, GeoVector, GeoVector, Double)
+- uid: CADability.GeoObject.ConicalSurfaceNP.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name: ConicalSurfaceNP(SerializationInfo, StreamingContext)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP__ctor_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.ConicalSurfaceNP(System.Runtime.Serialization.SerializationInfo, System.Runtime.Serialization.StreamingContext)
+  nameWithType: ConicalSurfaceNP.ConicalSurfaceNP(SerializationInfo, StreamingContext)
+- uid: CADability.GeoObject.ConicalSurfaceNP.#ctor*
+  name: ConicalSurfaceNP
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP__ctor_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.#ctor
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.ConicalSurfaceNP
+  nameWithType: ConicalSurfaceNP.ConicalSurfaceNP
+- uid: CADability.GeoObject.ConicalSurfaceNP.CADability#IJsonSerialize#GetObjectData(CADability.IJsonWriteData)
+  name: IJsonSerialize.GetObjectData(IJsonWriteData)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_CADability_IJsonSerialize_GetObjectData_CADability_IJsonWriteData_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.CADability#IJsonSerialize#GetObjectData(CADability.IJsonWriteData)
+  name.vb: CADability.IJsonSerialize.GetObjectData(IJsonWriteData)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.CADability.IJsonSerialize.GetObjectData(CADability.IJsonWriteData)
+  nameWithType: ConicalSurfaceNP.IJsonSerialize.GetObjectData(IJsonWriteData)
+  nameWithType.vb: ConicalSurfaceNP.CADability.IJsonSerialize.GetObjectData(IJsonWriteData)
+- uid: CADability.GeoObject.ConicalSurfaceNP.CADability#IJsonSerialize#GetObjectData*
+  name: IJsonSerialize.GetObjectData
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_CADability_IJsonSerialize_GetObjectData_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.CADability#IJsonSerialize#GetObjectData
+  isSpec: "True"
+  name.vb: CADability.IJsonSerialize.GetObjectData
+  fullName: CADability.GeoObject.ConicalSurfaceNP.CADability.IJsonSerialize.GetObjectData
+  nameWithType: ConicalSurfaceNP.IJsonSerialize.GetObjectData
+  nameWithType.vb: ConicalSurfaceNP.CADability.IJsonSerialize.GetObjectData
+- uid: CADability.GeoObject.ConicalSurfaceNP.CADability#IJsonSerialize#SetObjectData(CADability.IJsonReadData)
+  name: IJsonSerialize.SetObjectData(IJsonReadData)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_CADability_IJsonSerialize_SetObjectData_CADability_IJsonReadData_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.CADability#IJsonSerialize#SetObjectData(CADability.IJsonReadData)
+  name.vb: CADability.IJsonSerialize.SetObjectData(IJsonReadData)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.CADability.IJsonSerialize.SetObjectData(CADability.IJsonReadData)
+  nameWithType: ConicalSurfaceNP.IJsonSerialize.SetObjectData(IJsonReadData)
+  nameWithType.vb: ConicalSurfaceNP.CADability.IJsonSerialize.SetObjectData(IJsonReadData)
+- uid: CADability.GeoObject.ConicalSurfaceNP.CADability#IJsonSerialize#SetObjectData*
+  name: IJsonSerialize.SetObjectData
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_CADability_IJsonSerialize_SetObjectData_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.CADability#IJsonSerialize#SetObjectData
+  isSpec: "True"
+  name.vb: CADability.IJsonSerialize.SetObjectData
+  fullName: CADability.GeoObject.ConicalSurfaceNP.CADability.IJsonSerialize.SetObjectData
+  nameWithType: ConicalSurfaceNP.IJsonSerialize.SetObjectData
+  nameWithType.vb: ConicalSurfaceNP.CADability.IJsonSerialize.SetObjectData
+- uid: CADability.GeoObject.ConicalSurfaceNP.Clone
+  name: Clone()
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_Clone
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.Clone
+  fullName: CADability.GeoObject.ConicalSurfaceNP.Clone()
+  nameWithType: ConicalSurfaceNP.Clone()
+- uid: CADability.GeoObject.ConicalSurfaceNP.Clone*
+  name: Clone
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_Clone_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.Clone
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.Clone
+  nameWithType: ConicalSurfaceNP.Clone
+- uid: CADability.GeoObject.ConicalSurfaceNP.CopyData(CADability.GeoObject.ISurface)
+  name: CopyData(ISurface)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_CopyData_CADability_GeoObject_ISurface_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.CopyData(CADability.GeoObject.ISurface)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.CopyData(CADability.GeoObject.ISurface)
+  nameWithType: ConicalSurfaceNP.CopyData(ISurface)
+- uid: CADability.GeoObject.ConicalSurfaceNP.CopyData*
+  name: CopyData
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_CopyData_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.CopyData
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.CopyData
+  nameWithType: ConicalSurfaceNP.CopyData
+- uid: CADability.GeoObject.ConicalSurfaceNP.DebugImplicit(CADability.GeoPoint)
+  name: DebugImplicit(GeoPoint)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_DebugImplicit_CADability_GeoPoint_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.DebugImplicit(CADability.GeoPoint)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.DebugImplicit(CADability.GeoPoint)
+  nameWithType: ConicalSurfaceNP.DebugImplicit(GeoPoint)
+- uid: CADability.GeoObject.ConicalSurfaceNP.DebugImplicit*
+  name: DebugImplicit
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_DebugImplicit_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.DebugImplicit
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.DebugImplicit
+  nameWithType: ConicalSurfaceNP.DebugImplicit
+- uid: CADability.GeoObject.ConicalSurfaceNP.Derivation2At(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@)
+  name: Derivation2At(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector, out GeoVector, out GeoVector, out GeoVector)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_Derivation2At_CADability_GeoPoint2D_CADability_GeoPoint__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.Derivation2At(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@)
+  name.vb: Derivation2At(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.Derivation2At(CADability.GeoPoint2D, out CADability.GeoPoint, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector)
+  fullName.vb: CADability.GeoObject.ConicalSurfaceNP.Derivation2At(CADability.GeoPoint2D, ByRef CADability.GeoPoint, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector)
+  nameWithType: ConicalSurfaceNP.Derivation2At(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector, out GeoVector, out GeoVector, out GeoVector)
+  nameWithType.vb: ConicalSurfaceNP.Derivation2At(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector)
+- uid: CADability.GeoObject.ConicalSurfaceNP.Derivation2At*
+  name: Derivation2At
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_Derivation2At_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.Derivation2At
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.Derivation2At
+  nameWithType: ConicalSurfaceNP.Derivation2At
+- uid: CADability.GeoObject.ConicalSurfaceNP.DerivationAt(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@)
+  name: DerivationAt(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_DerivationAt_CADability_GeoPoint2D_CADability_GeoPoint__CADability_GeoVector__CADability_GeoVector__
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.DerivationAt(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@)
+  name.vb: DerivationAt(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.DerivationAt(CADability.GeoPoint2D, out CADability.GeoPoint, out CADability.GeoVector, out CADability.GeoVector)
+  fullName.vb: CADability.GeoObject.ConicalSurfaceNP.DerivationAt(CADability.GeoPoint2D, ByRef CADability.GeoPoint, ByRef CADability.GeoVector, ByRef CADability.GeoVector)
+  nameWithType: ConicalSurfaceNP.DerivationAt(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector)
+  nameWithType.vb: ConicalSurfaceNP.DerivationAt(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector)
+- uid: CADability.GeoObject.ConicalSurfaceNP.DerivationAt*
+  name: DerivationAt
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_DerivationAt_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.DerivationAt
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.DerivationAt
+  nameWithType: ConicalSurfaceNP.DerivationAt
+- uid: CADability.GeoObject.ConicalSurfaceNP.FixedU(System.Double,System.Double,System.Double)
+  name: FixedU(Double, Double, Double)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_FixedU_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.FixedU(System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.FixedU(System.Double, System.Double, System.Double)
+  nameWithType: ConicalSurfaceNP.FixedU(Double, Double, Double)
+- uid: CADability.GeoObject.ConicalSurfaceNP.FixedU*
+  name: FixedU
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_FixedU_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.FixedU
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.FixedU
+  nameWithType: ConicalSurfaceNP.FixedU
+- uid: CADability.GeoObject.ConicalSurfaceNP.FixedV(System.Double,System.Double,System.Double)
+  name: FixedV(Double, Double, Double)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_FixedV_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.FixedV(System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.FixedV(System.Double, System.Double, System.Double)
+  nameWithType: ConicalSurfaceNP.FixedV(Double, Double, Double)
+- uid: CADability.GeoObject.ConicalSurfaceNP.FixedV*
+  name: FixedV
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_FixedV_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.FixedV
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.FixedV
+  nameWithType: ConicalSurfaceNP.FixedV
+- uid: CADability.GeoObject.ConicalSurfaceNP.GetImplicitPolynomial
+  name: GetImplicitPolynomial()
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_GetImplicitPolynomial
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.GetImplicitPolynomial
+  fullName: CADability.GeoObject.ConicalSurfaceNP.GetImplicitPolynomial()
+  nameWithType: ConicalSurfaceNP.GetImplicitPolynomial()
+- uid: CADability.GeoObject.ConicalSurfaceNP.GetImplicitPolynomial*
+  name: GetImplicitPolynomial
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_GetImplicitPolynomial_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.GetImplicitPolynomial
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.GetImplicitPolynomial
+  nameWithType: ConicalSurfaceNP.GetImplicitPolynomial
+- uid: CADability.GeoObject.ConicalSurfaceNP.GetModified(CADability.ModOp)
+  name: GetModified(ModOp)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_GetModified_CADability_ModOp_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.GetModified(CADability.ModOp)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.GetModified(CADability.ModOp)
+  nameWithType: ConicalSurfaceNP.GetModified(ModOp)
+- uid: CADability.GeoObject.ConicalSurfaceNP.GetModified*
+  name: GetModified
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_GetModified_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.GetModified
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.GetModified
+  nameWithType: ConicalSurfaceNP.GetModified
+- uid: CADability.GeoObject.ConicalSurfaceNP.GetProjectedCurve(CADability.GeoObject.ICurve,System.Double)
+  name: GetProjectedCurve(ICurve, Double)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_GetProjectedCurve_CADability_GeoObject_ICurve_System_Double_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.GetProjectedCurve(CADability.GeoObject.ICurve,System.Double)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.GetProjectedCurve(CADability.GeoObject.ICurve, System.Double)
+  nameWithType: ConicalSurfaceNP.GetProjectedCurve(ICurve, Double)
+- uid: CADability.GeoObject.ConicalSurfaceNP.GetProjectedCurve*
+  name: GetProjectedCurve
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_GetProjectedCurve_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.GetProjectedCurve
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.GetProjectedCurve
+  nameWithType: ConicalSurfaceNP.GetProjectedCurve
+- uid: CADability.GeoObject.ConicalSurfaceNP.GetTangentCurves(CADability.GeoVector,System.Double,System.Double,System.Double,System.Double)
+  name: GetTangentCurves(GeoVector, Double, Double, Double, Double)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_GetTangentCurves_CADability_GeoVector_System_Double_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.GetTangentCurves(CADability.GeoVector,System.Double,System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.GetTangentCurves(CADability.GeoVector, System.Double, System.Double, System.Double, System.Double)
+  nameWithType: ConicalSurfaceNP.GetTangentCurves(GeoVector, Double, Double, Double, Double)
+- uid: CADability.GeoObject.ConicalSurfaceNP.GetTangentCurves*
+  name: GetTangentCurves
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_GetTangentCurves_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.GetTangentCurves
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.GetTangentCurves
+  nameWithType: ConicalSurfaceNP.GetTangentCurves
+- uid: CADability.GeoObject.ConicalSurfaceNP.IsUPeriodic
+  name: IsUPeriodic
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_IsUPeriodic
+  commentId: P:CADability.GeoObject.ConicalSurfaceNP.IsUPeriodic
+  fullName: CADability.GeoObject.ConicalSurfaceNP.IsUPeriodic
+  nameWithType: ConicalSurfaceNP.IsUPeriodic
+- uid: CADability.GeoObject.ConicalSurfaceNP.IsUPeriodic*
+  name: IsUPeriodic
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_IsUPeriodic_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.IsUPeriodic
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.IsUPeriodic
+  nameWithType: ConicalSurfaceNP.IsUPeriodic
+- uid: CADability.GeoObject.ConicalSurfaceNP.IsVPeriodic
+  name: IsVPeriodic
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_IsVPeriodic
+  commentId: P:CADability.GeoObject.ConicalSurfaceNP.IsVPeriodic
+  fullName: CADability.GeoObject.ConicalSurfaceNP.IsVPeriodic
+  nameWithType: ConicalSurfaceNP.IsVPeriodic
+- uid: CADability.GeoObject.ConicalSurfaceNP.IsVPeriodic*
+  name: IsVPeriodic
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_IsVPeriodic_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.IsVPeriodic
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.IsVPeriodic
+  nameWithType: ConicalSurfaceNP.IsVPeriodic
+- uid: CADability.GeoObject.ConicalSurfaceNP.Make3dCurve(CADability.Curve2D.ICurve2D)
+  name: Make3dCurve(ICurve2D)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_Make3dCurve_CADability_Curve2D_ICurve2D_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.Make3dCurve(CADability.Curve2D.ICurve2D)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.Make3dCurve(CADability.Curve2D.ICurve2D)
+  nameWithType: ConicalSurfaceNP.Make3dCurve(ICurve2D)
+- uid: CADability.GeoObject.ConicalSurfaceNP.Make3dCurve*
+  name: Make3dCurve
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_Make3dCurve_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.Make3dCurve
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.Make3dCurve
+  nameWithType: ConicalSurfaceNP.Make3dCurve
+- uid: CADability.GeoObject.ConicalSurfaceNP.OpeningAngle
+  name: OpeningAngle
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_OpeningAngle
+  commentId: P:CADability.GeoObject.ConicalSurfaceNP.OpeningAngle
+  fullName: CADability.GeoObject.ConicalSurfaceNP.OpeningAngle
+  nameWithType: ConicalSurfaceNP.OpeningAngle
+- uid: CADability.GeoObject.ConicalSurfaceNP.OpeningAngle*
+  name: OpeningAngle
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_OpeningAngle_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.OpeningAngle
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.OpeningAngle
+  nameWithType: ConicalSurfaceNP.OpeningAngle
+- uid: CADability.GeoObject.ConicalSurfaceNP.PerpendicularFoot(CADability.GeoPoint)
+  name: PerpendicularFoot(GeoPoint)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_PerpendicularFoot_CADability_GeoPoint_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.PerpendicularFoot(CADability.GeoPoint)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.PerpendicularFoot(CADability.GeoPoint)
+  nameWithType: ConicalSurfaceNP.PerpendicularFoot(GeoPoint)
+- uid: CADability.GeoObject.ConicalSurfaceNP.PerpendicularFoot*
+  name: PerpendicularFoot
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_PerpendicularFoot_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.PerpendicularFoot
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.PerpendicularFoot
+  nameWithType: ConicalSurfaceNP.PerpendicularFoot
+- uid: CADability.GeoObject.ConicalSurfaceNP.PointAt(CADability.GeoPoint2D)
+  name: PointAt(GeoPoint2D)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_PointAt_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.PointAt(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.PointAt(CADability.GeoPoint2D)
+  nameWithType: ConicalSurfaceNP.PointAt(GeoPoint2D)
+- uid: CADability.GeoObject.ConicalSurfaceNP.PointAt*
+  name: PointAt
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_PointAt_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.PointAt
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.PointAt
+  nameWithType: ConicalSurfaceNP.PointAt
+- uid: CADability.GeoObject.ConicalSurfaceNP.PositionOf(CADability.GeoPoint)
+  name: PositionOf(GeoPoint)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_PositionOf_CADability_GeoPoint_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.PositionOf(CADability.GeoPoint)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.PositionOf(CADability.GeoPoint)
+  nameWithType: ConicalSurfaceNP.PositionOf(GeoPoint)
+- uid: CADability.GeoObject.ConicalSurfaceNP.PositionOf*
+  name: PositionOf
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_PositionOf_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.PositionOf
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.PositionOf
+  nameWithType: ConicalSurfaceNP.PositionOf
+- uid: CADability.GeoObject.ConicalSurfaceNP.ReverseOrientation
+  name: ReverseOrientation()
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_ReverseOrientation
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.ReverseOrientation
+  fullName: CADability.GeoObject.ConicalSurfaceNP.ReverseOrientation()
+  nameWithType: ConicalSurfaceNP.ReverseOrientation()
+- uid: CADability.GeoObject.ConicalSurfaceNP.ReverseOrientation*
+  name: ReverseOrientation
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_ReverseOrientation_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.ReverseOrientation
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.ReverseOrientation
+  nameWithType: ConicalSurfaceNP.ReverseOrientation
+- uid: CADability.GeoObject.ConicalSurfaceNP.SameGeometry(CADability.BoundingRect,CADability.GeoObject.ISurface,CADability.BoundingRect,System.Double,CADability.ModOp2D@)
+  name: SameGeometry(BoundingRect, ISurface, BoundingRect, Double, out ModOp2D)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_SameGeometry_CADability_BoundingRect_CADability_GeoObject_ISurface_CADability_BoundingRect_System_Double_CADability_ModOp2D__
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.SameGeometry(CADability.BoundingRect,CADability.GeoObject.ISurface,CADability.BoundingRect,System.Double,CADability.ModOp2D@)
+  name.vb: SameGeometry(BoundingRect, ISurface, BoundingRect, Double, ByRef ModOp2D)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.SameGeometry(CADability.BoundingRect, CADability.GeoObject.ISurface, CADability.BoundingRect, System.Double, out CADability.ModOp2D)
+  fullName.vb: CADability.GeoObject.ConicalSurfaceNP.SameGeometry(CADability.BoundingRect, CADability.GeoObject.ISurface, CADability.BoundingRect, System.Double, ByRef CADability.ModOp2D)
+  nameWithType: ConicalSurfaceNP.SameGeometry(BoundingRect, ISurface, BoundingRect, Double, out ModOp2D)
+  nameWithType.vb: ConicalSurfaceNP.SameGeometry(BoundingRect, ISurface, BoundingRect, Double, ByRef ModOp2D)
+- uid: CADability.GeoObject.ConicalSurfaceNP.SameGeometry*
+  name: SameGeometry
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_SameGeometry_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.SameGeometry
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.SameGeometry
+  nameWithType: ConicalSurfaceNP.SameGeometry
+- uid: CADability.GeoObject.ConicalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name: ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_System_Runtime_Serialization_ISerializable_GetObjectData_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name.vb: System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData(System.Runtime.Serialization.SerializationInfo, System.Runtime.Serialization.StreamingContext)
+  nameWithType: ConicalSurfaceNP.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  nameWithType.vb: ConicalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+- uid: CADability.GeoObject.ConicalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData*
+  name: ISerializable.GetObjectData
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_System_Runtime_Serialization_ISerializable_GetObjectData_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData
+  isSpec: "True"
+  name.vb: System.Runtime.Serialization.ISerializable.GetObjectData
+  fullName: CADability.GeoObject.ConicalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData
+  nameWithType: ConicalSurfaceNP.ISerializable.GetObjectData
+  nameWithType.vb: ConicalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData
+- uid: CADability.GeoObject.ConicalSurfaceNP.UDirection(CADability.GeoPoint2D)
+  name: UDirection(GeoPoint2D)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_UDirection_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.UDirection(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.UDirection(CADability.GeoPoint2D)
+  nameWithType: ConicalSurfaceNP.UDirection(GeoPoint2D)
+- uid: CADability.GeoObject.ConicalSurfaceNP.UDirection*
+  name: UDirection
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_UDirection_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.UDirection
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.UDirection
+  nameWithType: ConicalSurfaceNP.UDirection
+- uid: CADability.GeoObject.ConicalSurfaceNP.UvChangesWithModification
+  name: UvChangesWithModification
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_UvChangesWithModification
+  commentId: P:CADability.GeoObject.ConicalSurfaceNP.UvChangesWithModification
+  fullName: CADability.GeoObject.ConicalSurfaceNP.UvChangesWithModification
+  nameWithType: ConicalSurfaceNP.UvChangesWithModification
+- uid: CADability.GeoObject.ConicalSurfaceNP.UvChangesWithModification*
+  name: UvChangesWithModification
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_UvChangesWithModification_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.UvChangesWithModification
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.UvChangesWithModification
+  nameWithType: ConicalSurfaceNP.UvChangesWithModification
+- uid: CADability.GeoObject.ConicalSurfaceNP.VDirection(CADability.GeoPoint2D)
+  name: VDirection(GeoPoint2D)
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_VDirection_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.ConicalSurfaceNP.VDirection(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.ConicalSurfaceNP.VDirection(CADability.GeoPoint2D)
+  nameWithType: ConicalSurfaceNP.VDirection(GeoPoint2D)
+- uid: CADability.GeoObject.ConicalSurfaceNP.VDirection*
+  name: VDirection
+  href: api/CADability.GeoObject.ConicalSurfaceNP.html#CADability_GeoObject_ConicalSurfaceNP_VDirection_
+  commentId: Overload:CADability.GeoObject.ConicalSurfaceNP.VDirection
+  isSpec: "True"
+  fullName: CADability.GeoObject.ConicalSurfaceNP.VDirection
+  nameWithType: ConicalSurfaceNP.VDirection
 - uid: CADability.GeoObject.CreateContextMenueDelegate
   name: CreateContextMenueDelegate
   href: api/CADability.GeoObject.CreateContextMenueDelegate.html
@@ -42766,12 +43200,15 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.CylindricalSurface.GetModified
   nameWithType: CylindricalSurface.GetModified
-- uid: CADability.GeoObject.CylindricalSurface.GetNonPeriodicSurface(CADability.Shapes.Border)
-  name: GetNonPeriodicSurface(Border)
-  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_GetNonPeriodicSurface_CADability_Shapes_Border_
-  commentId: M:CADability.GeoObject.CylindricalSurface.GetNonPeriodicSurface(CADability.Shapes.Border)
-  fullName: CADability.GeoObject.CylindricalSurface.GetNonPeriodicSurface(CADability.Shapes.Border)
-  nameWithType: CylindricalSurface.GetNonPeriodicSurface(Border)
+- uid: CADability.GeoObject.CylindricalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name: GetNonPeriodicSurface(ICurve[])
+  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_GetNonPeriodicSurface_CADability_GeoObject_ICurve___
+  commentId: M:CADability.GeoObject.CylindricalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name.vb: GetNonPeriodicSurface(ICurve())
+  fullName: CADability.GeoObject.CylindricalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  fullName.vb: CADability.GeoObject.CylindricalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve())
+  nameWithType: CylindricalSurface.GetNonPeriodicSurface(ICurve[])
+  nameWithType.vb: CylindricalSurface.GetNonPeriodicSurface(ICurve())
 - uid: CADability.GeoObject.CylindricalSurface.GetNonPeriodicSurface*
   name: GetNonPeriodicSurface
   href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_GetNonPeriodicSurface_
@@ -43111,6 +43548,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.CylindricalSurface.Oriented
   nameWithType: CylindricalSurface.Oriented
+- uid: CADability.GeoObject.CylindricalSurface.OutwardOriented
+  name: OutwardOriented
+  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_OutwardOriented
+  commentId: P:CADability.GeoObject.CylindricalSurface.OutwardOriented
+  fullName: CADability.GeoObject.CylindricalSurface.OutwardOriented
+  nameWithType: CylindricalSurface.OutwardOriented
+- uid: CADability.GeoObject.CylindricalSurface.OutwardOriented*
+  name: OutwardOriented
+  href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_OutwardOriented_
+  commentId: Overload:CADability.GeoObject.CylindricalSurface.OutwardOriented
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurface.OutwardOriented
+  nameWithType: CylindricalSurface.OutwardOriented
 - uid: CADability.GeoObject.CylindricalSurface.PointAt(CADability.GeoPoint2D)
   name: PointAt(GeoPoint2D)
   href: api/CADability.GeoObject.CylindricalSurface.html#CADability_GeoObject_CylindricalSurface_PointAt_CADability_GeoPoint2D_
@@ -43351,6 +43801,447 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.CylindricalSurface.ZAxis
   nameWithType: CylindricalSurface.ZAxis
+- uid: CADability.GeoObject.CylindricalSurfaceNP
+  name: CylindricalSurfaceNP
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html
+  commentId: T:CADability.GeoObject.CylindricalSurfaceNP
+  fullName: CADability.GeoObject.CylindricalSurfaceNP
+  nameWithType: CylindricalSurfaceNP
+- uid: CADability.GeoObject.CylindricalSurfaceNP.#ctor
+  name: CylindricalSurfaceNP()
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP__ctor
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.#ctor
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.CylindricalSurfaceNP()
+  nameWithType: CylindricalSurfaceNP.CylindricalSurfaceNP()
+- uid: CADability.GeoObject.CylindricalSurfaceNP.#ctor(CADability.GeoPoint,CADability.GeoVector,CADability.GeoVector,CADability.GeoVector)
+  name: CylindricalSurfaceNP(GeoPoint, GeoVector, GeoVector, GeoVector)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP__ctor_CADability_GeoPoint_CADability_GeoVector_CADability_GeoVector_CADability_GeoVector_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.#ctor(CADability.GeoPoint,CADability.GeoVector,CADability.GeoVector,CADability.GeoVector)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.CylindricalSurfaceNP(CADability.GeoPoint, CADability.GeoVector, CADability.GeoVector, CADability.GeoVector)
+  nameWithType: CylindricalSurfaceNP.CylindricalSurfaceNP(GeoPoint, GeoVector, GeoVector, GeoVector)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.#ctor(CADability.GeoPoint,System.Double,CADability.GeoVector,System.Boolean,CADability.GeoObject.ICurve[])
+  name: CylindricalSurfaceNP(GeoPoint, Double, GeoVector, Boolean, ICurve[])
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP__ctor_CADability_GeoPoint_System_Double_CADability_GeoVector_System_Boolean_CADability_GeoObject_ICurve___
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.#ctor(CADability.GeoPoint,System.Double,CADability.GeoVector,System.Boolean,CADability.GeoObject.ICurve[])
+  name.vb: CylindricalSurfaceNP(GeoPoint, Double, GeoVector, Boolean, ICurve())
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.CylindricalSurfaceNP(CADability.GeoPoint, System.Double, CADability.GeoVector, System.Boolean, CADability.GeoObject.ICurve[])
+  fullName.vb: CADability.GeoObject.CylindricalSurfaceNP.CylindricalSurfaceNP(CADability.GeoPoint, System.Double, CADability.GeoVector, System.Boolean, CADability.GeoObject.ICurve())
+  nameWithType: CylindricalSurfaceNP.CylindricalSurfaceNP(GeoPoint, Double, GeoVector, Boolean, ICurve[])
+  nameWithType.vb: CylindricalSurfaceNP.CylindricalSurfaceNP(GeoPoint, Double, GeoVector, Boolean, ICurve())
+- uid: CADability.GeoObject.CylindricalSurfaceNP.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name: CylindricalSurfaceNP(SerializationInfo, StreamingContext)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP__ctor_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.CylindricalSurfaceNP(System.Runtime.Serialization.SerializationInfo, System.Runtime.Serialization.StreamingContext)
+  nameWithType: CylindricalSurfaceNP.CylindricalSurfaceNP(SerializationInfo, StreamingContext)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.#ctor*
+  name: CylindricalSurfaceNP
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP__ctor_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.#ctor
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.CylindricalSurfaceNP
+  nameWithType: CylindricalSurfaceNP.CylindricalSurfaceNP
+- uid: CADability.GeoObject.CylindricalSurfaceNP.CADability#IJsonSerialize#GetObjectData(CADability.IJsonWriteData)
+  name: IJsonSerialize.GetObjectData(IJsonWriteData)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_CADability_IJsonSerialize_GetObjectData_CADability_IJsonWriteData_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.CADability#IJsonSerialize#GetObjectData(CADability.IJsonWriteData)
+  name.vb: CADability.IJsonSerialize.GetObjectData(IJsonWriteData)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.CADability.IJsonSerialize.GetObjectData(CADability.IJsonWriteData)
+  nameWithType: CylindricalSurfaceNP.IJsonSerialize.GetObjectData(IJsonWriteData)
+  nameWithType.vb: CylindricalSurfaceNP.CADability.IJsonSerialize.GetObjectData(IJsonWriteData)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.CADability#IJsonSerialize#GetObjectData*
+  name: IJsonSerialize.GetObjectData
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_CADability_IJsonSerialize_GetObjectData_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.CADability#IJsonSerialize#GetObjectData
+  isSpec: "True"
+  name.vb: CADability.IJsonSerialize.GetObjectData
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.CADability.IJsonSerialize.GetObjectData
+  nameWithType: CylindricalSurfaceNP.IJsonSerialize.GetObjectData
+  nameWithType.vb: CylindricalSurfaceNP.CADability.IJsonSerialize.GetObjectData
+- uid: CADability.GeoObject.CylindricalSurfaceNP.CADability#IJsonSerialize#SetObjectData(CADability.IJsonReadData)
+  name: IJsonSerialize.SetObjectData(IJsonReadData)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_CADability_IJsonSerialize_SetObjectData_CADability_IJsonReadData_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.CADability#IJsonSerialize#SetObjectData(CADability.IJsonReadData)
+  name.vb: CADability.IJsonSerialize.SetObjectData(IJsonReadData)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.CADability.IJsonSerialize.SetObjectData(CADability.IJsonReadData)
+  nameWithType: CylindricalSurfaceNP.IJsonSerialize.SetObjectData(IJsonReadData)
+  nameWithType.vb: CylindricalSurfaceNP.CADability.IJsonSerialize.SetObjectData(IJsonReadData)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.CADability#IJsonSerialize#SetObjectData*
+  name: IJsonSerialize.SetObjectData
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_CADability_IJsonSerialize_SetObjectData_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.CADability#IJsonSerialize#SetObjectData
+  isSpec: "True"
+  name.vb: CADability.IJsonSerialize.SetObjectData
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.CADability.IJsonSerialize.SetObjectData
+  nameWithType: CylindricalSurfaceNP.IJsonSerialize.SetObjectData
+  nameWithType.vb: CylindricalSurfaceNP.CADability.IJsonSerialize.SetObjectData
+- uid: CADability.GeoObject.CylindricalSurfaceNP.Clip(CADability.Curve2D.ICurve2D)
+  name: Clip(ICurve2D)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_Clip_CADability_Curve2D_ICurve2D_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.Clip(CADability.Curve2D.ICurve2D)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.Clip(CADability.Curve2D.ICurve2D)
+  nameWithType: CylindricalSurfaceNP.Clip(ICurve2D)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.Clip*
+  name: Clip
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_Clip_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.Clip
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.Clip
+  nameWithType: CylindricalSurfaceNP.Clip
+- uid: CADability.GeoObject.CylindricalSurfaceNP.Clone
+  name: Clone()
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_Clone
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.Clone
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.Clone()
+  nameWithType: CylindricalSurfaceNP.Clone()
+- uid: CADability.GeoObject.CylindricalSurfaceNP.Clone*
+  name: Clone
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_Clone_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.Clone
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.Clone
+  nameWithType: CylindricalSurfaceNP.Clone
+- uid: CADability.GeoObject.CylindricalSurfaceNP.CopyData(CADability.GeoObject.ISurface)
+  name: CopyData(ISurface)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_CopyData_CADability_GeoObject_ISurface_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.CopyData(CADability.GeoObject.ISurface)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.CopyData(CADability.GeoObject.ISurface)
+  nameWithType: CylindricalSurfaceNP.CopyData(ISurface)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.CopyData*
+  name: CopyData
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_CopyData_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.CopyData
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.CopyData
+  nameWithType: CylindricalSurfaceNP.CopyData
+- uid: CADability.GeoObject.CylindricalSurfaceNP.Derivation2At(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@)
+  name: Derivation2At(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector, out GeoVector, out GeoVector, out GeoVector)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_Derivation2At_CADability_GeoPoint2D_CADability_GeoPoint__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.Derivation2At(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@)
+  name.vb: Derivation2At(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.Derivation2At(CADability.GeoPoint2D, out CADability.GeoPoint, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector)
+  fullName.vb: CADability.GeoObject.CylindricalSurfaceNP.Derivation2At(CADability.GeoPoint2D, ByRef CADability.GeoPoint, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector)
+  nameWithType: CylindricalSurfaceNP.Derivation2At(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector, out GeoVector, out GeoVector, out GeoVector)
+  nameWithType.vb: CylindricalSurfaceNP.Derivation2At(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.Derivation2At*
+  name: Derivation2At
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_Derivation2At_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.Derivation2At
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.Derivation2At
+  nameWithType: CylindricalSurfaceNP.Derivation2At
+- uid: CADability.GeoObject.CylindricalSurfaceNP.FixedU(System.Double,System.Double,System.Double)
+  name: FixedU(Double, Double, Double)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_FixedU_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.FixedU(System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.FixedU(System.Double, System.Double, System.Double)
+  nameWithType: CylindricalSurfaceNP.FixedU(Double, Double, Double)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.FixedU*
+  name: FixedU
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_FixedU_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.FixedU
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.FixedU
+  nameWithType: CylindricalSurfaceNP.FixedU
+- uid: CADability.GeoObject.CylindricalSurfaceNP.FixedV(System.Double,System.Double,System.Double)
+  name: FixedV(Double, Double, Double)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_FixedV_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.FixedV(System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.FixedV(System.Double, System.Double, System.Double)
+  nameWithType: CylindricalSurfaceNP.FixedV(Double, Double, Double)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.FixedV*
+  name: FixedV
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_FixedV_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.FixedV
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.FixedV
+  nameWithType: CylindricalSurfaceNP.FixedV
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetImplicitPolynomial
+  name: GetImplicitPolynomial()
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetImplicitPolynomial
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.GetImplicitPolynomial
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetImplicitPolynomial()
+  nameWithType: CylindricalSurfaceNP.GetImplicitPolynomial()
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetImplicitPolynomial*
+  name: GetImplicitPolynomial
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetImplicitPolynomial_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.GetImplicitPolynomial
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetImplicitPolynomial
+  nameWithType: CylindricalSurfaceNP.GetImplicitPolynomial
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetModified(CADability.ModOp)
+  name: GetModified(ModOp)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetModified_CADability_ModOp_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.GetModified(CADability.ModOp)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetModified(CADability.ModOp)
+  nameWithType: CylindricalSurfaceNP.GetModified(ModOp)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetModified*
+  name: GetModified
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetModified_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.GetModified
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetModified
+  nameWithType: CylindricalSurfaceNP.GetModified
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetNaturalBounds(System.Double@,System.Double@,System.Double@,System.Double@)
+  name: GetNaturalBounds(out Double, out Double, out Double, out Double)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetNaturalBounds_System_Double__System_Double__System_Double__System_Double__
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.GetNaturalBounds(System.Double@,System.Double@,System.Double@,System.Double@)
+  name.vb: GetNaturalBounds(ByRef Double, ByRef Double, ByRef Double, ByRef Double)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetNaturalBounds(out System.Double, out System.Double, out System.Double, out System.Double)
+  fullName.vb: CADability.GeoObject.CylindricalSurfaceNP.GetNaturalBounds(ByRef System.Double, ByRef System.Double, ByRef System.Double, ByRef System.Double)
+  nameWithType: CylindricalSurfaceNP.GetNaturalBounds(out Double, out Double, out Double, out Double)
+  nameWithType.vb: CylindricalSurfaceNP.GetNaturalBounds(ByRef Double, ByRef Double, ByRef Double, ByRef Double)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetNaturalBounds*
+  name: GetNaturalBounds
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetNaturalBounds_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.GetNaturalBounds
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetNaturalBounds
+  nameWithType: CylindricalSurfaceNP.GetNaturalBounds
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetPlaneIntersection(CADability.GeoObject.PlaneSurface,System.Double,System.Double,System.Double,System.Double,System.Double)
+  name: GetPlaneIntersection(PlaneSurface, Double, Double, Double, Double, Double)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetPlaneIntersection_CADability_GeoObject_PlaneSurface_System_Double_System_Double_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.GetPlaneIntersection(CADability.GeoObject.PlaneSurface,System.Double,System.Double,System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetPlaneIntersection(CADability.GeoObject.PlaneSurface, System.Double, System.Double, System.Double, System.Double, System.Double)
+  nameWithType: CylindricalSurfaceNP.GetPlaneIntersection(PlaneSurface, Double, Double, Double, Double, Double)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetPlaneIntersection*
+  name: GetPlaneIntersection
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetPlaneIntersection_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.GetPlaneIntersection
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetPlaneIntersection
+  nameWithType: CylindricalSurfaceNP.GetPlaneIntersection
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetProjectedCurve(CADability.GeoObject.ICurve,System.Double)
+  name: GetProjectedCurve(ICurve, Double)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetProjectedCurve_CADability_GeoObject_ICurve_System_Double_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.GetProjectedCurve(CADability.GeoObject.ICurve,System.Double)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetProjectedCurve(CADability.GeoObject.ICurve, System.Double)
+  nameWithType: CylindricalSurfaceNP.GetProjectedCurve(ICurve, Double)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetProjectedCurve*
+  name: GetProjectedCurve
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetProjectedCurve_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.GetProjectedCurve
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetProjectedCurve
+  nameWithType: CylindricalSurfaceNP.GetProjectedCurve
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetSafeParameterSteps(System.Double,System.Double,System.Double,System.Double,System.Double[]@,System.Double[]@)
+  name: GetSafeParameterSteps(Double, Double, Double, Double, out Double[], out Double[])
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetSafeParameterSteps_System_Double_System_Double_System_Double_System_Double_System_Double____System_Double____
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.GetSafeParameterSteps(System.Double,System.Double,System.Double,System.Double,System.Double[]@,System.Double[]@)
+  name.vb: GetSafeParameterSteps(Double, Double, Double, Double, ByRef Double(), ByRef Double())
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetSafeParameterSteps(System.Double, System.Double, System.Double, System.Double, out System.Double[], out System.Double[])
+  fullName.vb: CADability.GeoObject.CylindricalSurfaceNP.GetSafeParameterSteps(System.Double, System.Double, System.Double, System.Double, ByRef System.Double(), ByRef System.Double())
+  nameWithType: CylindricalSurfaceNP.GetSafeParameterSteps(Double, Double, Double, Double, out Double[], out Double[])
+  nameWithType.vb: CylindricalSurfaceNP.GetSafeParameterSteps(Double, Double, Double, Double, ByRef Double(), ByRef Double())
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetSafeParameterSteps*
+  name: GetSafeParameterSteps
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetSafeParameterSteps_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.GetSafeParameterSteps
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetSafeParameterSteps
+  nameWithType: CylindricalSurfaceNP.GetSafeParameterSteps
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetTangentCurves(CADability.GeoVector,System.Double,System.Double,System.Double,System.Double)
+  name: GetTangentCurves(GeoVector, Double, Double, Double, Double)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetTangentCurves_CADability_GeoVector_System_Double_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.GetTangentCurves(CADability.GeoVector,System.Double,System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetTangentCurves(CADability.GeoVector, System.Double, System.Double, System.Double, System.Double)
+  nameWithType: CylindricalSurfaceNP.GetTangentCurves(GeoVector, Double, Double, Double, Double)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.GetTangentCurves*
+  name: GetTangentCurves
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_GetTangentCurves_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.GetTangentCurves
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.GetTangentCurves
+  nameWithType: CylindricalSurfaceNP.GetTangentCurves
+- uid: CADability.GeoObject.CylindricalSurfaceNP.IsInside(CADability.GeoPoint2D)
+  name: IsInside(GeoPoint2D)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_IsInside_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.IsInside(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.IsInside(CADability.GeoPoint2D)
+  nameWithType: CylindricalSurfaceNP.IsInside(GeoPoint2D)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.IsInside*
+  name: IsInside
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_IsInside_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.IsInside
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.IsInside
+  nameWithType: CylindricalSurfaceNP.IsInside
+- uid: CADability.GeoObject.CylindricalSurfaceNP.IsUPeriodic
+  name: IsUPeriodic
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_IsUPeriodic
+  commentId: P:CADability.GeoObject.CylindricalSurfaceNP.IsUPeriodic
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.IsUPeriodic
+  nameWithType: CylindricalSurfaceNP.IsUPeriodic
+- uid: CADability.GeoObject.CylindricalSurfaceNP.IsUPeriodic*
+  name: IsUPeriodic
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_IsUPeriodic_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.IsUPeriodic
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.IsUPeriodic
+  nameWithType: CylindricalSurfaceNP.IsUPeriodic
+- uid: CADability.GeoObject.CylindricalSurfaceNP.IsVanishingProjection(CADability.Projection,System.Double,System.Double,System.Double,System.Double)
+  name: IsVanishingProjection(Projection, Double, Double, Double, Double)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_IsVanishingProjection_CADability_Projection_System_Double_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.IsVanishingProjection(CADability.Projection,System.Double,System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.IsVanishingProjection(CADability.Projection, System.Double, System.Double, System.Double, System.Double)
+  nameWithType: CylindricalSurfaceNP.IsVanishingProjection(Projection, Double, Double, Double, Double)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.IsVanishingProjection*
+  name: IsVanishingProjection
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_IsVanishingProjection_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.IsVanishingProjection
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.IsVanishingProjection
+  nameWithType: CylindricalSurfaceNP.IsVanishingProjection
+- uid: CADability.GeoObject.CylindricalSurfaceNP.IsVPeriodic
+  name: IsVPeriodic
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_IsVPeriodic
+  commentId: P:CADability.GeoObject.CylindricalSurfaceNP.IsVPeriodic
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.IsVPeriodic
+  nameWithType: CylindricalSurfaceNP.IsVPeriodic
+- uid: CADability.GeoObject.CylindricalSurfaceNP.IsVPeriodic*
+  name: IsVPeriodic
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_IsVPeriodic_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.IsVPeriodic
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.IsVPeriodic
+  nameWithType: CylindricalSurfaceNP.IsVPeriodic
+- uid: CADability.GeoObject.CylindricalSurfaceNP.Make3dCurve(CADability.Curve2D.ICurve2D)
+  name: Make3dCurve(ICurve2D)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_Make3dCurve_CADability_Curve2D_ICurve2D_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.Make3dCurve(CADability.Curve2D.ICurve2D)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.Make3dCurve(CADability.Curve2D.ICurve2D)
+  nameWithType: CylindricalSurfaceNP.Make3dCurve(ICurve2D)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.Make3dCurve*
+  name: Make3dCurve
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_Make3dCurve_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.Make3dCurve
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.Make3dCurve
+  nameWithType: CylindricalSurfaceNP.Make3dCurve
+- uid: CADability.GeoObject.CylindricalSurfaceNP.PointAt(CADability.GeoPoint2D)
+  name: PointAt(GeoPoint2D)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_PointAt_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.PointAt(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.PointAt(CADability.GeoPoint2D)
+  nameWithType: CylindricalSurfaceNP.PointAt(GeoPoint2D)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.PointAt*
+  name: PointAt
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_PointAt_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.PointAt
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.PointAt
+  nameWithType: CylindricalSurfaceNP.PointAt
+- uid: CADability.GeoObject.CylindricalSurfaceNP.PositionOf(CADability.GeoPoint)
+  name: PositionOf(GeoPoint)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_PositionOf_CADability_GeoPoint_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.PositionOf(CADability.GeoPoint)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.PositionOf(CADability.GeoPoint)
+  nameWithType: CylindricalSurfaceNP.PositionOf(GeoPoint)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.PositionOf*
+  name: PositionOf
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_PositionOf_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.PositionOf
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.PositionOf
+  nameWithType: CylindricalSurfaceNP.PositionOf
+- uid: CADability.GeoObject.CylindricalSurfaceNP.PropertyEntry
+  name: PropertyEntry
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_PropertyEntry
+  commentId: P:CADability.GeoObject.CylindricalSurfaceNP.PropertyEntry
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.PropertyEntry
+  nameWithType: CylindricalSurfaceNP.PropertyEntry
+- uid: CADability.GeoObject.CylindricalSurfaceNP.PropertyEntry*
+  name: PropertyEntry
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_PropertyEntry_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.PropertyEntry
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.PropertyEntry
+  nameWithType: CylindricalSurfaceNP.PropertyEntry
+- uid: CADability.GeoObject.CylindricalSurfaceNP.ReverseOrientation
+  name: ReverseOrientation()
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_ReverseOrientation
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.ReverseOrientation
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.ReverseOrientation()
+  nameWithType: CylindricalSurfaceNP.ReverseOrientation()
+- uid: CADability.GeoObject.CylindricalSurfaceNP.ReverseOrientation*
+  name: ReverseOrientation
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_ReverseOrientation_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.ReverseOrientation
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.ReverseOrientation
+  nameWithType: CylindricalSurfaceNP.ReverseOrientation
+- uid: CADability.GeoObject.CylindricalSurfaceNP.SameGeometry(CADability.BoundingRect,CADability.GeoObject.ISurface,CADability.BoundingRect,System.Double,CADability.ModOp2D@)
+  name: SameGeometry(BoundingRect, ISurface, BoundingRect, Double, out ModOp2D)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_SameGeometry_CADability_BoundingRect_CADability_GeoObject_ISurface_CADability_BoundingRect_System_Double_CADability_ModOp2D__
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.SameGeometry(CADability.BoundingRect,CADability.GeoObject.ISurface,CADability.BoundingRect,System.Double,CADability.ModOp2D@)
+  name.vb: SameGeometry(BoundingRect, ISurface, BoundingRect, Double, ByRef ModOp2D)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.SameGeometry(CADability.BoundingRect, CADability.GeoObject.ISurface, CADability.BoundingRect, System.Double, out CADability.ModOp2D)
+  fullName.vb: CADability.GeoObject.CylindricalSurfaceNP.SameGeometry(CADability.BoundingRect, CADability.GeoObject.ISurface, CADability.BoundingRect, System.Double, ByRef CADability.ModOp2D)
+  nameWithType: CylindricalSurfaceNP.SameGeometry(BoundingRect, ISurface, BoundingRect, Double, out ModOp2D)
+  nameWithType.vb: CylindricalSurfaceNP.SameGeometry(BoundingRect, ISurface, BoundingRect, Double, ByRef ModOp2D)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.SameGeometry*
+  name: SameGeometry
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_SameGeometry_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.SameGeometry
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.SameGeometry
+  nameWithType: CylindricalSurfaceNP.SameGeometry
+- uid: CADability.GeoObject.CylindricalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name: ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_System_Runtime_Serialization_ISerializable_GetObjectData_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name.vb: System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData(System.Runtime.Serialization.SerializationInfo, System.Runtime.Serialization.StreamingContext)
+  nameWithType: CylindricalSurfaceNP.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  nameWithType.vb: CylindricalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData*
+  name: ISerializable.GetObjectData
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_System_Runtime_Serialization_ISerializable_GetObjectData_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData
+  isSpec: "True"
+  name.vb: System.Runtime.Serialization.ISerializable.GetObjectData
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData
+  nameWithType: CylindricalSurfaceNP.ISerializable.GetObjectData
+  nameWithType.vb: CylindricalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData
+- uid: CADability.GeoObject.CylindricalSurfaceNP.UDirection(CADability.GeoPoint2D)
+  name: UDirection(GeoPoint2D)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_UDirection_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.UDirection(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.UDirection(CADability.GeoPoint2D)
+  nameWithType: CylindricalSurfaceNP.UDirection(GeoPoint2D)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.UDirection*
+  name: UDirection
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_UDirection_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.UDirection
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.UDirection
+  nameWithType: CylindricalSurfaceNP.UDirection
+- uid: CADability.GeoObject.CylindricalSurfaceNP.UvChangesWithModification
+  name: UvChangesWithModification
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_UvChangesWithModification
+  commentId: P:CADability.GeoObject.CylindricalSurfaceNP.UvChangesWithModification
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.UvChangesWithModification
+  nameWithType: CylindricalSurfaceNP.UvChangesWithModification
+- uid: CADability.GeoObject.CylindricalSurfaceNP.UvChangesWithModification*
+  name: UvChangesWithModification
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_UvChangesWithModification_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.UvChangesWithModification
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.UvChangesWithModification
+  nameWithType: CylindricalSurfaceNP.UvChangesWithModification
+- uid: CADability.GeoObject.CylindricalSurfaceNP.VDirection(CADability.GeoPoint2D)
+  name: VDirection(GeoPoint2D)
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_VDirection_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.CylindricalSurfaceNP.VDirection(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.VDirection(CADability.GeoPoint2D)
+  nameWithType: CylindricalSurfaceNP.VDirection(GeoPoint2D)
+- uid: CADability.GeoObject.CylindricalSurfaceNP.VDirection*
+  name: VDirection
+  href: api/CADability.GeoObject.CylindricalSurfaceNP.html#CADability_GeoObject_CylindricalSurfaceNP_VDirection_
+  commentId: Overload:CADability.GeoObject.CylindricalSurfaceNP.VDirection
+  isSpec: "True"
+  fullName: CADability.GeoObject.CylindricalSurfaceNP.VDirection
+  nameWithType: CylindricalSurfaceNP.VDirection
 - uid: CADability.GeoObject.Dimension
   name: Dimension
   href: api/CADability.GeoObject.Dimension.html
@@ -46851,6 +47742,22 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.Face.SameSurface
   nameWithType: Face.SameSurface
+- uid: CADability.GeoObject.Face.Set(CADability.GeoObject.ISurface,CADability.Edge[][],System.Boolean)
+  name: Set(ISurface, Edge[][], Boolean)
+  href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_Set_CADability_GeoObject_ISurface_CADability_Edge_____System_Boolean_
+  commentId: M:CADability.GeoObject.Face.Set(CADability.GeoObject.ISurface,CADability.Edge[][],System.Boolean)
+  name.vb: Set(ISurface, Edge()(), Boolean)
+  fullName: CADability.GeoObject.Face.Set(CADability.GeoObject.ISurface, CADability.Edge[][], System.Boolean)
+  fullName.vb: CADability.GeoObject.Face.Set(CADability.GeoObject.ISurface, CADability.Edge()(), System.Boolean)
+  nameWithType: Face.Set(ISurface, Edge[][], Boolean)
+  nameWithType.vb: Face.Set(ISurface, Edge()(), Boolean)
+- uid: CADability.GeoObject.Face.Set*
+  name: Set
+  href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_Set_
+  commentId: Overload:CADability.GeoObject.Face.Set
+  isSpec: "True"
+  fullName: CADability.GeoObject.Face.Set
+  nameWithType: Face.Set
 - uid: CADability.GeoObject.Face.SetArea(CADability.Shapes.SimpleShape)
   name: SetArea(SimpleShape)
   href: api/CADability.GeoObject.Face.html#CADability_GeoObject_Face_SetArea_CADability_Shapes_SimpleShape_
@@ -51752,6 +52659,38 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.IQuadTreeInsertableZ.GetZPosition
   nameWithType: IQuadTreeInsertableZ.GetZPosition
+- uid: CADability.GeoObject.IRestrictedDomain
+  name: IRestrictedDomain
+  href: api/CADability.GeoObject.IRestrictedDomain.html
+  commentId: T:CADability.GeoObject.IRestrictedDomain
+  fullName: CADability.GeoObject.IRestrictedDomain
+  nameWithType: IRestrictedDomain
+- uid: CADability.GeoObject.IRestrictedDomain.Clip(CADability.Curve2D.ICurve2D)
+  name: Clip(ICurve2D)
+  href: api/CADability.GeoObject.IRestrictedDomain.html#CADability_GeoObject_IRestrictedDomain_Clip_CADability_Curve2D_ICurve2D_
+  commentId: M:CADability.GeoObject.IRestrictedDomain.Clip(CADability.Curve2D.ICurve2D)
+  fullName: CADability.GeoObject.IRestrictedDomain.Clip(CADability.Curve2D.ICurve2D)
+  nameWithType: IRestrictedDomain.Clip(ICurve2D)
+- uid: CADability.GeoObject.IRestrictedDomain.Clip*
+  name: Clip
+  href: api/CADability.GeoObject.IRestrictedDomain.html#CADability_GeoObject_IRestrictedDomain_Clip_
+  commentId: Overload:CADability.GeoObject.IRestrictedDomain.Clip
+  isSpec: "True"
+  fullName: CADability.GeoObject.IRestrictedDomain.Clip
+  nameWithType: IRestrictedDomain.Clip
+- uid: CADability.GeoObject.IRestrictedDomain.IsInside(CADability.GeoPoint2D)
+  name: IsInside(GeoPoint2D)
+  href: api/CADability.GeoObject.IRestrictedDomain.html#CADability_GeoObject_IRestrictedDomain_IsInside_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.IRestrictedDomain.IsInside(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.IRestrictedDomain.IsInside(CADability.GeoPoint2D)
+  nameWithType: IRestrictedDomain.IsInside(GeoPoint2D)
+- uid: CADability.GeoObject.IRestrictedDomain.IsInside*
+  name: IsInside
+  href: api/CADability.GeoObject.IRestrictedDomain.html#CADability_GeoObject_IRestrictedDomain_IsInside_
+  commentId: Overload:CADability.GeoObject.IRestrictedDomain.IsInside
+  isSpec: "True"
+  fullName: CADability.GeoObject.IRestrictedDomain.IsInside
+  nameWithType: IRestrictedDomain.IsInside
 - uid: CADability.GeoObject.ISurface
   name: ISurface
   href: api/CADability.GeoObject.ISurface.html
@@ -51993,12 +52932,15 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ISurface.GetNaturalBounds
   nameWithType: ISurface.GetNaturalBounds
-- uid: CADability.GeoObject.ISurface.GetNonPeriodicSurface(CADability.Shapes.Border)
-  name: GetNonPeriodicSurface(Border)
-  href: api/CADability.GeoObject.ISurface.html#CADability_GeoObject_ISurface_GetNonPeriodicSurface_CADability_Shapes_Border_
-  commentId: M:CADability.GeoObject.ISurface.GetNonPeriodicSurface(CADability.Shapes.Border)
-  fullName: CADability.GeoObject.ISurface.GetNonPeriodicSurface(CADability.Shapes.Border)
-  nameWithType: ISurface.GetNonPeriodicSurface(Border)
+- uid: CADability.GeoObject.ISurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name: GetNonPeriodicSurface(ICurve[])
+  href: api/CADability.GeoObject.ISurface.html#CADability_GeoObject_ISurface_GetNonPeriodicSurface_CADability_GeoObject_ICurve___
+  commentId: M:CADability.GeoObject.ISurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name.vb: GetNonPeriodicSurface(ICurve())
+  fullName: CADability.GeoObject.ISurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  fullName.vb: CADability.GeoObject.ISurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve())
+  nameWithType: ISurface.GetNonPeriodicSurface(ICurve[])
+  nameWithType.vb: ISurface.GetNonPeriodicSurface(ICurve())
 - uid: CADability.GeoObject.ISurface.GetNonPeriodicSurface*
   name: GetNonPeriodicSurface
   href: api/CADability.GeoObject.ISurface.html#CADability_GeoObject_ISurface_GetNonPeriodicSurface_
@@ -52461,6 +53403,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ISurface.PositionOf
   nameWithType: ISurface.PositionOf
+- uid: CADability.GeoObject.ISurface.PropertyEntry
+  name: PropertyEntry
+  href: api/CADability.GeoObject.ISurface.html#CADability_GeoObject_ISurface_PropertyEntry
+  commentId: P:CADability.GeoObject.ISurface.PropertyEntry
+  fullName: CADability.GeoObject.ISurface.PropertyEntry
+  nameWithType: ISurface.PropertyEntry
+- uid: CADability.GeoObject.ISurface.PropertyEntry*
+  name: PropertyEntry
+  href: api/CADability.GeoObject.ISurface.html#CADability_GeoObject_ISurface_PropertyEntry_
+  commentId: Overload:CADability.GeoObject.ISurface.PropertyEntry
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurface.PropertyEntry
+  nameWithType: ISurface.PropertyEntry
 - uid: CADability.GeoObject.ISurface.ReverseOrientation
   name: ReverseOrientation()
   href: api/CADability.GeoObject.ISurface.html#CADability_GeoObject_ISurface_ReverseOrientation
@@ -52529,6 +53484,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ISurface.UPeriod
   nameWithType: ISurface.UPeriod
+- uid: CADability.GeoObject.ISurface.UvChangesWithModification
+  name: UvChangesWithModification
+  href: api/CADability.GeoObject.ISurface.html#CADability_GeoObject_ISurface_UvChangesWithModification
+  commentId: P:CADability.GeoObject.ISurface.UvChangesWithModification
+  fullName: CADability.GeoObject.ISurface.UvChangesWithModification
+  nameWithType: ISurface.UvChangesWithModification
+- uid: CADability.GeoObject.ISurface.UvChangesWithModification*
+  name: UvChangesWithModification
+  href: api/CADability.GeoObject.ISurface.html#CADability_GeoObject_ISurface_UvChangesWithModification_
+  commentId: Overload:CADability.GeoObject.ISurface.UvChangesWithModification
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurface.UvChangesWithModification
+  nameWithType: ISurface.UvChangesWithModification
 - uid: CADability.GeoObject.ISurface.VDirection(CADability.GeoPoint2D)
   name: VDirection(GeoPoint2D)
   href: api/CADability.GeoObject.ISurface.html#CADability_GeoObject_ISurface_VDirection_CADability_GeoPoint2D_
@@ -52684,6 +53652,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ISurfaceImpl.CopyData
   nameWithType: ISurfaceImpl.CopyData
+- uid: CADability.GeoObject.ISurfaceImpl.cube(System.Double)
+  name: cube(Double)
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_cube_System_Double_
+  commentId: M:CADability.GeoObject.ISurfaceImpl.cube(System.Double)
+  fullName: CADability.GeoObject.ISurfaceImpl.cube(System.Double)
+  nameWithType: ISurfaceImpl.cube(Double)
+- uid: CADability.GeoObject.ISurfaceImpl.cube*
+  name: cube
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_cube_
+  commentId: Overload:CADability.GeoObject.ISurfaceImpl.cube
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurfaceImpl.cube
+  nameWithType: ISurfaceImpl.cube
 - uid: CADability.GeoObject.ISurfaceImpl.Derivation2At(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@)
   name: Derivation2At(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector, out GeoVector, out GeoVector, out GeoVector)
   href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_Derivation2At_CADability_GeoPoint2D_CADability_GeoPoint__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__
@@ -52716,6 +53697,32 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ISurfaceImpl.DerivationAt
   nameWithType: ISurfaceImpl.DerivationAt
+- uid: CADability.GeoObject.ISurfaceImpl.exp32(System.Double)
+  name: exp32(Double)
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_exp32_System_Double_
+  commentId: M:CADability.GeoObject.ISurfaceImpl.exp32(System.Double)
+  fullName: CADability.GeoObject.ISurfaceImpl.exp32(System.Double)
+  nameWithType: ISurfaceImpl.exp32(Double)
+- uid: CADability.GeoObject.ISurfaceImpl.exp32*
+  name: exp32
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_exp32_
+  commentId: Overload:CADability.GeoObject.ISurfaceImpl.exp32
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurfaceImpl.exp32
+  nameWithType: ISurfaceImpl.exp32
+- uid: CADability.GeoObject.ISurfaceImpl.exp52(System.Double)
+  name: exp52(Double)
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_exp52_System_Double_
+  commentId: M:CADability.GeoObject.ISurfaceImpl.exp52(System.Double)
+  fullName: CADability.GeoObject.ISurfaceImpl.exp52(System.Double)
+  nameWithType: ISurfaceImpl.exp52(Double)
+- uid: CADability.GeoObject.ISurfaceImpl.exp52*
+  name: exp52
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_exp52_
+  commentId: Overload:CADability.GeoObject.ISurfaceImpl.exp52
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurfaceImpl.exp52
+  nameWithType: ISurfaceImpl.exp52
 - uid: CADability.GeoObject.ISurfaceImpl.extrema
   name: extrema
   href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_extrema
@@ -52844,6 +53851,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ISurfaceImpl.GetExtremePositions
   nameWithType: ISurfaceImpl.GetExtremePositions
+- uid: CADability.GeoObject.ISurfaceImpl.GetImplicitPolynomial
+  name: GetImplicitPolynomial()
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_GetImplicitPolynomial
+  commentId: M:CADability.GeoObject.ISurfaceImpl.GetImplicitPolynomial
+  fullName: CADability.GeoObject.ISurfaceImpl.GetImplicitPolynomial()
+  nameWithType: ISurfaceImpl.GetImplicitPolynomial()
+- uid: CADability.GeoObject.ISurfaceImpl.GetImplicitPolynomial*
+  name: GetImplicitPolynomial
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_GetImplicitPolynomial_
+  commentId: Overload:CADability.GeoObject.ISurfaceImpl.GetImplicitPolynomial
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurfaceImpl.GetImplicitPolynomial
+  nameWithType: ISurfaceImpl.GetImplicitPolynomial
 - uid: CADability.GeoObject.ISurfaceImpl.GetLineIntersection(CADability.GeoPoint,CADability.GeoVector)
   name: GetLineIntersection(GeoPoint, GeoVector)
   href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_GetLineIntersection_CADability_GeoPoint_CADability_GeoVector_
@@ -52886,12 +53906,15 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ISurfaceImpl.GetNaturalBounds
   nameWithType: ISurfaceImpl.GetNaturalBounds
-- uid: CADability.GeoObject.ISurfaceImpl.GetNonPeriodicSurface(CADability.Shapes.Border)
-  name: GetNonPeriodicSurface(Border)
-  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_GetNonPeriodicSurface_CADability_Shapes_Border_
-  commentId: M:CADability.GeoObject.ISurfaceImpl.GetNonPeriodicSurface(CADability.Shapes.Border)
-  fullName: CADability.GeoObject.ISurfaceImpl.GetNonPeriodicSurface(CADability.Shapes.Border)
-  nameWithType: ISurfaceImpl.GetNonPeriodicSurface(Border)
+- uid: CADability.GeoObject.ISurfaceImpl.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name: GetNonPeriodicSurface(ICurve[])
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_GetNonPeriodicSurface_CADability_GeoObject_ICurve___
+  commentId: M:CADability.GeoObject.ISurfaceImpl.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name.vb: GetNonPeriodicSurface(ICurve())
+  fullName: CADability.GeoObject.ISurfaceImpl.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  fullName.vb: CADability.GeoObject.ISurfaceImpl.GetNonPeriodicSurface(CADability.GeoObject.ICurve())
+  nameWithType: ISurfaceImpl.GetNonPeriodicSurface(ICurve[])
+  nameWithType.vb: ISurfaceImpl.GetNonPeriodicSurface(ICurve())
 - uid: CADability.GeoObject.ISurfaceImpl.GetNonPeriodicSurface*
   name: GetNonPeriodicSurface
   href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_GetNonPeriodicSurface_
@@ -53434,6 +54457,32 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ISurfaceImpl.PositionOf
   nameWithType: ISurfaceImpl.PositionOf
+- uid: CADability.GeoObject.ISurfaceImpl.PropertyEntry
+  name: PropertyEntry
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_PropertyEntry
+  commentId: P:CADability.GeoObject.ISurfaceImpl.PropertyEntry
+  fullName: CADability.GeoObject.ISurfaceImpl.PropertyEntry
+  nameWithType: ISurfaceImpl.PropertyEntry
+- uid: CADability.GeoObject.ISurfaceImpl.PropertyEntry*
+  name: PropertyEntry
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_PropertyEntry_
+  commentId: Overload:CADability.GeoObject.ISurfaceImpl.PropertyEntry
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurfaceImpl.PropertyEntry
+  nameWithType: ISurfaceImpl.PropertyEntry
+- uid: CADability.GeoObject.ISurfaceImpl.quad(System.Double)
+  name: quad(Double)
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_quad_System_Double_
+  commentId: M:CADability.GeoObject.ISurfaceImpl.quad(System.Double)
+  fullName: CADability.GeoObject.ISurfaceImpl.quad(System.Double)
+  nameWithType: ISurfaceImpl.quad(Double)
+- uid: CADability.GeoObject.ISurfaceImpl.quad*
+  name: quad
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_quad_
+  commentId: Overload:CADability.GeoObject.ISurfaceImpl.quad
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurfaceImpl.quad
+  nameWithType: ISurfaceImpl.quad
 - uid: CADability.GeoObject.ISurfaceImpl.Refine(CADability.GeoPoint[],System.Int32,System.Boolean,CADability.GeoObject.PlaneSurface,System.Double)
   name: Refine(GeoPoint[], Int32, Boolean, PlaneSurface, Double)
   href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_Refine_CADability_GeoPoint___System_Int32_System_Boolean_CADability_GeoObject_PlaneSurface_System_Double_
@@ -53492,6 +54541,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ISurfaceImpl.SetBounds
   nameWithType: ISurfaceImpl.SetBounds
+- uid: CADability.GeoObject.ISurfaceImpl.sqr(System.Double)
+  name: sqr(Double)
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_sqr_System_Double_
+  commentId: M:CADability.GeoObject.ISurfaceImpl.sqr(System.Double)
+  fullName: CADability.GeoObject.ISurfaceImpl.sqr(System.Double)
+  nameWithType: ISurfaceImpl.sqr(Double)
+- uid: CADability.GeoObject.ISurfaceImpl.sqr*
+  name: sqr
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_sqr_
+  commentId: Overload:CADability.GeoObject.ISurfaceImpl.sqr
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurfaceImpl.sqr
+  nameWithType: ISurfaceImpl.sqr
 - uid: CADability.GeoObject.ISurfaceImpl.UDirection(CADability.GeoPoint2D)
   name: UDirection(GeoPoint2D)
   href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_UDirection_CADability_GeoPoint2D_
@@ -53518,6 +54580,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ISurfaceImpl.UPeriod
   nameWithType: ISurfaceImpl.UPeriod
+- uid: CADability.GeoObject.ISurfaceImpl.UvChangesWithModification
+  name: UvChangesWithModification
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_UvChangesWithModification
+  commentId: P:CADability.GeoObject.ISurfaceImpl.UvChangesWithModification
+  fullName: CADability.GeoObject.ISurfaceImpl.UvChangesWithModification
+  nameWithType: ISurfaceImpl.UvChangesWithModification
+- uid: CADability.GeoObject.ISurfaceImpl.UvChangesWithModification*
+  name: UvChangesWithModification
+  href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_UvChangesWithModification_
+  commentId: Overload:CADability.GeoObject.ISurfaceImpl.UvChangesWithModification
+  isSpec: "True"
+  fullName: CADability.GeoObject.ISurfaceImpl.UvChangesWithModification
+  nameWithType: ISurfaceImpl.UvChangesWithModification
 - uid: CADability.GeoObject.ISurfaceImpl.VDirection(CADability.GeoPoint2D)
   name: VDirection(GeoPoint2D)
   href: api/CADability.GeoObject.ISurfaceImpl.html#CADability_GeoObject_ISurfaceImpl_VDirection_CADability_GeoPoint2D_
@@ -55533,6 +56608,368 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.NonPeriodicCylindricalSurface.VDirection
   nameWithType: NonPeriodicCylindricalSurface.VDirection
+- uid: CADability.GeoObject.NonPeriodicSurface
+  name: NonPeriodicSurface
+  href: api/CADability.GeoObject.NonPeriodicSurface.html
+  commentId: T:CADability.GeoObject.NonPeriodicSurface
+  fullName: CADability.GeoObject.NonPeriodicSurface
+  nameWithType: NonPeriodicSurface
+- uid: CADability.GeoObject.NonPeriodicSurface.#ctor
+  name: NonPeriodicSurface()
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface__ctor
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.#ctor
+  fullName: CADability.GeoObject.NonPeriodicSurface.NonPeriodicSurface()
+  nameWithType: NonPeriodicSurface.NonPeriodicSurface()
+- uid: CADability.GeoObject.NonPeriodicSurface.#ctor(CADability.GeoObject.ISurface,CADability.BoundingRect)
+  name: NonPeriodicSurface(ISurface, BoundingRect)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface__ctor_CADability_GeoObject_ISurface_CADability_BoundingRect_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.#ctor(CADability.GeoObject.ISurface,CADability.BoundingRect)
+  fullName: CADability.GeoObject.NonPeriodicSurface.NonPeriodicSurface(CADability.GeoObject.ISurface, CADability.BoundingRect)
+  nameWithType: NonPeriodicSurface.NonPeriodicSurface(ISurface, BoundingRect)
+- uid: CADability.GeoObject.NonPeriodicSurface.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name: NonPeriodicSurface(SerializationInfo, StreamingContext)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface__ctor_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  fullName: CADability.GeoObject.NonPeriodicSurface.NonPeriodicSurface(System.Runtime.Serialization.SerializationInfo, System.Runtime.Serialization.StreamingContext)
+  nameWithType: NonPeriodicSurface.NonPeriodicSurface(SerializationInfo, StreamingContext)
+- uid: CADability.GeoObject.NonPeriodicSurface.#ctor*
+  name: NonPeriodicSurface
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface__ctor_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.#ctor
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.NonPeriodicSurface
+  nameWithType: NonPeriodicSurface.NonPeriodicSurface
+- uid: CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerialize#GetObjectData(CADability.IJsonWriteData)
+  name: IJsonSerialize.GetObjectData(IJsonWriteData)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_CADability_IJsonSerialize_GetObjectData_CADability_IJsonWriteData_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerialize#GetObjectData(CADability.IJsonWriteData)
+  name.vb: CADability.IJsonSerialize.GetObjectData(IJsonWriteData)
+  fullName: CADability.GeoObject.NonPeriodicSurface.CADability.IJsonSerialize.GetObjectData(CADability.IJsonWriteData)
+  nameWithType: NonPeriodicSurface.IJsonSerialize.GetObjectData(IJsonWriteData)
+  nameWithType.vb: NonPeriodicSurface.CADability.IJsonSerialize.GetObjectData(IJsonWriteData)
+- uid: CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerialize#GetObjectData*
+  name: IJsonSerialize.GetObjectData
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_CADability_IJsonSerialize_GetObjectData_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerialize#GetObjectData
+  isSpec: "True"
+  name.vb: CADability.IJsonSerialize.GetObjectData
+  fullName: CADability.GeoObject.NonPeriodicSurface.CADability.IJsonSerialize.GetObjectData
+  nameWithType: NonPeriodicSurface.IJsonSerialize.GetObjectData
+  nameWithType.vb: NonPeriodicSurface.CADability.IJsonSerialize.GetObjectData
+- uid: CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerialize#SetObjectData(CADability.IJsonReadData)
+  name: IJsonSerialize.SetObjectData(IJsonReadData)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_CADability_IJsonSerialize_SetObjectData_CADability_IJsonReadData_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerialize#SetObjectData(CADability.IJsonReadData)
+  name.vb: CADability.IJsonSerialize.SetObjectData(IJsonReadData)
+  fullName: CADability.GeoObject.NonPeriodicSurface.CADability.IJsonSerialize.SetObjectData(CADability.IJsonReadData)
+  nameWithType: NonPeriodicSurface.IJsonSerialize.SetObjectData(IJsonReadData)
+  nameWithType.vb: NonPeriodicSurface.CADability.IJsonSerialize.SetObjectData(IJsonReadData)
+- uid: CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerialize#SetObjectData*
+  name: IJsonSerialize.SetObjectData
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_CADability_IJsonSerialize_SetObjectData_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerialize#SetObjectData
+  isSpec: "True"
+  name.vb: CADability.IJsonSerialize.SetObjectData
+  fullName: CADability.GeoObject.NonPeriodicSurface.CADability.IJsonSerialize.SetObjectData
+  nameWithType: NonPeriodicSurface.IJsonSerialize.SetObjectData
+  nameWithType.vb: NonPeriodicSurface.CADability.IJsonSerialize.SetObjectData
+- uid: CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerializeDone#SerializationDone
+  name: IJsonSerializeDone.SerializationDone()
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_CADability_IJsonSerializeDone_SerializationDone
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerializeDone#SerializationDone
+  name.vb: CADability.IJsonSerializeDone.SerializationDone()
+  fullName: CADability.GeoObject.NonPeriodicSurface.CADability.IJsonSerializeDone.SerializationDone()
+  nameWithType: NonPeriodicSurface.IJsonSerializeDone.SerializationDone()
+  nameWithType.vb: NonPeriodicSurface.CADability.IJsonSerializeDone.SerializationDone()
+- uid: CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerializeDone#SerializationDone*
+  name: IJsonSerializeDone.SerializationDone
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_CADability_IJsonSerializeDone_SerializationDone_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.CADability#IJsonSerializeDone#SerializationDone
+  isSpec: "True"
+  name.vb: CADability.IJsonSerializeDone.SerializationDone
+  fullName: CADability.GeoObject.NonPeriodicSurface.CADability.IJsonSerializeDone.SerializationDone
+  nameWithType: NonPeriodicSurface.IJsonSerializeDone.SerializationDone
+  nameWithType.vb: NonPeriodicSurface.CADability.IJsonSerializeDone.SerializationDone
+- uid: CADability.GeoObject.NonPeriodicSurface.Clip(CADability.Curve2D.ICurve2D)
+  name: Clip(ICurve2D)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_Clip_CADability_Curve2D_ICurve2D_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.Clip(CADability.Curve2D.ICurve2D)
+  fullName: CADability.GeoObject.NonPeriodicSurface.Clip(CADability.Curve2D.ICurve2D)
+  nameWithType: NonPeriodicSurface.Clip(ICurve2D)
+- uid: CADability.GeoObject.NonPeriodicSurface.Clip*
+  name: Clip
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_Clip_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.Clip
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.Clip
+  nameWithType: NonPeriodicSurface.Clip
+- uid: CADability.GeoObject.NonPeriodicSurface.Clone
+  name: Clone()
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_Clone
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.Clone
+  fullName: CADability.GeoObject.NonPeriodicSurface.Clone()
+  nameWithType: NonPeriodicSurface.Clone()
+- uid: CADability.GeoObject.NonPeriodicSurface.Clone*
+  name: Clone
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_Clone_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.Clone
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.Clone
+  nameWithType: NonPeriodicSurface.Clone
+- uid: CADability.GeoObject.NonPeriodicSurface.CopyData(CADability.GeoObject.ISurface)
+  name: CopyData(ISurface)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_CopyData_CADability_GeoObject_ISurface_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.CopyData(CADability.GeoObject.ISurface)
+  fullName: CADability.GeoObject.NonPeriodicSurface.CopyData(CADability.GeoObject.ISurface)
+  nameWithType: NonPeriodicSurface.CopyData(ISurface)
+- uid: CADability.GeoObject.NonPeriodicSurface.CopyData*
+  name: CopyData
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_CopyData_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.CopyData
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.CopyData
+  nameWithType: NonPeriodicSurface.CopyData
+- uid: CADability.GeoObject.NonPeriodicSurface.Derivation2At(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@)
+  name: Derivation2At(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector, out GeoVector, out GeoVector, out GeoVector)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_Derivation2At_CADability_GeoPoint2D_CADability_GeoPoint__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.Derivation2At(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@)
+  name.vb: Derivation2At(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector)
+  fullName: CADability.GeoObject.NonPeriodicSurface.Derivation2At(CADability.GeoPoint2D, out CADability.GeoPoint, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector)
+  fullName.vb: CADability.GeoObject.NonPeriodicSurface.Derivation2At(CADability.GeoPoint2D, ByRef CADability.GeoPoint, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector)
+  nameWithType: NonPeriodicSurface.Derivation2At(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector, out GeoVector, out GeoVector, out GeoVector)
+  nameWithType.vb: NonPeriodicSurface.Derivation2At(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector)
+- uid: CADability.GeoObject.NonPeriodicSurface.Derivation2At*
+  name: Derivation2At
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_Derivation2At_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.Derivation2At
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.Derivation2At
+  nameWithType: NonPeriodicSurface.Derivation2At
+- uid: CADability.GeoObject.NonPeriodicSurface.FixedU(System.Double,System.Double,System.Double)
+  name: FixedU(Double, Double, Double)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_FixedU_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.FixedU(System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.NonPeriodicSurface.FixedU(System.Double, System.Double, System.Double)
+  nameWithType: NonPeriodicSurface.FixedU(Double, Double, Double)
+- uid: CADability.GeoObject.NonPeriodicSurface.FixedU*
+  name: FixedU
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_FixedU_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.FixedU
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.FixedU
+  nameWithType: NonPeriodicSurface.FixedU
+- uid: CADability.GeoObject.NonPeriodicSurface.FixedV(System.Double,System.Double,System.Double)
+  name: FixedV(Double, Double, Double)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_FixedV_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.FixedV(System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.NonPeriodicSurface.FixedV(System.Double, System.Double, System.Double)
+  nameWithType: NonPeriodicSurface.FixedV(Double, Double, Double)
+- uid: CADability.GeoObject.NonPeriodicSurface.FixedV*
+  name: FixedV
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_FixedV_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.FixedV
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.FixedV
+  nameWithType: NonPeriodicSurface.FixedV
+- uid: CADability.GeoObject.NonPeriodicSurface.GetModified(CADability.ModOp)
+  name: GetModified(ModOp)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_GetModified_CADability_ModOp_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.GetModified(CADability.ModOp)
+  fullName: CADability.GeoObject.NonPeriodicSurface.GetModified(CADability.ModOp)
+  nameWithType: NonPeriodicSurface.GetModified(ModOp)
+- uid: CADability.GeoObject.NonPeriodicSurface.GetModified*
+  name: GetModified
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_GetModified_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.GetModified
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.GetModified
+  nameWithType: NonPeriodicSurface.GetModified
+- uid: CADability.GeoObject.NonPeriodicSurface.GetNaturalBounds(System.Double@,System.Double@,System.Double@,System.Double@)
+  name: GetNaturalBounds(out Double, out Double, out Double, out Double)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_GetNaturalBounds_System_Double__System_Double__System_Double__System_Double__
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.GetNaturalBounds(System.Double@,System.Double@,System.Double@,System.Double@)
+  name.vb: GetNaturalBounds(ByRef Double, ByRef Double, ByRef Double, ByRef Double)
+  fullName: CADability.GeoObject.NonPeriodicSurface.GetNaturalBounds(out System.Double, out System.Double, out System.Double, out System.Double)
+  fullName.vb: CADability.GeoObject.NonPeriodicSurface.GetNaturalBounds(ByRef System.Double, ByRef System.Double, ByRef System.Double, ByRef System.Double)
+  nameWithType: NonPeriodicSurface.GetNaturalBounds(out Double, out Double, out Double, out Double)
+  nameWithType.vb: NonPeriodicSurface.GetNaturalBounds(ByRef Double, ByRef Double, ByRef Double, ByRef Double)
+- uid: CADability.GeoObject.NonPeriodicSurface.GetNaturalBounds*
+  name: GetNaturalBounds
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_GetNaturalBounds_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.GetNaturalBounds
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.GetNaturalBounds
+  nameWithType: NonPeriodicSurface.GetNaturalBounds
+- uid: CADability.GeoObject.NonPeriodicSurface.GetSafeParameterSteps(System.Double,System.Double,System.Double,System.Double,System.Double[]@,System.Double[]@)
+  name: GetSafeParameterSteps(Double, Double, Double, Double, out Double[], out Double[])
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_GetSafeParameterSteps_System_Double_System_Double_System_Double_System_Double_System_Double____System_Double____
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.GetSafeParameterSteps(System.Double,System.Double,System.Double,System.Double,System.Double[]@,System.Double[]@)
+  name.vb: GetSafeParameterSteps(Double, Double, Double, Double, ByRef Double(), ByRef Double())
+  fullName: CADability.GeoObject.NonPeriodicSurface.GetSafeParameterSteps(System.Double, System.Double, System.Double, System.Double, out System.Double[], out System.Double[])
+  fullName.vb: CADability.GeoObject.NonPeriodicSurface.GetSafeParameterSteps(System.Double, System.Double, System.Double, System.Double, ByRef System.Double(), ByRef System.Double())
+  nameWithType: NonPeriodicSurface.GetSafeParameterSteps(Double, Double, Double, Double, out Double[], out Double[])
+  nameWithType.vb: NonPeriodicSurface.GetSafeParameterSteps(Double, Double, Double, Double, ByRef Double(), ByRef Double())
+- uid: CADability.GeoObject.NonPeriodicSurface.GetSafeParameterSteps*
+  name: GetSafeParameterSteps
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_GetSafeParameterSteps_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.GetSafeParameterSteps
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.GetSafeParameterSteps
+  nameWithType: NonPeriodicSurface.GetSafeParameterSteps
+- uid: CADability.GeoObject.NonPeriodicSurface.IsInside(CADability.GeoPoint2D)
+  name: IsInside(GeoPoint2D)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_IsInside_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.IsInside(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.NonPeriodicSurface.IsInside(CADability.GeoPoint2D)
+  nameWithType: NonPeriodicSurface.IsInside(GeoPoint2D)
+- uid: CADability.GeoObject.NonPeriodicSurface.IsInside*
+  name: IsInside
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_IsInside_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.IsInside
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.IsInside
+  nameWithType: NonPeriodicSurface.IsInside
+- uid: CADability.GeoObject.NonPeriodicSurface.IsUPeriodic
+  name: IsUPeriodic
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_IsUPeriodic
+  commentId: P:CADability.GeoObject.NonPeriodicSurface.IsUPeriodic
+  fullName: CADability.GeoObject.NonPeriodicSurface.IsUPeriodic
+  nameWithType: NonPeriodicSurface.IsUPeriodic
+- uid: CADability.GeoObject.NonPeriodicSurface.IsUPeriodic*
+  name: IsUPeriodic
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_IsUPeriodic_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.IsUPeriodic
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.IsUPeriodic
+  nameWithType: NonPeriodicSurface.IsUPeriodic
+- uid: CADability.GeoObject.NonPeriodicSurface.IsVPeriodic
+  name: IsVPeriodic
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_IsVPeriodic
+  commentId: P:CADability.GeoObject.NonPeriodicSurface.IsVPeriodic
+  fullName: CADability.GeoObject.NonPeriodicSurface.IsVPeriodic
+  nameWithType: NonPeriodicSurface.IsVPeriodic
+- uid: CADability.GeoObject.NonPeriodicSurface.IsVPeriodic*
+  name: IsVPeriodic
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_IsVPeriodic_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.IsVPeriodic
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.IsVPeriodic
+  nameWithType: NonPeriodicSurface.IsVPeriodic
+- uid: CADability.GeoObject.NonPeriodicSurface.PointAt(CADability.GeoPoint2D)
+  name: PointAt(GeoPoint2D)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_PointAt_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.PointAt(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.NonPeriodicSurface.PointAt(CADability.GeoPoint2D)
+  nameWithType: NonPeriodicSurface.PointAt(GeoPoint2D)
+- uid: CADability.GeoObject.NonPeriodicSurface.PointAt*
+  name: PointAt
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_PointAt_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.PointAt
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.PointAt
+  nameWithType: NonPeriodicSurface.PointAt
+- uid: CADability.GeoObject.NonPeriodicSurface.PositionOf(CADability.GeoPoint)
+  name: PositionOf(GeoPoint)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_PositionOf_CADability_GeoPoint_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.PositionOf(CADability.GeoPoint)
+  fullName: CADability.GeoObject.NonPeriodicSurface.PositionOf(CADability.GeoPoint)
+  nameWithType: NonPeriodicSurface.PositionOf(GeoPoint)
+- uid: CADability.GeoObject.NonPeriodicSurface.PositionOf*
+  name: PositionOf
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_PositionOf_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.PositionOf
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.PositionOf
+  nameWithType: NonPeriodicSurface.PositionOf
+- uid: CADability.GeoObject.NonPeriodicSurface.ReverseOrientation
+  name: ReverseOrientation()
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_ReverseOrientation
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.ReverseOrientation
+  fullName: CADability.GeoObject.NonPeriodicSurface.ReverseOrientation()
+  nameWithType: NonPeriodicSurface.ReverseOrientation()
+- uid: CADability.GeoObject.NonPeriodicSurface.ReverseOrientation*
+  name: ReverseOrientation
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_ReverseOrientation_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.ReverseOrientation
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.ReverseOrientation
+  nameWithType: NonPeriodicSurface.ReverseOrientation
+- uid: CADability.GeoObject.NonPeriodicSurface.SameGeometry(CADability.BoundingRect,CADability.GeoObject.ISurface,CADability.BoundingRect,System.Double,CADability.ModOp2D@)
+  name: SameGeometry(BoundingRect, ISurface, BoundingRect, Double, out ModOp2D)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_SameGeometry_CADability_BoundingRect_CADability_GeoObject_ISurface_CADability_BoundingRect_System_Double_CADability_ModOp2D__
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.SameGeometry(CADability.BoundingRect,CADability.GeoObject.ISurface,CADability.BoundingRect,System.Double,CADability.ModOp2D@)
+  name.vb: SameGeometry(BoundingRect, ISurface, BoundingRect, Double, ByRef ModOp2D)
+  fullName: CADability.GeoObject.NonPeriodicSurface.SameGeometry(CADability.BoundingRect, CADability.GeoObject.ISurface, CADability.BoundingRect, System.Double, out CADability.ModOp2D)
+  fullName.vb: CADability.GeoObject.NonPeriodicSurface.SameGeometry(CADability.BoundingRect, CADability.GeoObject.ISurface, CADability.BoundingRect, System.Double, ByRef CADability.ModOp2D)
+  nameWithType: NonPeriodicSurface.SameGeometry(BoundingRect, ISurface, BoundingRect, Double, out ModOp2D)
+  nameWithType.vb: NonPeriodicSurface.SameGeometry(BoundingRect, ISurface, BoundingRect, Double, ByRef ModOp2D)
+- uid: CADability.GeoObject.NonPeriodicSurface.SameGeometry*
+  name: SameGeometry
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_SameGeometry_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.SameGeometry
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.SameGeometry
+  nameWithType: NonPeriodicSurface.SameGeometry
+- uid: CADability.GeoObject.NonPeriodicSurface.System#Runtime#Serialization#IDeserializationCallback#OnDeserialization(System.Object)
+  name: IDeserializationCallback.OnDeserialization(Object)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_System_Runtime_Serialization_IDeserializationCallback_OnDeserialization_System_Object_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.System#Runtime#Serialization#IDeserializationCallback#OnDeserialization(System.Object)
+  name.vb: System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(Object)
+  fullName: CADability.GeoObject.NonPeriodicSurface.System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(System.Object)
+  nameWithType: NonPeriodicSurface.IDeserializationCallback.OnDeserialization(Object)
+  nameWithType.vb: NonPeriodicSurface.System.Runtime.Serialization.IDeserializationCallback.OnDeserialization(Object)
+- uid: CADability.GeoObject.NonPeriodicSurface.System#Runtime#Serialization#IDeserializationCallback#OnDeserialization*
+  name: IDeserializationCallback.OnDeserialization
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_System_Runtime_Serialization_IDeserializationCallback_OnDeserialization_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.System#Runtime#Serialization#IDeserializationCallback#OnDeserialization
+  isSpec: "True"
+  name.vb: System.Runtime.Serialization.IDeserializationCallback.OnDeserialization
+  fullName: CADability.GeoObject.NonPeriodicSurface.System.Runtime.Serialization.IDeserializationCallback.OnDeserialization
+  nameWithType: NonPeriodicSurface.IDeserializationCallback.OnDeserialization
+  nameWithType.vb: NonPeriodicSurface.System.Runtime.Serialization.IDeserializationCallback.OnDeserialization
+- uid: CADability.GeoObject.NonPeriodicSurface.System#Runtime#Serialization#ISerializable#GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name: ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_System_Runtime_Serialization_ISerializable_GetObjectData_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.System#Runtime#Serialization#ISerializable#GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name.vb: System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  fullName: CADability.GeoObject.NonPeriodicSurface.System.Runtime.Serialization.ISerializable.GetObjectData(System.Runtime.Serialization.SerializationInfo, System.Runtime.Serialization.StreamingContext)
+  nameWithType: NonPeriodicSurface.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  nameWithType.vb: NonPeriodicSurface.System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+- uid: CADability.GeoObject.NonPeriodicSurface.System#Runtime#Serialization#ISerializable#GetObjectData*
+  name: ISerializable.GetObjectData
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_System_Runtime_Serialization_ISerializable_GetObjectData_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.System#Runtime#Serialization#ISerializable#GetObjectData
+  isSpec: "True"
+  name.vb: System.Runtime.Serialization.ISerializable.GetObjectData
+  fullName: CADability.GeoObject.NonPeriodicSurface.System.Runtime.Serialization.ISerializable.GetObjectData
+  nameWithType: NonPeriodicSurface.ISerializable.GetObjectData
+  nameWithType.vb: NonPeriodicSurface.System.Runtime.Serialization.ISerializable.GetObjectData
+- uid: CADability.GeoObject.NonPeriodicSurface.UDirection(CADability.GeoPoint2D)
+  name: UDirection(GeoPoint2D)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_UDirection_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.UDirection(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.NonPeriodicSurface.UDirection(CADability.GeoPoint2D)
+  nameWithType: NonPeriodicSurface.UDirection(GeoPoint2D)
+- uid: CADability.GeoObject.NonPeriodicSurface.UDirection*
+  name: UDirection
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_UDirection_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.UDirection
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.UDirection
+  nameWithType: NonPeriodicSurface.UDirection
+- uid: CADability.GeoObject.NonPeriodicSurface.VDirection(CADability.GeoPoint2D)
+  name: VDirection(GeoPoint2D)
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_VDirection_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.NonPeriodicSurface.VDirection(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.NonPeriodicSurface.VDirection(CADability.GeoPoint2D)
+  nameWithType: NonPeriodicSurface.VDirection(GeoPoint2D)
+- uid: CADability.GeoObject.NonPeriodicSurface.VDirection*
+  name: VDirection
+  href: api/CADability.GeoObject.NonPeriodicSurface.html#CADability_GeoObject_NonPeriodicSurface_VDirection_
+  commentId: Overload:CADability.GeoObject.NonPeriodicSurface.VDirection
+  isSpec: "True"
+  fullName: CADability.GeoObject.NonPeriodicSurface.VDirection
+  nameWithType: NonPeriodicSurface.VDirection
 - uid: CADability.GeoObject.NurbsSurface
   name: NurbsSurface
   href: api/CADability.GeoObject.NurbsSurface.html
@@ -55815,6 +57252,22 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.NurbsSurface.GetNaturalBounds
   nameWithType: NurbsSurface.GetNaturalBounds
+- uid: CADability.GeoObject.NurbsSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name: GetNonPeriodicSurface(ICurve[])
+  href: api/CADability.GeoObject.NurbsSurface.html#CADability_GeoObject_NurbsSurface_GetNonPeriodicSurface_CADability_GeoObject_ICurve___
+  commentId: M:CADability.GeoObject.NurbsSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name.vb: GetNonPeriodicSurface(ICurve())
+  fullName: CADability.GeoObject.NurbsSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  fullName.vb: CADability.GeoObject.NurbsSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve())
+  nameWithType: NurbsSurface.GetNonPeriodicSurface(ICurve[])
+  nameWithType.vb: NurbsSurface.GetNonPeriodicSurface(ICurve())
+- uid: CADability.GeoObject.NurbsSurface.GetNonPeriodicSurface*
+  name: GetNonPeriodicSurface
+  href: api/CADability.GeoObject.NurbsSurface.html#CADability_GeoObject_NurbsSurface_GetNonPeriodicSurface_
+  commentId: Overload:CADability.GeoObject.NurbsSurface.GetNonPeriodicSurface
+  isSpec: "True"
+  fullName: CADability.GeoObject.NurbsSurface.GetNonPeriodicSurface
+  nameWithType: NurbsSurface.GetNonPeriodicSurface
 - uid: CADability.GeoObject.NurbsSurface.GetNormal(CADability.GeoPoint2D)
   name: GetNormal(GeoPoint2D)
   href: api/CADability.GeoObject.NurbsSurface.html#CADability_GeoObject_NurbsSurface_GetNormal_CADability_GeoPoint2D_
@@ -61542,12 +62995,15 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.Shell.CloseEdgeLoop
   nameWithType: Shell.CloseEdgeLoop
-- uid: CADability.GeoObject.Shell.CloseOpenEdges
-  name: CloseOpenEdges()
-  href: api/CADability.GeoObject.Shell.html#CADability_GeoObject_Shell_CloseOpenEdges
-  commentId: M:CADability.GeoObject.Shell.CloseOpenEdges
-  fullName: CADability.GeoObject.Shell.CloseOpenEdges()
-  nameWithType: Shell.CloseOpenEdges()
+- uid: CADability.GeoObject.Shell.CloseOpenEdges(System.Collections.Generic.Dictionary{CADability.Edge,CADability.GeoObject.ISurface})
+  name: CloseOpenEdges(Dictionary<Edge, ISurface>)
+  href: api/CADability.GeoObject.Shell.html#CADability_GeoObject_Shell_CloseOpenEdges_System_Collections_Generic_Dictionary_CADability_Edge_CADability_GeoObject_ISurface__
+  commentId: M:CADability.GeoObject.Shell.CloseOpenEdges(System.Collections.Generic.Dictionary{CADability.Edge,CADability.GeoObject.ISurface})
+  name.vb: CloseOpenEdges(Dictionary(Of Edge, ISurface))
+  fullName: CADability.GeoObject.Shell.CloseOpenEdges(System.Collections.Generic.Dictionary<CADability.Edge, CADability.GeoObject.ISurface>)
+  fullName.vb: CADability.GeoObject.Shell.CloseOpenEdges(System.Collections.Generic.Dictionary(Of CADability.Edge, CADability.GeoObject.ISurface))
+  nameWithType: Shell.CloseOpenEdges(Dictionary<Edge, ISurface>)
+  nameWithType.vb: Shell.CloseOpenEdges(Dictionary(Of Edge, ISurface))
 - uid: CADability.GeoObject.Shell.CloseOpenEdges*
   name: CloseOpenEdges
   href: api/CADability.GeoObject.Shell.html#CADability_GeoObject_Shell_CloseOpenEdges_
@@ -64233,6 +65689,22 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.SphericalSurface.GetModified
   nameWithType: SphericalSurface.GetModified
+- uid: CADability.GeoObject.SphericalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name: GetNonPeriodicSurface(ICurve[])
+  href: api/CADability.GeoObject.SphericalSurface.html#CADability_GeoObject_SphericalSurface_GetNonPeriodicSurface_CADability_GeoObject_ICurve___
+  commentId: M:CADability.GeoObject.SphericalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name.vb: GetNonPeriodicSurface(ICurve())
+  fullName: CADability.GeoObject.SphericalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  fullName.vb: CADability.GeoObject.SphericalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve())
+  nameWithType: SphericalSurface.GetNonPeriodicSurface(ICurve[])
+  nameWithType.vb: SphericalSurface.GetNonPeriodicSurface(ICurve())
+- uid: CADability.GeoObject.SphericalSurface.GetNonPeriodicSurface*
+  name: GetNonPeriodicSurface
+  href: api/CADability.GeoObject.SphericalSurface.html#CADability_GeoObject_SphericalSurface_GetNonPeriodicSurface_
+  commentId: Overload:CADability.GeoObject.SphericalSurface.GetNonPeriodicSurface
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurface.GetNonPeriodicSurface
+  nameWithType: SphericalSurface.GetNonPeriodicSurface
 - uid: CADability.GeoObject.SphericalSurface.GetNormal(CADability.GeoPoint2D)
   name: GetNormal(GeoPoint2D)
   href: api/CADability.GeoObject.SphericalSurface.html#CADability_GeoObject_SphericalSurface_GetNormal_CADability_GeoPoint2D_
@@ -64572,6 +66044,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.SphericalSurface.Oriented
   nameWithType: SphericalSurface.Oriented
+- uid: CADability.GeoObject.SphericalSurface.OutwardOriented
+  name: OutwardOriented
+  href: api/CADability.GeoObject.SphericalSurface.html#CADability_GeoObject_SphericalSurface_OutwardOriented
+  commentId: P:CADability.GeoObject.SphericalSurface.OutwardOriented
+  fullName: CADability.GeoObject.SphericalSurface.OutwardOriented
+  nameWithType: SphericalSurface.OutwardOriented
+- uid: CADability.GeoObject.SphericalSurface.OutwardOriented*
+  name: OutwardOriented
+  href: api/CADability.GeoObject.SphericalSurface.html#CADability_GeoObject_SphericalSurface_OutwardOriented_
+  commentId: Overload:CADability.GeoObject.SphericalSurface.OutwardOriented
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurface.OutwardOriented
+  nameWithType: SphericalSurface.OutwardOriented
 - uid: CADability.GeoObject.SphericalSurface.PerpendicularFoot(CADability.GeoPoint)
   name: PerpendicularFoot(GeoPoint)
   href: api/CADability.GeoObject.SphericalSurface.html#CADability_GeoObject_SphericalSurface_PerpendicularFoot_CADability_GeoPoint_
@@ -64830,6 +66315,327 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.SphericalSurface.ZAxis
   nameWithType: SphericalSurface.ZAxis
+- uid: CADability.GeoObject.SphericalSurfaceNP
+  name: SphericalSurfaceNP
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html
+  commentId: T:CADability.GeoObject.SphericalSurfaceNP
+  fullName: CADability.GeoObject.SphericalSurfaceNP
+  nameWithType: SphericalSurfaceNP
+- uid: CADability.GeoObject.SphericalSurfaceNP.#ctor
+  name: SphericalSurfaceNP()
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP__ctor
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.#ctor
+  fullName: CADability.GeoObject.SphericalSurfaceNP.SphericalSurfaceNP()
+  nameWithType: SphericalSurfaceNP.SphericalSurfaceNP()
+- uid: CADability.GeoObject.SphericalSurfaceNP.#ctor(CADability.GeoPoint,CADability.GeoVector,CADability.GeoVector,CADability.GeoVector)
+  name: SphericalSurfaceNP(GeoPoint, GeoVector, GeoVector, GeoVector)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP__ctor_CADability_GeoPoint_CADability_GeoVector_CADability_GeoVector_CADability_GeoVector_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.#ctor(CADability.GeoPoint,CADability.GeoVector,CADability.GeoVector,CADability.GeoVector)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.SphericalSurfaceNP(CADability.GeoPoint, CADability.GeoVector, CADability.GeoVector, CADability.GeoVector)
+  nameWithType: SphericalSurfaceNP.SphericalSurfaceNP(GeoPoint, GeoVector, GeoVector, GeoVector)
+- uid: CADability.GeoObject.SphericalSurfaceNP.#ctor(CADability.GeoPoint,System.Double,System.Boolean,CADability.GeoObject.ICurve[])
+  name: SphericalSurfaceNP(GeoPoint, Double, Boolean, ICurve[])
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP__ctor_CADability_GeoPoint_System_Double_System_Boolean_CADability_GeoObject_ICurve___
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.#ctor(CADability.GeoPoint,System.Double,System.Boolean,CADability.GeoObject.ICurve[])
+  name.vb: SphericalSurfaceNP(GeoPoint, Double, Boolean, ICurve())
+  fullName: CADability.GeoObject.SphericalSurfaceNP.SphericalSurfaceNP(CADability.GeoPoint, System.Double, System.Boolean, CADability.GeoObject.ICurve[])
+  fullName.vb: CADability.GeoObject.SphericalSurfaceNP.SphericalSurfaceNP(CADability.GeoPoint, System.Double, System.Boolean, CADability.GeoObject.ICurve())
+  nameWithType: SphericalSurfaceNP.SphericalSurfaceNP(GeoPoint, Double, Boolean, ICurve[])
+  nameWithType.vb: SphericalSurfaceNP.SphericalSurfaceNP(GeoPoint, Double, Boolean, ICurve())
+- uid: CADability.GeoObject.SphericalSurfaceNP.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name: SphericalSurfaceNP(SerializationInfo, StreamingContext)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP__ctor_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.SphericalSurfaceNP(System.Runtime.Serialization.SerializationInfo, System.Runtime.Serialization.StreamingContext)
+  nameWithType: SphericalSurfaceNP.SphericalSurfaceNP(SerializationInfo, StreamingContext)
+- uid: CADability.GeoObject.SphericalSurfaceNP.#ctor*
+  name: SphericalSurfaceNP
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP__ctor_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.#ctor
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.SphericalSurfaceNP
+  nameWithType: SphericalSurfaceNP.SphericalSurfaceNP
+- uid: CADability.GeoObject.SphericalSurfaceNP.CADability#IJsonSerialize#GetObjectData(CADability.IJsonWriteData)
+  name: IJsonSerialize.GetObjectData(IJsonWriteData)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_CADability_IJsonSerialize_GetObjectData_CADability_IJsonWriteData_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.CADability#IJsonSerialize#GetObjectData(CADability.IJsonWriteData)
+  name.vb: CADability.IJsonSerialize.GetObjectData(IJsonWriteData)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.CADability.IJsonSerialize.GetObjectData(CADability.IJsonWriteData)
+  nameWithType: SphericalSurfaceNP.IJsonSerialize.GetObjectData(IJsonWriteData)
+  nameWithType.vb: SphericalSurfaceNP.CADability.IJsonSerialize.GetObjectData(IJsonWriteData)
+- uid: CADability.GeoObject.SphericalSurfaceNP.CADability#IJsonSerialize#GetObjectData*
+  name: IJsonSerialize.GetObjectData
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_CADability_IJsonSerialize_GetObjectData_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.CADability#IJsonSerialize#GetObjectData
+  isSpec: "True"
+  name.vb: CADability.IJsonSerialize.GetObjectData
+  fullName: CADability.GeoObject.SphericalSurfaceNP.CADability.IJsonSerialize.GetObjectData
+  nameWithType: SphericalSurfaceNP.IJsonSerialize.GetObjectData
+  nameWithType.vb: SphericalSurfaceNP.CADability.IJsonSerialize.GetObjectData
+- uid: CADability.GeoObject.SphericalSurfaceNP.CADability#IJsonSerialize#SetObjectData(CADability.IJsonReadData)
+  name: IJsonSerialize.SetObjectData(IJsonReadData)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_CADability_IJsonSerialize_SetObjectData_CADability_IJsonReadData_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.CADability#IJsonSerialize#SetObjectData(CADability.IJsonReadData)
+  name.vb: CADability.IJsonSerialize.SetObjectData(IJsonReadData)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.CADability.IJsonSerialize.SetObjectData(CADability.IJsonReadData)
+  nameWithType: SphericalSurfaceNP.IJsonSerialize.SetObjectData(IJsonReadData)
+  nameWithType.vb: SphericalSurfaceNP.CADability.IJsonSerialize.SetObjectData(IJsonReadData)
+- uid: CADability.GeoObject.SphericalSurfaceNP.CADability#IJsonSerialize#SetObjectData*
+  name: IJsonSerialize.SetObjectData
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_CADability_IJsonSerialize_SetObjectData_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.CADability#IJsonSerialize#SetObjectData
+  isSpec: "True"
+  name.vb: CADability.IJsonSerialize.SetObjectData
+  fullName: CADability.GeoObject.SphericalSurfaceNP.CADability.IJsonSerialize.SetObjectData
+  nameWithType: SphericalSurfaceNP.IJsonSerialize.SetObjectData
+  nameWithType.vb: SphericalSurfaceNP.CADability.IJsonSerialize.SetObjectData
+- uid: CADability.GeoObject.SphericalSurfaceNP.Clone
+  name: Clone()
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_Clone
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.Clone
+  fullName: CADability.GeoObject.SphericalSurfaceNP.Clone()
+  nameWithType: SphericalSurfaceNP.Clone()
+- uid: CADability.GeoObject.SphericalSurfaceNP.Clone*
+  name: Clone
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_Clone_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.Clone
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.Clone
+  nameWithType: SphericalSurfaceNP.Clone
+- uid: CADability.GeoObject.SphericalSurfaceNP.CopyData(CADability.GeoObject.ISurface)
+  name: CopyData(ISurface)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_CopyData_CADability_GeoObject_ISurface_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.CopyData(CADability.GeoObject.ISurface)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.CopyData(CADability.GeoObject.ISurface)
+  nameWithType: SphericalSurfaceNP.CopyData(ISurface)
+- uid: CADability.GeoObject.SphericalSurfaceNP.CopyData*
+  name: CopyData
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_CopyData_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.CopyData
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.CopyData
+  nameWithType: SphericalSurfaceNP.CopyData
+- uid: CADability.GeoObject.SphericalSurfaceNP.Derivation2At(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@)
+  name: Derivation2At(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector, out GeoVector, out GeoVector, out GeoVector)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_Derivation2At_CADability_GeoPoint2D_CADability_GeoPoint__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.Derivation2At(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@)
+  name.vb: Derivation2At(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.Derivation2At(CADability.GeoPoint2D, out CADability.GeoPoint, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector)
+  fullName.vb: CADability.GeoObject.SphericalSurfaceNP.Derivation2At(CADability.GeoPoint2D, ByRef CADability.GeoPoint, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector)
+  nameWithType: SphericalSurfaceNP.Derivation2At(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector, out GeoVector, out GeoVector, out GeoVector)
+  nameWithType.vb: SphericalSurfaceNP.Derivation2At(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector)
+- uid: CADability.GeoObject.SphericalSurfaceNP.Derivation2At*
+  name: Derivation2At
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_Derivation2At_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.Derivation2At
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.Derivation2At
+  nameWithType: SphericalSurfaceNP.Derivation2At
+- uid: CADability.GeoObject.SphericalSurfaceNP.FixedU(System.Double,System.Double,System.Double)
+  name: FixedU(Double, Double, Double)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_FixedU_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.FixedU(System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.FixedU(System.Double, System.Double, System.Double)
+  nameWithType: SphericalSurfaceNP.FixedU(Double, Double, Double)
+- uid: CADability.GeoObject.SphericalSurfaceNP.FixedU*
+  name: FixedU
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_FixedU_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.FixedU
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.FixedU
+  nameWithType: SphericalSurfaceNP.FixedU
+- uid: CADability.GeoObject.SphericalSurfaceNP.FixedV(System.Double,System.Double,System.Double)
+  name: FixedV(Double, Double, Double)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_FixedV_System_Double_System_Double_System_Double_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.FixedV(System.Double,System.Double,System.Double)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.FixedV(System.Double, System.Double, System.Double)
+  nameWithType: SphericalSurfaceNP.FixedV(Double, Double, Double)
+- uid: CADability.GeoObject.SphericalSurfaceNP.FixedV*
+  name: FixedV
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_FixedV_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.FixedV
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.FixedV
+  nameWithType: SphericalSurfaceNP.FixedV
+- uid: CADability.GeoObject.SphericalSurfaceNP.GetImplicitPolynomial
+  name: GetImplicitPolynomial()
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_GetImplicitPolynomial
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.GetImplicitPolynomial
+  fullName: CADability.GeoObject.SphericalSurfaceNP.GetImplicitPolynomial()
+  nameWithType: SphericalSurfaceNP.GetImplicitPolynomial()
+- uid: CADability.GeoObject.SphericalSurfaceNP.GetImplicitPolynomial*
+  name: GetImplicitPolynomial
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_GetImplicitPolynomial_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.GetImplicitPolynomial
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.GetImplicitPolynomial
+  nameWithType: SphericalSurfaceNP.GetImplicitPolynomial
+- uid: CADability.GeoObject.SphericalSurfaceNP.GetModified(CADability.ModOp)
+  name: GetModified(ModOp)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_GetModified_CADability_ModOp_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.GetModified(CADability.ModOp)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.GetModified(CADability.ModOp)
+  nameWithType: SphericalSurfaceNP.GetModified(ModOp)
+- uid: CADability.GeoObject.SphericalSurfaceNP.GetModified*
+  name: GetModified
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_GetModified_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.GetModified
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.GetModified
+  nameWithType: SphericalSurfaceNP.GetModified
+- uid: CADability.GeoObject.SphericalSurfaceNP.GetNaturalBounds(System.Double@,System.Double@,System.Double@,System.Double@)
+  name: GetNaturalBounds(out Double, out Double, out Double, out Double)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_GetNaturalBounds_System_Double__System_Double__System_Double__System_Double__
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.GetNaturalBounds(System.Double@,System.Double@,System.Double@,System.Double@)
+  name.vb: GetNaturalBounds(ByRef Double, ByRef Double, ByRef Double, ByRef Double)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.GetNaturalBounds(out System.Double, out System.Double, out System.Double, out System.Double)
+  fullName.vb: CADability.GeoObject.SphericalSurfaceNP.GetNaturalBounds(ByRef System.Double, ByRef System.Double, ByRef System.Double, ByRef System.Double)
+  nameWithType: SphericalSurfaceNP.GetNaturalBounds(out Double, out Double, out Double, out Double)
+  nameWithType.vb: SphericalSurfaceNP.GetNaturalBounds(ByRef Double, ByRef Double, ByRef Double, ByRef Double)
+- uid: CADability.GeoObject.SphericalSurfaceNP.GetNaturalBounds*
+  name: GetNaturalBounds
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_GetNaturalBounds_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.GetNaturalBounds
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.GetNaturalBounds
+  nameWithType: SphericalSurfaceNP.GetNaturalBounds
+- uid: CADability.GeoObject.SphericalSurfaceNP.IsUPeriodic
+  name: IsUPeriodic
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_IsUPeriodic
+  commentId: P:CADability.GeoObject.SphericalSurfaceNP.IsUPeriodic
+  fullName: CADability.GeoObject.SphericalSurfaceNP.IsUPeriodic
+  nameWithType: SphericalSurfaceNP.IsUPeriodic
+- uid: CADability.GeoObject.SphericalSurfaceNP.IsUPeriodic*
+  name: IsUPeriodic
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_IsUPeriodic_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.IsUPeriodic
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.IsUPeriodic
+  nameWithType: SphericalSurfaceNP.IsUPeriodic
+- uid: CADability.GeoObject.SphericalSurfaceNP.IsVPeriodic
+  name: IsVPeriodic
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_IsVPeriodic
+  commentId: P:CADability.GeoObject.SphericalSurfaceNP.IsVPeriodic
+  fullName: CADability.GeoObject.SphericalSurfaceNP.IsVPeriodic
+  nameWithType: SphericalSurfaceNP.IsVPeriodic
+- uid: CADability.GeoObject.SphericalSurfaceNP.IsVPeriodic*
+  name: IsVPeriodic
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_IsVPeriodic_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.IsVPeriodic
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.IsVPeriodic
+  nameWithType: SphericalSurfaceNP.IsVPeriodic
+- uid: CADability.GeoObject.SphericalSurfaceNP.PointAt(CADability.GeoPoint2D)
+  name: PointAt(GeoPoint2D)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_PointAt_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.PointAt(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.PointAt(CADability.GeoPoint2D)
+  nameWithType: SphericalSurfaceNP.PointAt(GeoPoint2D)
+- uid: CADability.GeoObject.SphericalSurfaceNP.PointAt*
+  name: PointAt
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_PointAt_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.PointAt
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.PointAt
+  nameWithType: SphericalSurfaceNP.PointAt
+- uid: CADability.GeoObject.SphericalSurfaceNP.PositionOf(CADability.GeoPoint)
+  name: PositionOf(GeoPoint)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_PositionOf_CADability_GeoPoint_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.PositionOf(CADability.GeoPoint)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.PositionOf(CADability.GeoPoint)
+  nameWithType: SphericalSurfaceNP.PositionOf(GeoPoint)
+- uid: CADability.GeoObject.SphericalSurfaceNP.PositionOf*
+  name: PositionOf
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_PositionOf_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.PositionOf
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.PositionOf
+  nameWithType: SphericalSurfaceNP.PositionOf
+- uid: CADability.GeoObject.SphericalSurfaceNP.ReverseOrientation
+  name: ReverseOrientation()
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_ReverseOrientation
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.ReverseOrientation
+  fullName: CADability.GeoObject.SphericalSurfaceNP.ReverseOrientation()
+  nameWithType: SphericalSurfaceNP.ReverseOrientation()
+- uid: CADability.GeoObject.SphericalSurfaceNP.ReverseOrientation*
+  name: ReverseOrientation
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_ReverseOrientation_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.ReverseOrientation
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.ReverseOrientation
+  nameWithType: SphericalSurfaceNP.ReverseOrientation
+- uid: CADability.GeoObject.SphericalSurfaceNP.SameGeometry(CADability.BoundingRect,CADability.GeoObject.ISurface,CADability.BoundingRect,System.Double,CADability.ModOp2D@)
+  name: SameGeometry(BoundingRect, ISurface, BoundingRect, Double, out ModOp2D)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_SameGeometry_CADability_BoundingRect_CADability_GeoObject_ISurface_CADability_BoundingRect_System_Double_CADability_ModOp2D__
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.SameGeometry(CADability.BoundingRect,CADability.GeoObject.ISurface,CADability.BoundingRect,System.Double,CADability.ModOp2D@)
+  name.vb: SameGeometry(BoundingRect, ISurface, BoundingRect, Double, ByRef ModOp2D)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.SameGeometry(CADability.BoundingRect, CADability.GeoObject.ISurface, CADability.BoundingRect, System.Double, out CADability.ModOp2D)
+  fullName.vb: CADability.GeoObject.SphericalSurfaceNP.SameGeometry(CADability.BoundingRect, CADability.GeoObject.ISurface, CADability.BoundingRect, System.Double, ByRef CADability.ModOp2D)
+  nameWithType: SphericalSurfaceNP.SameGeometry(BoundingRect, ISurface, BoundingRect, Double, out ModOp2D)
+  nameWithType.vb: SphericalSurfaceNP.SameGeometry(BoundingRect, ISurface, BoundingRect, Double, ByRef ModOp2D)
+- uid: CADability.GeoObject.SphericalSurfaceNP.SameGeometry*
+  name: SameGeometry
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_SameGeometry_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.SameGeometry
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.SameGeometry
+  nameWithType: SphericalSurfaceNP.SameGeometry
+- uid: CADability.GeoObject.SphericalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name: ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_System_Runtime_Serialization_ISerializable_GetObjectData_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
+  name.vb: System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData(System.Runtime.Serialization.SerializationInfo, System.Runtime.Serialization.StreamingContext)
+  nameWithType: SphericalSurfaceNP.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+  nameWithType.vb: SphericalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData(SerializationInfo, StreamingContext)
+- uid: CADability.GeoObject.SphericalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData*
+  name: ISerializable.GetObjectData
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_System_Runtime_Serialization_ISerializable_GetObjectData_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.System#Runtime#Serialization#ISerializable#GetObjectData
+  isSpec: "True"
+  name.vb: System.Runtime.Serialization.ISerializable.GetObjectData
+  fullName: CADability.GeoObject.SphericalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData
+  nameWithType: SphericalSurfaceNP.ISerializable.GetObjectData
+  nameWithType.vb: SphericalSurfaceNP.System.Runtime.Serialization.ISerializable.GetObjectData
+- uid: CADability.GeoObject.SphericalSurfaceNP.UDirection(CADability.GeoPoint2D)
+  name: UDirection(GeoPoint2D)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_UDirection_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.UDirection(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.UDirection(CADability.GeoPoint2D)
+  nameWithType: SphericalSurfaceNP.UDirection(GeoPoint2D)
+- uid: CADability.GeoObject.SphericalSurfaceNP.UDirection*
+  name: UDirection
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_UDirection_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.UDirection
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.UDirection
+  nameWithType: SphericalSurfaceNP.UDirection
+- uid: CADability.GeoObject.SphericalSurfaceNP.UvChangesWithModification
+  name: UvChangesWithModification
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_UvChangesWithModification
+  commentId: P:CADability.GeoObject.SphericalSurfaceNP.UvChangesWithModification
+  fullName: CADability.GeoObject.SphericalSurfaceNP.UvChangesWithModification
+  nameWithType: SphericalSurfaceNP.UvChangesWithModification
+- uid: CADability.GeoObject.SphericalSurfaceNP.UvChangesWithModification*
+  name: UvChangesWithModification
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_UvChangesWithModification_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.UvChangesWithModification
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.UvChangesWithModification
+  nameWithType: SphericalSurfaceNP.UvChangesWithModification
+- uid: CADability.GeoObject.SphericalSurfaceNP.VDirection(CADability.GeoPoint2D)
+  name: VDirection(GeoPoint2D)
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_VDirection_CADability_GeoPoint2D_
+  commentId: M:CADability.GeoObject.SphericalSurfaceNP.VDirection(CADability.GeoPoint2D)
+  fullName: CADability.GeoObject.SphericalSurfaceNP.VDirection(CADability.GeoPoint2D)
+  nameWithType: SphericalSurfaceNP.VDirection(GeoPoint2D)
+- uid: CADability.GeoObject.SphericalSurfaceNP.VDirection*
+  name: VDirection
+  href: api/CADability.GeoObject.SphericalSurfaceNP.html#CADability_GeoObject_SphericalSurfaceNP_VDirection_
+  commentId: Overload:CADability.GeoObject.SphericalSurfaceNP.VDirection
+  isSpec: "True"
+  fullName: CADability.GeoObject.SphericalSurfaceNP.VDirection
+  nameWithType: SphericalSurfaceNP.VDirection
 - uid: CADability.GeoObject.SurfaceHelper
   name: SurfaceHelper
   href: api/CADability.GeoObject.SurfaceHelper.html
@@ -65406,15 +67212,12 @@ references:
   commentId: M:CADability.GeoObject.SurfaceOfRevolution.#ctor
   fullName: CADability.GeoObject.SurfaceOfRevolution.SurfaceOfRevolution()
   nameWithType: SurfaceOfRevolution.SurfaceOfRevolution()
-- uid: CADability.GeoObject.SurfaceOfRevolution.#ctor(CADability.GeoObject.ICurve,CADability.GeoPoint,CADability.GeoVector,System.Double,System.Double,System.Nullable{CADability.GeoPoint})
-  name: SurfaceOfRevolution(ICurve, GeoPoint, GeoVector, Double, Double, Nullable<GeoPoint>)
-  href: api/CADability.GeoObject.SurfaceOfRevolution.html#CADability_GeoObject_SurfaceOfRevolution__ctor_CADability_GeoObject_ICurve_CADability_GeoPoint_CADability_GeoVector_System_Double_System_Double_System_Nullable_CADability_GeoPoint__
-  commentId: M:CADability.GeoObject.SurfaceOfRevolution.#ctor(CADability.GeoObject.ICurve,CADability.GeoPoint,CADability.GeoVector,System.Double,System.Double,System.Nullable{CADability.GeoPoint})
-  name.vb: SurfaceOfRevolution(ICurve, GeoPoint, GeoVector, Double, Double, Nullable(Of GeoPoint))
-  fullName: CADability.GeoObject.SurfaceOfRevolution.SurfaceOfRevolution(CADability.GeoObject.ICurve, CADability.GeoPoint, CADability.GeoVector, System.Double, System.Double, System.Nullable<CADability.GeoPoint>)
-  fullName.vb: CADability.GeoObject.SurfaceOfRevolution.SurfaceOfRevolution(CADability.GeoObject.ICurve, CADability.GeoPoint, CADability.GeoVector, System.Double, System.Double, System.Nullable(Of CADability.GeoPoint))
-  nameWithType: SurfaceOfRevolution.SurfaceOfRevolution(ICurve, GeoPoint, GeoVector, Double, Double, Nullable<GeoPoint>)
-  nameWithType.vb: SurfaceOfRevolution.SurfaceOfRevolution(ICurve, GeoPoint, GeoVector, Double, Double, Nullable(Of GeoPoint))
+- uid: CADability.GeoObject.SurfaceOfRevolution.#ctor(CADability.GeoObject.ICurve,CADability.GeoPoint,CADability.GeoVector)
+  name: SurfaceOfRevolution(ICurve, GeoPoint, GeoVector)
+  href: api/CADability.GeoObject.SurfaceOfRevolution.html#CADability_GeoObject_SurfaceOfRevolution__ctor_CADability_GeoObject_ICurve_CADability_GeoPoint_CADability_GeoVector_
+  commentId: M:CADability.GeoObject.SurfaceOfRevolution.#ctor(CADability.GeoObject.ICurve,CADability.GeoPoint,CADability.GeoVector)
+  fullName: CADability.GeoObject.SurfaceOfRevolution.SurfaceOfRevolution(CADability.GeoObject.ICurve, CADability.GeoPoint, CADability.GeoVector)
+  nameWithType: SurfaceOfRevolution.SurfaceOfRevolution(ICurve, GeoPoint, GeoVector)
 - uid: CADability.GeoObject.SurfaceOfRevolution.#ctor(System.Runtime.Serialization.SerializationInfo,System.Runtime.Serialization.StreamingContext)
   name: SurfaceOfRevolution(SerializationInfo, StreamingContext)
   href: api/CADability.GeoObject.SurfaceOfRevolution.html#CADability_GeoObject_SurfaceOfRevolution__ctor_System_Runtime_Serialization_SerializationInfo_System_Runtime_Serialization_StreamingContext_
@@ -65595,6 +67398,22 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.SurfaceOfRevolution.CopyData
   nameWithType: SurfaceOfRevolution.CopyData
+- uid: CADability.GeoObject.SurfaceOfRevolution.Derivation2At(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@)
+  name: Derivation2At(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector, out GeoVector, out GeoVector, out GeoVector)
+  href: api/CADability.GeoObject.SurfaceOfRevolution.html#CADability_GeoObject_SurfaceOfRevolution_Derivation2At_CADability_GeoPoint2D_CADability_GeoPoint__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__CADability_GeoVector__
+  commentId: M:CADability.GeoObject.SurfaceOfRevolution.Derivation2At(CADability.GeoPoint2D,CADability.GeoPoint@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@,CADability.GeoVector@)
+  name.vb: Derivation2At(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector)
+  fullName: CADability.GeoObject.SurfaceOfRevolution.Derivation2At(CADability.GeoPoint2D, out CADability.GeoPoint, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector, out CADability.GeoVector)
+  fullName.vb: CADability.GeoObject.SurfaceOfRevolution.Derivation2At(CADability.GeoPoint2D, ByRef CADability.GeoPoint, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector, ByRef CADability.GeoVector)
+  nameWithType: SurfaceOfRevolution.Derivation2At(GeoPoint2D, out GeoPoint, out GeoVector, out GeoVector, out GeoVector, out GeoVector, out GeoVector)
+  nameWithType.vb: SurfaceOfRevolution.Derivation2At(GeoPoint2D, ByRef GeoPoint, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector, ByRef GeoVector)
+- uid: CADability.GeoObject.SurfaceOfRevolution.Derivation2At*
+  name: Derivation2At
+  href: api/CADability.GeoObject.SurfaceOfRevolution.html#CADability_GeoObject_SurfaceOfRevolution_Derivation2At_
+  commentId: Overload:CADability.GeoObject.SurfaceOfRevolution.Derivation2At
+  isSpec: "True"
+  fullName: CADability.GeoObject.SurfaceOfRevolution.Derivation2At
+  nameWithType: SurfaceOfRevolution.Derivation2At
 - uid: CADability.GeoObject.SurfaceOfRevolution.EntryType
   name: EntryType
   href: api/CADability.GeoObject.SurfaceOfRevolution.html#CADability_GeoObject_SurfaceOfRevolution_EntryType
@@ -67241,6 +69060,19 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ToroidalSurface.GetExtrema
   nameWithType: ToroidalSurface.GetExtrema
+- uid: CADability.GeoObject.ToroidalSurface.GetImplicitPolynomial
+  name: GetImplicitPolynomial()
+  href: api/CADability.GeoObject.ToroidalSurface.html#CADability_GeoObject_ToroidalSurface_GetImplicitPolynomial
+  commentId: M:CADability.GeoObject.ToroidalSurface.GetImplicitPolynomial
+  fullName: CADability.GeoObject.ToroidalSurface.GetImplicitPolynomial()
+  nameWithType: ToroidalSurface.GetImplicitPolynomial()
+- uid: CADability.GeoObject.ToroidalSurface.GetImplicitPolynomial*
+  name: GetImplicitPolynomial
+  href: api/CADability.GeoObject.ToroidalSurface.html#CADability_GeoObject_ToroidalSurface_GetImplicitPolynomial_
+  commentId: Overload:CADability.GeoObject.ToroidalSurface.GetImplicitPolynomial
+  isSpec: "True"
+  fullName: CADability.GeoObject.ToroidalSurface.GetImplicitPolynomial
+  nameWithType: ToroidalSurface.GetImplicitPolynomial
 - uid: CADability.GeoObject.ToroidalSurface.GetLineIntersection(CADability.GeoPoint,CADability.GeoVector)
   name: GetLineIntersection(GeoPoint, GeoVector)
   href: api/CADability.GeoObject.ToroidalSurface.html#CADability_GeoObject_ToroidalSurface_GetLineIntersection_CADability_GeoPoint_CADability_GeoVector_
@@ -67283,6 +69115,22 @@ references:
   isSpec: "True"
   fullName: CADability.GeoObject.ToroidalSurface.GetNaturalBounds
   nameWithType: ToroidalSurface.GetNaturalBounds
+- uid: CADability.GeoObject.ToroidalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name: GetNonPeriodicSurface(ICurve[])
+  href: api/CADability.GeoObject.ToroidalSurface.html#CADability_GeoObject_ToroidalSurface_GetNonPeriodicSurface_CADability_GeoObject_ICurve___
+  commentId: M:CADability.GeoObject.ToroidalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  name.vb: GetNonPeriodicSurface(ICurve())
+  fullName: CADability.GeoObject.ToroidalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve[])
+  fullName.vb: CADability.GeoObject.ToroidalSurface.GetNonPeriodicSurface(CADability.GeoObject.ICurve())
+  nameWithType: ToroidalSurface.GetNonPeriodicSurface(ICurve[])
+  nameWithType.vb: ToroidalSurface.GetNonPeriodicSurface(ICurve())
+- uid: CADability.GeoObject.ToroidalSurface.GetNonPeriodicSurface*
+  name: GetNonPeriodicSurface
+  href: api/CADability.GeoObject.ToroidalSurface.html#CADability_GeoObject_ToroidalSurface_GetNonPeriodicSurface_
+  commentId: Overload:CADability.GeoObject.ToroidalSurface.GetNonPeriodicSurface
+  isSpec: "True"
+  fullName: CADability.GeoObject.ToroidalSurface.GetNonPeriodicSurface
+  nameWithType: ToroidalSurface.GetNonPeriodicSurface
 - uid: CADability.GeoObject.ToroidalSurface.GetNormal(CADability.GeoPoint2D)
   name: GetNormal(GeoPoint2D)
   href: api/CADability.GeoObject.ToroidalSurface.html#CADability_GeoObject_ToroidalSurface_GetNormal_CADability_GeoPoint2D_
@@ -68332,6 +70180,25 @@ references:
   isSpec: "True"
   fullName: CADability.GeoPoint.Equality
   nameWithType: GeoPoint.Equality
+- uid: CADability.GeoPoint.op_Implicit(CADability.GeoPoint)~System.Double[]
+  name: Implicit(GeoPoint to Double[])
+  href: api/CADability.GeoPoint.html#CADability_GeoPoint_op_Implicit_CADability_GeoPoint__System_Double__
+  commentId: M:CADability.GeoPoint.op_Implicit(CADability.GeoPoint)~System.Double[]
+  name.vb: Widening(GeoPoint to Double())
+  fullName: CADability.GeoPoint.Implicit(CADability.GeoPoint to System.Double[])
+  fullName.vb: CADability.GeoPoint.Widening(CADability.GeoPoint to System.Double())
+  nameWithType: GeoPoint.Implicit(GeoPoint to Double[])
+  nameWithType.vb: GeoPoint.Widening(GeoPoint to Double())
+- uid: CADability.GeoPoint.op_Implicit*
+  name: Implicit
+  href: api/CADability.GeoPoint.html#CADability_GeoPoint_op_Implicit_
+  commentId: Overload:CADability.GeoPoint.op_Implicit
+  isSpec: "True"
+  name.vb: Widening
+  fullName: CADability.GeoPoint.Implicit
+  fullName.vb: CADability.GeoPoint.Widening
+  nameWithType: GeoPoint.Implicit
+  nameWithType.vb: GeoPoint.Widening
 - uid: CADability.GeoPoint.op_Inequality(CADability.GeoPoint,CADability.GeoPoint)
   name: Inequality(GeoPoint, GeoPoint)
   href: api/CADability.GeoPoint.html#CADability_GeoPoint_op_Inequality_CADability_GeoPoint_CADability_GeoPoint_
@@ -68967,6 +70834,22 @@ references:
   isSpec: "True"
   fullName: CADability.GeoVector.GeoVector
   nameWithType: GeoVector.GeoVector
+- uid: CADability.GeoVector.ArbitraryNormals(CADability.GeoVector@,CADability.GeoVector@)
+  name: ArbitraryNormals(out GeoVector, out GeoVector)
+  href: api/CADability.GeoVector.html#CADability_GeoVector_ArbitraryNormals_CADability_GeoVector__CADability_GeoVector__
+  commentId: M:CADability.GeoVector.ArbitraryNormals(CADability.GeoVector@,CADability.GeoVector@)
+  name.vb: ArbitraryNormals(ByRef GeoVector, ByRef GeoVector)
+  fullName: CADability.GeoVector.ArbitraryNormals(out CADability.GeoVector, out CADability.GeoVector)
+  fullName.vb: CADability.GeoVector.ArbitraryNormals(ByRef CADability.GeoVector, ByRef CADability.GeoVector)
+  nameWithType: GeoVector.ArbitraryNormals(out GeoVector, out GeoVector)
+  nameWithType.vb: GeoVector.ArbitraryNormals(ByRef GeoVector, ByRef GeoVector)
+- uid: CADability.GeoVector.ArbitraryNormals*
+  name: ArbitraryNormals
+  href: api/CADability.GeoVector.html#CADability_GeoVector_ArbitraryNormals_
+  commentId: Overload:CADability.GeoVector.ArbitraryNormals
+  isSpec: "True"
+  fullName: CADability.GeoVector.ArbitraryNormals
+  nameWithType: GeoVector.ArbitraryNormals
 - uid: CADability.GeoVector.Bisector(CADability.GeoVector,CADability.GeoVector)
   name: Bisector(GeoVector, GeoVector)
   href: api/CADability.GeoVector.html#CADability_GeoVector_Bisector_CADability_GeoVector_CADability_GeoVector_
@@ -100668,6 +102551,15 @@ references:
   commentId: M:CADability.ImplicitPSurface.#ctor(CADability.GeoObject.ISurface,CADability.BoundingRect,System.Int32,System.Double)
   fullName: CADability.ImplicitPSurface.ImplicitPSurface(CADability.GeoObject.ISurface, CADability.BoundingRect, System.Int32, System.Double)
   nameWithType: ImplicitPSurface.ImplicitPSurface(ISurface, BoundingRect, Int32, Double)
+- uid: CADability.ImplicitPSurface.#ctor(CADability.GeoPoint[])
+  name: ImplicitPSurface(GeoPoint[])
+  href: api/CADability.ImplicitPSurface.html#CADability_ImplicitPSurface__ctor_CADability_GeoPoint___
+  commentId: M:CADability.ImplicitPSurface.#ctor(CADability.GeoPoint[])
+  name.vb: ImplicitPSurface(GeoPoint())
+  fullName: CADability.ImplicitPSurface.ImplicitPSurface(CADability.GeoPoint[])
+  fullName.vb: CADability.ImplicitPSurface.ImplicitPSurface(CADability.GeoPoint())
+  nameWithType: ImplicitPSurface.ImplicitPSurface(GeoPoint[])
+  nameWithType.vb: ImplicitPSurface.ImplicitPSurface(GeoPoint())
 - uid: CADability.ImplicitPSurface.#ctor(CADability.Polynom)
   name: ImplicitPSurface(Polynom)
   href: api/CADability.ImplicitPSurface.html#CADability_ImplicitPSurface__ctor_CADability_Polynom_
@@ -109196,6 +111088,22 @@ references:
   isSpec: "True"
   fullName: CADability.ModOp2D.IsNull
   nameWithType: ModOp2D.IsNull
+- uid: CADability.ModOp2D.Item(System.Int32,System.Int32)
+  name: Item[Int32, Int32]
+  href: api/CADability.ModOp2D.html#CADability_ModOp2D_Item_System_Int32_System_Int32_
+  commentId: P:CADability.ModOp2D.Item(System.Int32,System.Int32)
+  name.vb: Item(Int32, Int32)
+  fullName: CADability.ModOp2D.Item[System.Int32, System.Int32]
+  fullName.vb: CADability.ModOp2D.Item(System.Int32, System.Int32)
+  nameWithType: ModOp2D.Item[Int32, Int32]
+  nameWithType.vb: ModOp2D.Item(Int32, Int32)
+- uid: CADability.ModOp2D.Item*
+  name: Item
+  href: api/CADability.ModOp2D.html#CADability_ModOp2D_Item_
+  commentId: Overload:CADability.ModOp2D.Item
+  isSpec: "True"
+  fullName: CADability.ModOp2D.Item
+  nameWithType: ModOp2D.Item
 - uid: CADability.ModOp2D.Matrix
   name: Matrix
   href: api/CADability.ModOp2D.html#CADability_ModOp2D_Matrix
@@ -111863,6 +113771,18 @@ references:
   commentId: M:CADability.Polynom.op_Addition(CADability.Polynom,CADability.Polynom)
   fullName: CADability.Polynom.Addition(CADability.Polynom, CADability.Polynom)
   nameWithType: Polynom.Addition(Polynom, Polynom)
+- uid: CADability.Polynom.op_Addition(CADability.Polynom,System.Double)
+  name: Addition(Polynom, Double)
+  href: api/CADability.Polynom.html#CADability_Polynom_op_Addition_CADability_Polynom_System_Double_
+  commentId: M:CADability.Polynom.op_Addition(CADability.Polynom,System.Double)
+  fullName: CADability.Polynom.Addition(CADability.Polynom, System.Double)
+  nameWithType: Polynom.Addition(Polynom, Double)
+- uid: CADability.Polynom.op_Addition(System.Double,CADability.Polynom)
+  name: Addition(Double, Polynom)
+  href: api/CADability.Polynom.html#CADability_Polynom_op_Addition_System_Double_CADability_Polynom_
+  commentId: M:CADability.Polynom.op_Addition(System.Double,CADability.Polynom)
+  fullName: CADability.Polynom.Addition(System.Double, CADability.Polynom)
+  nameWithType: Polynom.Addition(Double, Polynom)
 - uid: CADability.Polynom.op_Addition*
   name: Addition
   href: api/CADability.Polynom.html#CADability_Polynom_op_Addition_
@@ -111870,12 +113790,44 @@ references:
   isSpec: "True"
   fullName: CADability.Polynom.Addition
   nameWithType: Polynom.Addition
+- uid: CADability.Polynom.op_Division(CADability.Polynom,System.Double)
+  name: Division(Polynom, Double)
+  href: api/CADability.Polynom.html#CADability_Polynom_op_Division_CADability_Polynom_System_Double_
+  commentId: M:CADability.Polynom.op_Division(CADability.Polynom,System.Double)
+  fullName: CADability.Polynom.Division(CADability.Polynom, System.Double)
+  nameWithType: Polynom.Division(Polynom, Double)
+- uid: CADability.Polynom.op_Division*
+  name: Division
+  href: api/CADability.Polynom.html#CADability_Polynom_op_Division_
+  commentId: Overload:CADability.Polynom.op_Division
+  isSpec: "True"
+  fullName: CADability.Polynom.Division
+  nameWithType: Polynom.Division
+- uid: CADability.Polynom.op_ExclusiveOr(CADability.Polynom,System.Int32)
+  name: ExclusiveOr(Polynom, Int32)
+  href: api/CADability.Polynom.html#CADability_Polynom_op_ExclusiveOr_CADability_Polynom_System_Int32_
+  commentId: M:CADability.Polynom.op_ExclusiveOr(CADability.Polynom,System.Int32)
+  fullName: CADability.Polynom.ExclusiveOr(CADability.Polynom, System.Int32)
+  nameWithType: Polynom.ExclusiveOr(Polynom, Int32)
+- uid: CADability.Polynom.op_ExclusiveOr*
+  name: ExclusiveOr
+  href: api/CADability.Polynom.html#CADability_Polynom_op_ExclusiveOr_
+  commentId: Overload:CADability.Polynom.op_ExclusiveOr
+  isSpec: "True"
+  fullName: CADability.Polynom.ExclusiveOr
+  nameWithType: Polynom.ExclusiveOr
 - uid: CADability.Polynom.op_Multiply(CADability.Polynom,CADability.Polynom)
   name: Multiply(Polynom, Polynom)
   href: api/CADability.Polynom.html#CADability_Polynom_op_Multiply_CADability_Polynom_CADability_Polynom_
   commentId: M:CADability.Polynom.op_Multiply(CADability.Polynom,CADability.Polynom)
   fullName: CADability.Polynom.Multiply(CADability.Polynom, CADability.Polynom)
   nameWithType: Polynom.Multiply(Polynom, Polynom)
+- uid: CADability.Polynom.op_Multiply(CADability.Polynom,System.Double)
+  name: Multiply(Polynom, Double)
+  href: api/CADability.Polynom.html#CADability_Polynom_op_Multiply_CADability_Polynom_System_Double_
+  commentId: M:CADability.Polynom.op_Multiply(CADability.Polynom,System.Double)
+  fullName: CADability.Polynom.Multiply(CADability.Polynom, System.Double)
+  nameWithType: Polynom.Multiply(Polynom, Double)
 - uid: CADability.Polynom.op_Multiply(System.Double,CADability.Polynom)
   name: Multiply(Double, Polynom)
   href: api/CADability.Polynom.html#CADability_Polynom_op_Multiply_System_Double_CADability_Polynom_
@@ -111901,6 +113853,12 @@ references:
   commentId: M:CADability.Polynom.op_Subtraction(CADability.Polynom,System.Double)
   fullName: CADability.Polynom.Subtraction(CADability.Polynom, System.Double)
   nameWithType: Polynom.Subtraction(Polynom, Double)
+- uid: CADability.Polynom.op_Subtraction(System.Double,CADability.Polynom)
+  name: Subtraction(Double, Polynom)
+  href: api/CADability.Polynom.html#CADability_Polynom_op_Subtraction_System_Double_CADability_Polynom_
+  commentId: M:CADability.Polynom.op_Subtraction(System.Double,CADability.Polynom)
+  fullName: CADability.Polynom.Subtraction(System.Double, CADability.Polynom)
+  nameWithType: Polynom.Subtraction(Double, Polynom)
 - uid: CADability.Polynom.op_Subtraction*
   name: Subtraction
   href: api/CADability.Polynom.html#CADability_Polynom_op_Subtraction_
@@ -111976,6 +113934,22 @@ references:
   isSpec: "True"
   fullName: CADability.Polynom.Set
   nameWithType: Polynom.Set
+- uid: CADability.Polynom.SingleDim(System.Double[])
+  name: SingleDim(Double[])
+  href: api/CADability.Polynom.html#CADability_Polynom_SingleDim_System_Double___
+  commentId: M:CADability.Polynom.SingleDim(System.Double[])
+  name.vb: SingleDim(Double())
+  fullName: CADability.Polynom.SingleDim(System.Double[])
+  fullName.vb: CADability.Polynom.SingleDim(System.Double())
+  nameWithType: Polynom.SingleDim(Double[])
+  nameWithType.vb: Polynom.SingleDim(Double())
+- uid: CADability.Polynom.SingleDim*
+  name: SingleDim
+  href: api/CADability.Polynom.html#CADability_Polynom_SingleDim_
+  commentId: Overload:CADability.Polynom.SingleDim
+  isSpec: "True"
+  fullName: CADability.Polynom.SingleDim
+  nameWithType: Polynom.SingleDim
 - uid: CADability.Polynom.SingleDimLinear(System.Double,System.Double)
   name: SingleDimLinear(Double, Double)
   href: api/CADability.Polynom.html#CADability_Polynom_SingleDimLinear_System_Double_System_Double_
@@ -114710,12 +116684,12 @@ references:
   commentId: T:CADability.ProjectedCurve
   fullName: CADability.ProjectedCurve
   nameWithType: ProjectedCurve
-- uid: CADability.ProjectedCurve.#ctor(CADability.GeoObject.ICurve,CADability.GeoObject.ISurface,System.Boolean,CADability.BoundingRect)
-  name: ProjectedCurve(ICurve, ISurface, Boolean, BoundingRect)
-  href: api/CADability.ProjectedCurve.html#CADability_ProjectedCurve__ctor_CADability_GeoObject_ICurve_CADability_GeoObject_ISurface_System_Boolean_CADability_BoundingRect_
-  commentId: M:CADability.ProjectedCurve.#ctor(CADability.GeoObject.ICurve,CADability.GeoObject.ISurface,System.Boolean,CADability.BoundingRect)
-  fullName: CADability.ProjectedCurve.ProjectedCurve(CADability.GeoObject.ICurve, CADability.GeoObject.ISurface, System.Boolean, CADability.BoundingRect)
-  nameWithType: ProjectedCurve.ProjectedCurve(ICurve, ISurface, Boolean, BoundingRect)
+- uid: CADability.ProjectedCurve.#ctor(CADability.GeoObject.ICurve,CADability.GeoObject.ISurface,System.Boolean,CADability.BoundingRect,System.Double)
+  name: ProjectedCurve(ICurve, ISurface, Boolean, BoundingRect, Double)
+  href: api/CADability.ProjectedCurve.html#CADability_ProjectedCurve__ctor_CADability_GeoObject_ICurve_CADability_GeoObject_ISurface_System_Boolean_CADability_BoundingRect_System_Double_
+  commentId: M:CADability.ProjectedCurve.#ctor(CADability.GeoObject.ICurve,CADability.GeoObject.ISurface,System.Boolean,CADability.BoundingRect,System.Double)
+  fullName: CADability.ProjectedCurve.ProjectedCurve(CADability.GeoObject.ICurve, CADability.GeoObject.ISurface, System.Boolean, CADability.BoundingRect, System.Double)
+  nameWithType: ProjectedCurve.ProjectedCurve(ICurve, ISurface, Boolean, BoundingRect, Double)
 - uid: CADability.ProjectedCurve.#ctor(CADability.GeoObject.ICurve,CADability.GeoObject.ISurface,System.Double,System.Double,CADability.BoundingRect)
   name: ProjectedCurve(ICurve, ISurface, Double, Double, BoundingRect)
   href: api/CADability.ProjectedCurve.html#CADability_ProjectedCurve__ctor_CADability_GeoObject_ICurve_CADability_GeoObject_ISurface_System_Double_System_Double_CADability_BoundingRect_
@@ -118733,7 +120707,14 @@ references:
 - uid: CADability.Settings.GlobalSettings
   name: GlobalSettings
   href: api/CADability.Settings.html#CADability_Settings_GlobalSettings
-  commentId: F:CADability.Settings.GlobalSettings
+  commentId: P:CADability.Settings.GlobalSettings
+  fullName: CADability.Settings.GlobalSettings
+  nameWithType: Settings.GlobalSettings
+- uid: CADability.Settings.GlobalSettings*
+  name: GlobalSettings
+  href: api/CADability.Settings.html#CADability_Settings_GlobalSettings_
+  commentId: Overload:CADability.Settings.GlobalSettings
+  isSpec: "True"
   fullName: CADability.Settings.GlobalSettings
   nameWithType: Settings.GlobalSettings
 - uid: CADability.Settings.HatchStyleList
@@ -129104,15 +131085,15 @@ references:
   commentId: T:CADability.UserInterface.GroupProperty
   fullName: CADability.UserInterface.GroupProperty
   nameWithType: GroupProperty
-- uid: CADability.UserInterface.GroupProperty.#ctor(System.String,CADability.UserInterface.IShowProperty[])
-  name: GroupProperty(String, IShowProperty[])
-  href: api/CADability.UserInterface.GroupProperty.html#CADability_UserInterface_GroupProperty__ctor_System_String_CADability_UserInterface_IShowProperty___
-  commentId: M:CADability.UserInterface.GroupProperty.#ctor(System.String,CADability.UserInterface.IShowProperty[])
-  name.vb: GroupProperty(String, IShowProperty())
-  fullName: CADability.UserInterface.GroupProperty.GroupProperty(System.String, CADability.UserInterface.IShowProperty[])
-  fullName.vb: CADability.UserInterface.GroupProperty.GroupProperty(System.String, CADability.UserInterface.IShowProperty())
-  nameWithType: GroupProperty.GroupProperty(String, IShowProperty[])
-  nameWithType.vb: GroupProperty.GroupProperty(String, IShowProperty())
+- uid: CADability.UserInterface.GroupProperty.#ctor(System.String,CADability.UserInterface.IPropertyEntry[])
+  name: GroupProperty(String, IPropertyEntry[])
+  href: api/CADability.UserInterface.GroupProperty.html#CADability_UserInterface_GroupProperty__ctor_System_String_CADability_UserInterface_IPropertyEntry___
+  commentId: M:CADability.UserInterface.GroupProperty.#ctor(System.String,CADability.UserInterface.IPropertyEntry[])
+  name.vb: GroupProperty(String, IPropertyEntry())
+  fullName: CADability.UserInterface.GroupProperty.GroupProperty(System.String, CADability.UserInterface.IPropertyEntry[])
+  fullName.vb: CADability.UserInterface.GroupProperty.GroupProperty(System.String, CADability.UserInterface.IPropertyEntry())
+  nameWithType: GroupProperty.GroupProperty(String, IPropertyEntry[])
+  nameWithType.vb: GroupProperty.GroupProperty(String, IPropertyEntry())
 - uid: CADability.UserInterface.GroupProperty.#ctor*
   name: GroupProperty
   href: api/CADability.UserInterface.GroupProperty.html#CADability_UserInterface_GroupProperty__ctor_
@@ -129146,15 +131127,15 @@ references:
   isSpec: "True"
   fullName: CADability.UserInterface.GroupProperty.LabelType
   nameWithType: GroupProperty.LabelType
-- uid: CADability.UserInterface.GroupProperty.SetSubEntries(CADability.UserInterface.IShowProperty[])
-  name: SetSubEntries(IShowProperty[])
-  href: api/CADability.UserInterface.GroupProperty.html#CADability_UserInterface_GroupProperty_SetSubEntries_CADability_UserInterface_IShowProperty___
-  commentId: M:CADability.UserInterface.GroupProperty.SetSubEntries(CADability.UserInterface.IShowProperty[])
-  name.vb: SetSubEntries(IShowProperty())
-  fullName: CADability.UserInterface.GroupProperty.SetSubEntries(CADability.UserInterface.IShowProperty[])
-  fullName.vb: CADability.UserInterface.GroupProperty.SetSubEntries(CADability.UserInterface.IShowProperty())
-  nameWithType: GroupProperty.SetSubEntries(IShowProperty[])
-  nameWithType.vb: GroupProperty.SetSubEntries(IShowProperty())
+- uid: CADability.UserInterface.GroupProperty.SetSubEntries(CADability.UserInterface.IPropertyEntry[])
+  name: SetSubEntries(IPropertyEntry[])
+  href: api/CADability.UserInterface.GroupProperty.html#CADability_UserInterface_GroupProperty_SetSubEntries_CADability_UserInterface_IPropertyEntry___
+  commentId: M:CADability.UserInterface.GroupProperty.SetSubEntries(CADability.UserInterface.IPropertyEntry[])
+  name.vb: SetSubEntries(IPropertyEntry())
+  fullName: CADability.UserInterface.GroupProperty.SetSubEntries(CADability.UserInterface.IPropertyEntry[])
+  fullName.vb: CADability.UserInterface.GroupProperty.SetSubEntries(CADability.UserInterface.IPropertyEntry())
+  nameWithType: GroupProperty.SetSubEntries(IPropertyEntry[])
+  nameWithType.vb: GroupProperty.SetSubEntries(IPropertyEntry())
 - uid: CADability.UserInterface.GroupProperty.SetSubEntries*
   name: SetSubEntries
   href: api/CADability.UserInterface.GroupProperty.html#CADability_UserInterface_GroupProperty_SetSubEntries_
@@ -129162,19 +131143,6 @@ references:
   isSpec: "True"
   fullName: CADability.UserInterface.GroupProperty.SetSubEntries
   nameWithType: GroupProperty.SetSubEntries
-- uid: CADability.UserInterface.GroupProperty.SubEntries
-  name: SubEntries
-  href: api/CADability.UserInterface.GroupProperty.html#CADability_UserInterface_GroupProperty_SubEntries
-  commentId: P:CADability.UserInterface.GroupProperty.SubEntries
-  fullName: CADability.UserInterface.GroupProperty.SubEntries
-  nameWithType: GroupProperty.SubEntries
-- uid: CADability.UserInterface.GroupProperty.SubEntries*
-  name: SubEntries
-  href: api/CADability.UserInterface.GroupProperty.html#CADability_UserInterface_GroupProperty_SubEntries_
-  commentId: Overload:CADability.UserInterface.GroupProperty.SubEntries
-  isSpec: "True"
-  fullName: CADability.UserInterface.GroupProperty.SubEntries
-  nameWithType: GroupProperty.SubEntries
 - uid: CADability.UserInterface.GroupProperty.SubEntriesCount
   name: SubEntriesCount
   href: api/CADability.UserInterface.GroupProperty.html#CADability_UserInterface_GroupProperty_SubEntriesCount
@@ -129188,6 +131156,19 @@ references:
   isSpec: "True"
   fullName: CADability.UserInterface.GroupProperty.SubEntriesCount
   nameWithType: GroupProperty.SubEntriesCount
+- uid: CADability.UserInterface.GroupProperty.SubItems
+  name: SubItems
+  href: api/CADability.UserInterface.GroupProperty.html#CADability_UserInterface_GroupProperty_SubItems
+  commentId: P:CADability.UserInterface.GroupProperty.SubItems
+  fullName: CADability.UserInterface.GroupProperty.SubItems
+  nameWithType: GroupProperty.SubItems
+- uid: CADability.UserInterface.GroupProperty.SubItems*
+  name: SubItems
+  href: api/CADability.UserInterface.GroupProperty.html#CADability_UserInterface_GroupProperty_SubItems_
+  commentId: Overload:CADability.UserInterface.GroupProperty.SubItems
+  isSpec: "True"
+  fullName: CADability.UserInterface.GroupProperty.SubItems
+  nameWithType: GroupProperty.SubItems
 - uid: CADability.UserInterface.HatchStyleSelectionProperty
   name: HatchStyleSelectionProperty
   href: api/CADability.UserInterface.HatchStyleSelectionProperty.html
@@ -133877,19 +135858,19 @@ references:
   isSpec: "True"
   fullName: CADability.UserInterface.MultiGeoPointProperty.DisplayZComponent
   nameWithType: MultiGeoPointProperty.DisplayZComponent
-- uid: CADability.UserInterface.MultiGeoPointProperty.EntryType
-  name: EntryType
-  href: api/CADability.UserInterface.MultiGeoPointProperty.html#CADability_UserInterface_MultiGeoPointProperty_EntryType
-  commentId: P:CADability.UserInterface.MultiGeoPointProperty.EntryType
-  fullName: CADability.UserInterface.MultiGeoPointProperty.EntryType
-  nameWithType: MultiGeoPointProperty.EntryType
-- uid: CADability.UserInterface.MultiGeoPointProperty.EntryType*
-  name: EntryType
-  href: api/CADability.UserInterface.MultiGeoPointProperty.html#CADability_UserInterface_MultiGeoPointProperty_EntryType_
-  commentId: Overload:CADability.UserInterface.MultiGeoPointProperty.EntryType
+- uid: CADability.UserInterface.MultiGeoPointProperty.Flags
+  name: Flags
+  href: api/CADability.UserInterface.MultiGeoPointProperty.html#CADability_UserInterface_MultiGeoPointProperty_Flags
+  commentId: P:CADability.UserInterface.MultiGeoPointProperty.Flags
+  fullName: CADability.UserInterface.MultiGeoPointProperty.Flags
+  nameWithType: MultiGeoPointProperty.Flags
+- uid: CADability.UserInterface.MultiGeoPointProperty.Flags*
+  name: Flags
+  href: api/CADability.UserInterface.MultiGeoPointProperty.html#CADability_UserInterface_MultiGeoPointProperty_Flags_
+  commentId: Overload:CADability.UserInterface.MultiGeoPointProperty.Flags
   isSpec: "True"
-  fullName: CADability.UserInterface.MultiGeoPointProperty.EntryType
-  nameWithType: MultiGeoPointProperty.EntryType
+  fullName: CADability.UserInterface.MultiGeoPointProperty.Flags
+  nameWithType: MultiGeoPointProperty.Flags
 - uid: CADability.UserInterface.MultiGeoPointProperty.GeoPointSelectionChangedEvent
   name: GeoPointSelectionChangedEvent
   href: api/CADability.UserInterface.MultiGeoPointProperty.html#CADability_UserInterface_MultiGeoPointProperty_GeoPointSelectionChangedEvent
@@ -133978,32 +135959,19 @@ references:
   isSpec: "True"
   fullName: CADability.UserInterface.MultiGeoPointProperty.ShowOpen
   nameWithType: MultiGeoPointProperty.ShowOpen
-- uid: CADability.UserInterface.MultiGeoPointProperty.SubEntries
-  name: SubEntries
-  href: api/CADability.UserInterface.MultiGeoPointProperty.html#CADability_UserInterface_MultiGeoPointProperty_SubEntries
-  commentId: P:CADability.UserInterface.MultiGeoPointProperty.SubEntries
-  fullName: CADability.UserInterface.MultiGeoPointProperty.SubEntries
-  nameWithType: MultiGeoPointProperty.SubEntries
-- uid: CADability.UserInterface.MultiGeoPointProperty.SubEntries*
-  name: SubEntries
-  href: api/CADability.UserInterface.MultiGeoPointProperty.html#CADability_UserInterface_MultiGeoPointProperty_SubEntries_
-  commentId: Overload:CADability.UserInterface.MultiGeoPointProperty.SubEntries
+- uid: CADability.UserInterface.MultiGeoPointProperty.SubItems
+  name: SubItems
+  href: api/CADability.UserInterface.MultiGeoPointProperty.html#CADability_UserInterface_MultiGeoPointProperty_SubItems
+  commentId: P:CADability.UserInterface.MultiGeoPointProperty.SubItems
+  fullName: CADability.UserInterface.MultiGeoPointProperty.SubItems
+  nameWithType: MultiGeoPointProperty.SubItems
+- uid: CADability.UserInterface.MultiGeoPointProperty.SubItems*
+  name: SubItems
+  href: api/CADability.UserInterface.MultiGeoPointProperty.html#CADability_UserInterface_MultiGeoPointProperty_SubItems_
+  commentId: Overload:CADability.UserInterface.MultiGeoPointProperty.SubItems
   isSpec: "True"
-  fullName: CADability.UserInterface.MultiGeoPointProperty.SubEntries
-  nameWithType: MultiGeoPointProperty.SubEntries
-- uid: CADability.UserInterface.MultiGeoPointProperty.SubEntriesCount
-  name: SubEntriesCount
-  href: api/CADability.UserInterface.MultiGeoPointProperty.html#CADability_UserInterface_MultiGeoPointProperty_SubEntriesCount
-  commentId: P:CADability.UserInterface.MultiGeoPointProperty.SubEntriesCount
-  fullName: CADability.UserInterface.MultiGeoPointProperty.SubEntriesCount
-  nameWithType: MultiGeoPointProperty.SubEntriesCount
-- uid: CADability.UserInterface.MultiGeoPointProperty.SubEntriesCount*
-  name: SubEntriesCount
-  href: api/CADability.UserInterface.MultiGeoPointProperty.html#CADability_UserInterface_MultiGeoPointProperty_SubEntriesCount_
-  commentId: Overload:CADability.UserInterface.MultiGeoPointProperty.SubEntriesCount
-  isSpec: "True"
-  fullName: CADability.UserInterface.MultiGeoPointProperty.SubEntriesCount
-  nameWithType: MultiGeoPointProperty.SubEntriesCount
+  fullName: CADability.UserInterface.MultiGeoPointProperty.SubItems
+  nameWithType: MultiGeoPointProperty.SubItems
 - uid: CADability.UserInterface.MultipleChoiceProperty
   name: MultipleChoiceProperty
   href: api/CADability.UserInterface.MultipleChoiceProperty.html
